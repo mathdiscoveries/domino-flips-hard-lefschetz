@@ -1,0 +1,189 @@
+# Formalization Barriers for `domino-flips-hard-lefschetz` (`DominoLefschetz`)
+
+Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+
+## Coverage Summary
+
+The companion paper (*Cover-Supported sl_2 Obstructions, Width-3 Unimodality, and
+Transpose-Covariant Dipole Operators on Domino Lattices*) proves **14 main results**
+(`Thm. 1`, `Cor. 2`, `Cor. 3`, `Thm. 4`, `Thm. 5`, `Prop. 6`, `Prop. 7`, `Thm. 8`, `Prop. 9`,
+`Thm. 10`, `Thm. 11`, `Thm. 12`, `Prop. 13`, `Thm. 14`) plus **3 supporting lemmas**
+(`Lem. 18`, `Lem. 21`, `Lem. 22`) and `Prop. 19` (explicit interior-height ideal bijection;
+with `Def. 20` defining graded operators), and lists **1 open conjecture block** (`Conj. 15`,
+Conjectures A–D, excluded from proved denominators).
+
+- **Formalized in pure-kernel Lean 4 + Mathlib (`10` of `14` main results = `12` compared
+  declarations, `3` of `3` supporting lemmas = `4` compared declarations, `26` Lean-proved
+  sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and `17` additional structural theorems
+  across Tracks 1, 3, and 4 = `59` compared theorems in `Challenge.lean` / `comparator.json`;
+  `510` `#print axioms` declarations in `Verify.lean`; `304` Sanity theorems in `Sanity.lean`):**
+  `Thm. 1`, `Cor. 2`, `Cor. 3`, `Thm. 4`, `Thm. 5`, `Prop. 6`, `Thm. 8`, `Thm. 10`, `Thm. 11`,
+  `Thm. 12`, `Lem. 18`, `Lem. 21`, `Lem. 22`, the universally quantified finite-grid Thurston
+  height-to-ideal order isomorphism (`Prop. 19`, `thurston_poset_bijection`), and the algebraic
+  and certificate cores of `Prop. 7(1)–(3)` (including the elementary complex group splitting
+  `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t`, the `2,447 × 1,153` `L(3, 6)` degree-1 local Laurent
+  Gordan dual obstruction, and the contrasting `L(4, 4)` 14-term primal certificate), `Prop. 9(1)`,
+  `Prop. 13` (universal `0 ≤ p ≤ m` Markov extension fiber `Φ(B(m, p))` unimodality and
+  intra-fiber SCD classification), and `Thm. 14(1)–(2)`. Zero `sorry`, zero `native_decide`,
+  standard axioms `{propext, Quot.sound, Classical.choice}` only.
+- **Remaining partially or non-Lean main results (`4` of `14`, plus `1` open block):** documented
+  below with their narrowed residual `outside_lean_class` (`external_literature_not_in_mathlib`
+  or `external_compute_scale`) and concrete Mathlib / Lean-kernel compute barriers.
+
+## Genuine Irreducible Barriers
+
+### 1. Proposition 7 (`prop_2torsion_laurent`, `outside_lean_class: external_literature_not_in_mathlib`)
+- **Already in pure-kernel Lean 4 (17 compared theorems `C16`–`C20`, `C40`–`C48`, `C56`–`C58`):**
+  - `Prop. 7(1)` algebraic core and elementary complex group splitting: general `(S)`-solution
+    squared 3-cube cross-ratio over any integral domain (`squareRule_cube3_squared_cross_ratio`,
+    strengthening `cube3_squared_cross_ratio`), `B_3` sign-flip sharpness and non-liftability over
+    any integral domain with `-1 ≠ 1` (`b3_squareRule_sharpness`, `b3_two_torsion_separation`),
+    soundness of `Φ = squareRuleParam` and recovery of `f` everywhere and `r` on all incomparable
+    pairs from equal cover weights for nonvanishing `(f_1, r_1)` with comparable entries of `r`
+    arbitrary (`squareRuleParam_spec`), universal exponent-2 factorization `π^2 ∈ im(Φ)` for
+    cover-nonvanishing solutions over any field (`squareRule_sq_factors_through_phi`), positive
+    factorization `Φ_{R_{>0}}` over any linear ordered field (`squareRule_pos_factors_through_phi`),
+    vanishing of 2-torsion on full-support cover-supported `sl_2` lifts over any field
+    (`coverSl2_edgeProd_factors_through_phi`), and the unconditional elementary complex group
+    decomposition (`squareRule_complex_group_decomp`) proving directly from `G^2 ≤ T` and
+    squaring surjectivity on `T = im(Φ_{ℂˣ})` that
+    `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t` with `d = |P| + |Inc(P)| = |E| - rk_ℚ(M(S))` and
+    `t = rk_ℚ(M(S)) - rk_{𝔽₂}(M(S)) = dim_{𝔽₂} ker(M(S) mod 2) - d`.
+  - `Prop. 7(2)` complete proofs: signed nonzero-integer `11 × 11` witness on `L(3, 4)` over `ℚ`
+    with cover edge products in `{-8, -2, 2, 6, 8, 18}` and at least one negative edge product
+    (`signed_cover_sl2_witness_3x4`), exact rank-1/rank-`(N - 1)` count asymmetry
+    `d_1 = b - a ≠ b - a + 1 = d_{N-1}` for all `2 ≤ a < b` (`even_rect_rank1_asymmetry`), and
+    unconditional characteristic-zero field `sl_2` impossibility on `L(2a, 2b)` for all
+    `2 ≤ a < b` (`even_rect_no_sl2_triple`).
+  - `Prop. 7(3)` width obstruction and degree-1 local Laurent cone certificates:
+    `width(P_{3, 2k}) = k` for all `k ≥ 2` and no 4-cube in `P_{3, 6}`
+    (`domino3_antichain_card_le`, `domino3_exists_antichain_card_k`, `domino3x6_no_four_cube`);
+    the complete `L(3, 6)` degree-1 local Laurent cone Gordan dual obstruction
+    (`domino3x6_localLaurent_gordan_nogo`, proving exact cone dimensions `1,153` generators and
+    `2,447` support monomials, an everywhere strictly positive integer dual `u > 0` with
+    `Φᵀ u = 0` via zero-Mathlib sharded pure-kernel verification, and the elementary ordered-ring
+    impossibility of any nonzero nonnegative linear combination); and the contrasting `L(4, 4)`
+    14-term all-`(-1)` primal local Laurent certificate (`domino4x4_localLaurent_primal_cert`,
+    everywhere nonnegative with exactly 6 strictly positive monomials summing to `8`).
+- **Narrowed residual barriers (Mathlib + external finite census):**
+  1. **External literature / Mathlib barrier (`external_literature_not_in_mathlib`):** The abstract
+     complex solution group splitting `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t` with exact `d` and
+     `t` is proved unconditionally in pure-kernel Lean 4 (`squareRule_complex_group_decomp`).
+     The residual external-literature barrier is narrowed strictly to the scheme-theoretic /
+     toric binomial ideal primary decomposition and rectangular `ℤ`-Smith Normal Form invariant
+     factor interpretation of the saturated lattice ideal `I_L ⊂ ℂ[x_e^{±1}]` (D. Eisenbud and
+     B. Sturmfels, *Binomial ideals*, Duke Math. J. 84 (1996), no. 1, 1–45, Corollary 2.2).
+     Neither rectangular `ℤ`-Smith Normal Form nor binomial ideal primary decomposition is
+     available in Mathlib v4.35.0.
+  2. **Separate finite board census (`external_compute_scale`):** The 8-board single-`2s`-cube
+     (`s ≤ 3`) exhaustive search across `{3×4, 4×4, 3×6, 3×8, 4×5, 5×4, 4×6, 6×4}` (`2` vs. `0`
+     sign contradictions) and the lower-germ `Q_{\le d}` parameter-count comparison remain verified
+     in the companion exact-arithmetic script `compute.py`. (The `2,447 × 1,153` `L(3, 6)` Gordan
+     dual certificate and `L(4, 4)` 14-term primal certificate are retired from this barrier and
+     now proved unconditionally in pure-kernel Lean 4 as `C57`–`C58`.)
+
+### 2. Proposition 9 (`prop_dipole_frontier`, `outside_lean_class: external_compute_scale`)
+- **Already in pure-kernel Lean 4 (5 compared theorems `C24`–`C25`, `C49`–`C51`, alongside `C23`
+  Theorem 8):**
+  - On all admissible rectangles `m, n ≥ 3` with `Even (m * n)`: dipole moment swap
+    `(X, Y, X̄, Ȳ) ↦ (Ȳ, X̄, Y, X)` and `D ↔ D̄` (`dipole_transpose_swap`), and exact transpose
+    covariance of `opUsdx` (`(1 + D)(1 + D̄)`) and `opUsdp` (`1 + D^2 + D̄^2`), contrasted with the
+    explicit `3 × 4` refutation of `opUdip` (`1 + D`) (`opUsdx_opUsdp_transpose_covariant`) and
+    the exact discrepancy and `3 × 4` refutation of `opUsd` (`opUsd_transpose_discrepancy`,
+    `opUsd_not_transpose_covariant_3x4`).
+  - For all natural dimensions `m, n : ℕ`: exact coboundary identity
+    `w_lin = 1 + D + D̄ = 1 + x_i(X_tot - x_i) + x_j(Y_tot - x_j)` identifying `opUlin m n` with a
+    unit join-irreducible weighting `weightedU a` over `ℚ`, together with Hard Lefschetz failure
+    of `(opUlin 4 4)^2` on `V_4` and `(opUlin 4 4)^6` on `V_2` on the `4 × 4` board
+    (`opUlin_coboundary_identity`).
+- **Narrowed residual barriers (kernel-compute):**
+  1. The 28-board dual-prime (`10^9+7, 10^9+9` and `10^9+33, 10^9+87`) full-rank frontier
+     extends to `3 × 16` (`29,681` tilings, `150,536` cover edges, middle-rank matrices up to
+     `2,577 × 2,577`) and `4 × 10 / 10 × 4` (`18,061` tilings, `90,364` cover edges, `595/595`
+     rank-pair checks). Checking exact linear-algebraic rank of `2,577 × 2,577` matrices inside
+     Lean's pure kernel (without `native_decide`) is far beyond kernel reduction capacity.
+  2. The companion `q`-raising failure verifies `6 × 6` symbolic determinants of `U_4`, `U_5`,
+     and `U_4 U_5` in `ℤ[q]` on `L(4, 4)` (`36` tilings total) across all `24` corner orderings
+     and `50` random full-`P_{4, 4}` orderings, alongside exact `ℚ` rank checks across `55/55`
+     rank pairs on `L(4, 4)` and the plain-failing pairs on `L(4, 6)`.
+
+### 3. Proposition 13 (`prop_width3_scd_frontier`, `outside_lean_class: external_compute_scale`)
+- **Already in pure-kernel Lean 4 (1 compared theorem `C59`):**
+  - Universal `0 ≤ p ≤ m` Markov extension fiber classification (`markovFiber_scd_unimodal_iff`):
+    for ALL natural numbers `0 ≤ p ≤ m` (including the endpoint cases `p = 0` and `m = p = 0`),
+    the one-step Markov extension fiber `Φ(B(m, p))` has unconditionally symmetric ranks
+    (`d_{-s} = d_s`), admits an intra-fiber symmetric chain decomposition iff `p ≤ 3` (via explicit
+    1-chain construction at `m = p = 0` and 3-chain closed-form partition for `m ≥ 1`, `p ≤ 3`),
+    is rank-unimodal iff `p ≤ 3`, and exhibits the exact bimodal rank dip
+    `d_{-(m-1)} = 4`, `d_0 = 3`, `d_{m-1} = 4` whenever `4 ≤ p ≤ m` (in particular refuting
+    unimodality and intra-fiber SCDs on `Φ(B(4, 4))`).
+- **Narrowed residual barriers (kernel-compute):**
+  1. The 15/15 exact symmetric chain decompositions (`14` canonical shapes up to transpose) up to
+     `3 × 16` (`29,681` tilings, `2,577` chains) and `6 × 6` (`6,728` tilings, `571` chains) are
+     produced by middle-outward simultaneous Dinic max-flow; encoding and checking a
+     `29,681`-element partition into `2,577` chains purely inside the Lean kernel without
+     `native_decide` exceeds kernel reduction limits.
+  2. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
+     2-bit state-parenthesization rules on `U_3`, and `0/698` subset-intersected / `720` ambient
+     Greene–Kleitman linear extensions on `P_{3, 6}`) remain verified in `compute.py`.
+
+### 4. Theorem 14 (`thm_transfer_alg`, `outside_lean_class: external_literature_not_in_mathlib`)
+- **Already in pure-kernel Lean 4 (3 compared theorems `C52`–`C54`):**
+  - Exact integer Chevalley `sl_2` representation `(sl2E1, sl2F1, sl2H1)` on `V_1 = [9] ⊕ [3]`
+    (`Fin 12`), and proof over every commutative ring `K` and parameter tuple that all 12 explicit
+    generators `transferGen11` of `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)` satisfy `applyE3 = 0`
+    with support contained in total `H`-weight `10`
+    (`transfer_sl2_chevalley_and_hw11_generators`).
+  - **Chart-free rank-12 linear independence of `M_5`**
+    (`transfer_M5_generators_linearIndependent`): over every characteristic-zero commutative
+    integral domain `K`, at every tuple with nonzero coordinate blocks `(a0, a1, a2) ≠ 0`,
+    `(b0, b1, b2) ≠ 0`, and `(c0, c1) ≠ 0` (projective points of `ℙ²(K) × ℙ²(K) × ℙ¹(K)` when `K`
+    is a field), the 12 `[11]`-weight generators `transferGen11` are linearly independent in
+    `V_1^{⊗3}`. Because
+    `mult_{[11]}(V_1^{⊗3}) = 23` and `mult_{[11]}(c_3) = mult_{[11]}(h_3) = 12`, rank-12
+    independence of `M_5` alone forces `mult_{[11]}(V_1^{⊗3} / ⟨R_h⟩) ≤ 23 - 12 = 11 < 12` at
+    every point of `ℙ² × ℙ² × ℙ¹`, eliminating both the `c_3` and `h_3` sequences without needing
+    any separate `M_6` matrix or projective-chart case split.
+  - Exact finite `sl_2`-character recurrence `Q(X) = 1 - Q_1 X + Q_2 X^2 - Q_1 X^3 + X^4`,
+    dimensions `(1, 12, 107, 888, 7224)` for `c_0..c_4` and `(1, 12, 108, 900, 7332)` for
+    `h_0..h_4`, quadratic relation characters `R_h = [13] + [11] + [7] + [5]` (`dim 36`) and
+    `R_c = R_h + [1]` (`dim 37`), degree-3 `[13]`/`[11]` multiplicity counts
+    `V_1^3([13], [11]) = (19, 23)`, `(R_h * V_1)([13], [11]) = (6, 6)`,
+    `c_3([13], [11]) = h_3([13], [11]) = (8, 12)`, symmetric-square dimension `78` and exact
+    positive isotypic deficit `[15] + [11] + [9] + [7] + 2[3]` of total dimension `48`, and
+    degree-4 high-weight target multiplicities `(1, 3, 3, 5, 13, 18, 22)` on `[33]..[21]`
+    (`transfer_character_dimensions_and_deficits`).
+- **Narrowed residual barriers (Mathlib + kernel-compute):**
+  1. **External literature / Mathlib barrier (`external_literature_not_in_mathlib`):** Connecting
+     an arbitrary graded `sl_2(ℂ)`-equivariant associative algebra quotient `A = T(V_1) / I` to
+     the explicit Chevalley basis `V_1 = [9] ⊕ [3]` and Clebsch–Gordan multiplicity ring requires
+     Weyl's complete reducibility theorem, highest-weight classification, and Clebsch–Gordan
+     isotypic decomposition for finite-dimensional `sl_2(ℂ)` representations, which is Lie-algebra
+     representation infrastructure not available in Mathlib v4.35.0.
+  2. **Kernel-compute barrier (`external_compute_scale`):** The degree-4 rescue multiplicity
+     verification for the minimal degree-2 generator extension `W_2 = [3]` (`I_4 ≥ [21]^2`)
+     evaluates exact `ℚ` ranks on `V_1^{⊗4} / ⟨I_2⟩` at weights `20, 22, …, 34` inside the
+     `12^4 = 20,736`-dimensional ambient tensor space, exceeding pure-kernel reduction limits.
+
+### 5. Conjecture 15 (`conj_open`, `open`)
+- Explicitly unsettled Conjectures A–D: (A) odd-by-even unitary Peck and SCD existence
+  (necessarily non-`τ`-paired on `L(3, 2k)`), (B) all-`(m, n)` full rank for `U_dip`, `U_tc`, and
+  `U_{sd, ×}`, (C) non-existence of strictly positive cover-supported `sl_2` triples outside
+  `{3 × 4, 4 × 3}` and open signed/complex full-support cover-supported `sl_2` existence on
+  `L(4, 4)`, and (D) `sl_2`-positivity of plethysms `s_λ[k_m]`. Excluded from proved-result
+  denominators by design.
+
+## Modeling Note (`DominoElem m n` vs. Planar Graph Matchings)
+
+`DominoElem m n` with `dominoLe m n` models the interior flip-height join-irreducible poset
+`P_{m, n}` directly via the closed-form height bounds `hMin m n`, `hMax m n`, and directed
+Thurston metric `dTh`. Pure-kernel Lean 4 now proves unconditionally for all `m, n ≥ 3` with
+`Even (m * n)` not only `hMin_valid_thurston` and `hMin_le_valid_thurston` but the complete
+universally quantified finite-grid order isomorphism `thurston_poset_bijection` (`ThurstonHeightGrid
+m n ≃ LowerIdeal (dominoLe m n)` via the explicit `dTh`-attaining diagonal-pair + straight-segment
+path bound, `h_min ≤ h ≤ h_max`, `h ≡ h_min (mod 4)`, mutually inverse maps `Ψ` and `Φ`, and
+correspondence of Hasse covers `I ⋖ J` with single `+4` interior plaquette height flips), plus
+`|J(P_{3, 2k})| = 11, 41, …, 29,681` for `k = 2..8` (`domino3_card_values_to_3x16`), matching the
+known width-3 planar domino tiling counts (OEIS A001835). Only the classical Thurston planar
+domino-matching graph-to-height correspondence itself remains outside Lean (cross-checked on 9
+boards in the companion verification archive).

@@ -1,0 +1,30 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "files": [
+    {
+      "path": "DominoLefschetz/fidelity.json",
+      "source_sha256": "b6aa3da55d703021247215abd56d990e7da9425804682055db997dbfe6a5cc2d",
+      "source_lines": 1167,
+      "reader_sha256": "821147692a2574198a042c2d111687a07ae53e094d96b4c97f3df4edabb76f29",
+      "reader_lines": 1155,
+      "summary": "9 internal workflow fields removed; 1 text field normalized"
+    },
+    {
+      "path": "DominoLefschetz/receipt.json",
+      "source_sha256": "378ade2db7582bd138dff593c4137d27d1d9a51dd25b05be5aca98f9d98347c9",
+      "source_lines": 11182,
+      "reader_sha256": "0d57abcdad099530443b481551770487e437b7478ac27b8ca09575caa191f516",
+      "reader_lines": 11170,
+      "summary": "9 internal workflow fields removed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "c53f718ad49ab0844686fafb04e3d994fab8d5ecfde185ab8366f49bf5bee010",
+      "source_lines": 22,
+      "reader_sha256": "ca715e06f902de7dc0006f6343fc50d4acb77fb39d53a737227e88561f6d78c9",
+      "reader_lines": 24,
+      "summary": "reader checksum note added"
+    }
+  ]
+}
