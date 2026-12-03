@@ -1,6 +1,5 @@
 {
   "status": "PASS",
-  "pure_init_fast_path": false,
   "verify_file": "DominoLefschetz/Verify.lean",
   "declarations_verified": 510,
   "axioms_stdout_sha256": "03277e4ebc4fe49c54d5c4f0120f131b5dfbda5ebfe8bbd41bc2a548eb5cb3a5",
@@ -7688,8 +7687,7 @@
         "name": "DominoLefschetz.Statement.Sanity.dipoleYBar_pos",
         "statement": "DominoLefschetz.Statement.dipoleYBar (DominoLefschetz.Statement.Sanity.topLower (DominoLefschetz.Statement.dominoLe 3 4)) = 0"
       }
-    ],
-    "bridges": []
+    ]
   },
   "target": "DominoLefschetz",
   "spec_file": "Challenge.lean",
