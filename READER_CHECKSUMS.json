@@ -6,9 +6,9 @@
       "path": "DominoLefschetz/fidelity.json",
       "source_sha256": "b6aa3da55d703021247215abd56d990e7da9425804682055db997dbfe6a5cc2d",
       "source_lines": 1167,
-      "reader_sha256": "821147692a2574198a042c2d111687a07ae53e094d96b4c97f3df4edabb76f29",
-      "reader_lines": 1155,
-      "summary": "9 internal workflow fields removed; 1 text field normalized"
+      "reader_sha256": "f0650b0bc1a8cd69ee9e65eb785e1eca7e77a14a6fe59b8e77b6d9c0a7c6f0d9",
+      "reader_lines": 1092,
+      "summary": "10 internal workflow fields removed; 1 text field normalized"
     },
     {
       "path": "DominoLefschetz/receipt.json",
