@@ -14,9 +14,9 @@
       "path": "DominoLefschetz/receipt.json",
       "source_sha256": "378ade2db7582bd138dff593c4137d27d1d9a51dd25b05be5aca98f9d98347c9",
       "source_lines": 11182,
-      "reader_sha256": "0c0150f261a2a93154e04307ed17a5cd21181057ad60c6febf74080b4a1c1447",
-      "reader_lines": 11167,
-      "summary": "12 internal workflow fields removed"
+      "reader_sha256": "197550a88cda4a1a2ca1c41dd57955319cdc9db8ee7d0d703cf7d13f6c23460f",
+      "reader_lines": 11165,
+      "summary": "14 internal workflow fields removed"
     },
     {
       "path": "README.md",
