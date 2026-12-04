@@ -17,6 +17,11 @@ lake build
 
 All 59 compared theorems in `Challenge.lean` (`comparator.json`) are proved unconditionally in pure-kernel Lean 4 + Mathlib (`DominoLefschetz.MainTheorems`, re-exported via `Solution.lean`), with non-vacuity witnesses and affirmative/negative definition tests in `DominoLefschetz/Sanity.lean` and complete `#print axioms` coverage in `DominoLefschetz/Verify.lean`. Residual external-literature and large-scale compute parts of four proved main results of the companion paper (`Prop. 7`, `Prop. 9`, `Prop. 13`, `Thm. 14`) rely on documented Mathlib and kernel-compute barriers in `DominoLefschetz/BARRIERS.md`.
 
+## Prior Work and Antecedents
+
+- **R. G. Donnelly**, *"Finite diamond-colored modular and distributive lattices with applications to combinatorial Lie representation theory"* (`https://arxiv.org/abs/1812.04434`) — Background source introducing the diamond-colored distributive lattice framework (distinct from the companion paper).
+- **R. P. Stanley**, *"Weyl groups, the hard Lefschetz theorem, and the Sperner property"* (SIAM J. Algebraic Discrete Methods 1 (1980), no. 2, 168-184) — Background source introducing the Hard Lefschetz / Peck poset framework (distinct from the companion paper).
+
 ## Provenance and Review Status
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.

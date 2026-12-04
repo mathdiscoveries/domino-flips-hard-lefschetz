@@ -78,7 +78,7 @@ Conjectures A–D, excluded from proved denominators).
   2. **Separate finite board census (`external_compute_scale`):** The 8-board single-`2s`-cube
      (`s ≤ 3`) exhaustive search across `{3×4, 4×4, 3×6, 3×8, 4×5, 5×4, 4×6, 6×4}` (`2` vs. `0`
      sign contradictions) and the lower-germ `Q_{\le d}` parameter-count comparison remain verified
-     in the companion exact-arithmetic script `compute.py`. (The `2,447 × 1,153` `L(3, 6)` Gordan
+     in the companion exact-arithmetic verification script archived at `https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`. (The `2,447 × 1,153` `L(3, 6)` Gordan
      dual certificate and `L(4, 4)` 14-term primal certificate are retired from this barrier and
      now proved unconditionally in pure-kernel Lean 4 as `C57`–`C58`.)
 
@@ -125,7 +125,7 @@ Conjectures A–D, excluded from proved denominators).
      `native_decide` exceeds kernel reduction limits.
   2. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
      2-bit state-parenthesization rules on `U_3`, and `0/698` subset-intersected / `720` ambient
-     Greene–Kleitman linear extensions on `P_{3, 6}`) remain verified in `compute.py`.
+     Greene–Kleitman linear extensions on `P_{3, 6}`) remain verified in the companion exact-arithmetic script (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`).
 
 ### 4. Theorem 14 (`thm_transfer_alg`, `outside_lean_class: external_literature_not_in_mathlib`)
 - **Already in pure-kernel Lean 4 (3 compared theorems `C52`–`C54`):**
