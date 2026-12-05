@@ -6,17 +6,17 @@
       "path": "DominoLefschetz/fidelity.json",
       "source_sha256": "b6aa3da55d703021247215abd56d990e7da9425804682055db997dbfe6a5cc2d",
       "source_lines": 1167,
-      "reader_sha256": "c56c30496e092bee074cd1187ea464a3366bd9c83fdab53222303064a4bca76f",
-      "reader_lines": 1090,
-      "summary": "12 internal workflow fields removed"
+      "reader_sha256": "4a7559e3f2df77517b4cadf73c1e625941c68a8244c5dd2cae97c24ae9faaee5",
+      "reader_lines": 1084,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "DominoLefschetz/receipt.json",
       "source_sha256": "378ade2db7582bd138dff593c4137d27d1d9a51dd25b05be5aca98f9d98347c9",
       "source_lines": 11182,
-      "reader_sha256": "197550a88cda4a1a2ca1c41dd57955319cdc9db8ee7d0d703cf7d13f6c23460f",
-      "reader_lines": 11165,
-      "summary": "14 internal workflow fields removed"
+      "reader_sha256": "72d5f734c630daf4d969675aa96af65c37cb2e862717552afe61a5580ad6d8dc",
+      "reader_lines": 11164,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
