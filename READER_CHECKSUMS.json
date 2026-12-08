@@ -3,6 +3,14 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
   "files": [
     {
+      "path": "CITATION.cff",
+      "source_sha256": "f34104299fbd5d97c18cc6c1ba68d1026870c5cc314bfa2a53590c198cabb90a",
+      "source_lines": 10,
+      "reader_sha256": "e1b2ddcd77b86999ace1d3abf87a93bb8435d0ada440153dc7dde7a1d1394900",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "DominoLefschetz/fidelity.json",
       "source_sha256": "b6aa3da55d703021247215abd56d990e7da9425804682055db997dbfe6a5cc2d",
       "source_lines": 1167,
