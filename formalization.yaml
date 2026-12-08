@@ -37,16 +37,36 @@ sources:
   - title: "Weyl groups, the hard Lefschetz theorem, and the Sperner property"
     authors:
       - "R. P. Stanley"
+    id: "https://doi.org/10.1137/0601021"
     type: paper
     location: "SIAM J. Algebraic Discrete Methods 1 (1980), no. 2, 168-184"
     relationship: background
     author_endorsement: not-contacted
     note: "Background source introducing the Hard Lefschetz / Peck poset framework (distinct from the companion paper)."
+  - title: "Conway's tiling groups"
+    authors:
+      - "W. P. Thurston"
+    id: "https://doi.org/10.1080/00029890.1990.11995660"
+    type: paper
+    location: "Amer. Math. Monthly 97 (1990), no. 8, 757-773"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source introducing checkerboard Thurston height functions and flip connectivity on simply connected regions (distinct from the companion paper)."
+  - title: "Binomial ideals"
+    authors:
+      - "D. Eisenbud"
+      - "B. Sturmfels"
+    id: "https://doi.org/10.1215/S0012-7094-96-08401-X"
+    type: paper
+    location: "Duke Math. J. 84 (1996), no. 1, 1-45 (Corollary 2.2)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background reference for Laurent binomial ideal primary decomposition and character-group torsion (cited for the residual scheme-theoretic barrier in DominoLefschetz/BARRIERS.md; distinct from the companion paper)."
 
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only). Proves 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection (59 compared theorems total; 510 verified declarations in Verify.lean; 304 Sanity theorems) unconditionally in pure-kernel Lean 4."
+  scope: "Lean 4 + Mathlib formalization whose Solution.lean and supporting DominoLefschetz proof library prove all 59 compared theorems (with 510 declarations explicitly listed in DominoLefschetz/Verify.lean and 304 Sanity theorems in DominoLefschetz/Sanity.lean) unconditionally in pure-kernel Lean 4 using zero sorry, zero native_decide, and standard axioms only. Comparator checks Solution.lean against Challenge.lean (which intentionally holds 59 sorry specification placeholders) per comparator.json; Palomar submission is pending. Covers 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -56,23 +76,23 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with the Lean 4 kernel (lake build, Verify.lean) and Palomar Comparator; individual AI model versions and session logs are unrecorded in this archive."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build, DominoLefschetz/Verify.lean) and Comparator configuration for Palomar submission; individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "cloud and local machines"
-      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed by the Lean 4 kernel and Palomar Comparator."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel and Palomar Comparator verification takes place in the Palomar submission pipeline."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks) and Palomar Comparator performed mechanical proof checking. Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and DominoLefschetz/Verify.lean axiom checks) performed local mechanical proof checking; Palomar Comparator verification takes place upon submission to the Palomar Registry (no completed Palomar mechanical report is pinned in this repository). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "DominoElem m n models the interior flip-height join-irreducible poset P_{m, n} directly via the closed-form height bounds hMin, hMax, and directed Thurston Lipschitz metric dTh rather than constructing planar domino graph matchings from scratch. Pure-kernel Lean 4 proves unconditionally for all m, n >= 3 with mn even the complete finite-grid Thurston height-to-ideal order isomorphism (thurston_poset_bijection) as well as validity/minimality of hMin and |J(P_{3, 2k})| = 11, 41, ..., 29,681 for k = 2..8 matching OEIS A001835; only the classical planar matching graph-to-height correspondence itself is cross-checked on 9 boards in the companion archive. Residual external-literature and large-scale compute parts of four proved main results of the companion paper (Propositions 7, 9, 13 and Theorem 14) remain outside Lean due to Mathlib and kernel-compute barriers documented in DominoLefschetz/BARRIERS.md."
+  divergences: "DominoElem m n models the interior flip-height join-irreducible poset P_{m, n} directly via the closed-form height bounds hMin, hMax, and directed Thurston Lipschitz metric dTh rather than constructing planar domino graph matchings from scratch. Pure-kernel Lean 4 proves unconditionally for all m, n >= 3 with mn even the complete finite-grid Thurston height-to-ideal order isomorphism (thurston_poset_bijection) as well as validity/minimality of hMin and |J(P_{3, 2k})| = 11, 41, ..., 29,681 for k = 2..8 matching OEIS A001835; the classical planar matching graph-to-height correspondence itself is reported as an external 9-board check in the companion materials (absent from this standalone package and not independently confirmed from this record). Residual external-literature and large-scale compute parts of four proved main results of the companion paper (Propositions 7, 9, 13 and Theorem 14) remain outside Lean due to Mathlib and kernel-compute barriers documented in DominoLefschetz/BARRIERS.md."
 
 review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Checked via DominoLefschetz/Verify.lean (zero sorry, zero native_decide, standard axioms only); not yet submitted for independent Palomar mechanical Lean checking and automated editorial review. An automated statement-fidelity assessment mapped the 59 formal Lean theorem statements against their informal mathematical statements; the pinned DominoLefschetz/fidelity.json records the claim-mapping ledger, non-vacuity witness references, domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
+  notes: "Solution.lean and the supporting DominoLefschetz proof library prove all 59 compared theorems (510 declarations explicitly listed in DominoLefschetz/Verify.lean) using zero sorry, zero native_decide, and standard axioms only; Challenge.lean intentionally holds 59 sorry specification placeholders checked against Solution.lean by Comparator per comparator.json. The package is not yet submitted to the Palomar Registry, and Comparator verification takes place in the Palomar submission pipeline upon submission. An automated statement-fidelity assessment mapped the 59 formal Lean theorem statements against their informal mathematical statements; the pinned DominoLefschetz/fidelity.json records the claim-mapping ledger, non-vacuity witness references, and domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "DominoLefschetz.Statement"

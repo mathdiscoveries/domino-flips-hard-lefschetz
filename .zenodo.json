@@ -6,7 +6,7 @@
     }
   ],
   "title": "Rectangular Domino Flip Lattices (Width >= 3): Cover-Supported sl_2 Obstructions, Dipole Operators, and Width-3 Unimodality",
-  "description": "Lean 4 + Mathlib formalization (domino-flips-hard-lefschetz; 59 compared theorems, 510 verified declarations; zero sorry, zero native_decide, standard axioms only). Proves 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14 (including the elementary complex square-rule group splitting G = T x (Z/2Z)^t, the 2,447 x 1,153 L(3, 6) local Laurent Gordan dual obstruction vs. the 14-term L(4, 4) primal certificate, and the universal 0 <= p <= m Markov-fiber Phi(B(m, p)) SCD/unimodality iff), and 17 additional structural theorems (including the universally quantified finite-grid Thurston height-to-ideal bijection) unconditionally in pure-kernel Lean 4. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Lean 4 + Mathlib formalization (domino-flips-hard-lefschetz; 59 compared theorems, 510 declarations explicitly listed in DominoLefschetz/Verify.lean; Solution.lean and the DominoLefschetz proof library use zero sorry, zero native_decide, and standard axioms only, while Challenge.lean intentionally holds 59 sorry specification placeholders checked against Solution.lean by Comparator). Proves 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14 (including the elementary complex square-rule group splitting G = T x (Z/2Z)^t, the 2,447 x 1,153 L(3, 6) local Laurent Gordan dual obstruction vs. the 14-term L(4, 4) primal certificate, and the universal 0 <= p <= m Markov-fiber Phi(B(m, p)) SCD/unimodality iff), and 17 additional structural theorems (including the universally quantified finite-grid Thurston height-to-ideal bijection) unconditionally in pure-kernel Lean 4. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -26,6 +26,26 @@
       "identifier": "https://mathdiscoveries.org/results/domino-flips-hard-lefschetz",
       "relation": "isSupplementTo",
       "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1812.04434",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1137/0601021",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/00029890.1990.11995660",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1215/S0012-7094-96-08401-X",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

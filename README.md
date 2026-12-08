@@ -1,6 +1,6 @@
 # Rectangular Domino Flip Lattices (Width >= 3): Cover-Supported `sl_2` Obstructions, Dipole Operators, and Width-3 Unimodality
 
-Lean 4 + Mathlib formalization packaged for the Palomar Registry (`DominoLefschetz`, 59 compared theorems covering 10 of 14 main results [12 declarations], all 3 supporting lemmas [4 declarations: Lemmas 18, 21, 22], 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection [Proposition 19]; 510 verified `#print axioms` declarations in `Verify.lean`, 304 Sanity theorems in `Sanity.lean`; zero `sorry`, zero `native_decide`, standard axioms only).
+Lean 4 + Mathlib formalization packaged for the Palomar Registry (`DominoLefschetz`). `Challenge.lean` is the specification containing 59 intentional `sorry` placeholders checked against `Solution.lean` by Comparator per `comparator.json`; `Solution.lean` and the supporting `DominoLefschetz` proof library (`510` declarations explicitly listed in `DominoLefschetz/Verify.lean`, `304` Sanity theorems in `DominoLefschetz/Sanity.lean`) prove all 59 compared theorems — covering 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations: Lemmas 18, 21, 22), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection (Proposition 19) — with zero `sorry`, zero `native_decide`, and standard axioms `{propext, Classical.choice, Quot.sound}` only (Palomar submission is pending).
 
 - **Author / Maintainer:** Tyler B. Hughes
 - **Companion page:** https://mathdiscoveries.org/results/domino-flips-hard-lefschetz
@@ -20,10 +20,12 @@ All 59 compared theorems in `Challenge.lean` (`comparator.json`) are proved unco
 ## Prior Work and Antecedents
 
 - **R. G. Donnelly**, *"Finite diamond-colored modular and distributive lattices with applications to combinatorial Lie representation theory"* (`https://arxiv.org/abs/1812.04434`) — Background source introducing the diamond-colored distributive lattice framework (distinct from the companion paper).
-- **R. P. Stanley**, *"Weyl groups, the hard Lefschetz theorem, and the Sperner property"* (SIAM J. Algebraic Discrete Methods 1 (1980), no. 2, 168-184) — Background source introducing the Hard Lefschetz / Peck poset framework (distinct from the companion paper).
+- **R. P. Stanley**, *"Weyl groups, the hard Lefschetz theorem, and the Sperner property"* (`https://doi.org/10.1137/0601021`, SIAM J. Algebraic Discrete Methods 1 (1980), no. 2, 168-184) — Background source introducing the Hard Lefschetz / Peck poset framework (distinct from the companion paper).
+- **W. P. Thurston**, *"Conway's tiling groups"* (`https://doi.org/10.1080/00029890.1990.11995660`, Amer. Math. Monthly 97 (1990), no. 8, 757-773) — Background source introducing checkerboard Thurston height functions and flip connectivity (distinct from the companion paper).
+- **D. Eisenbud and B. Sturmfels**, *"Binomial ideals"* (`https://doi.org/10.1215/S0012-7094-96-08401-X`, Duke Math. J. 84 (1996), no. 1, 1-45) — Background reference for Laurent binomial ideal primary decomposition cited for the residual scheme-theoretic barrier in `DominoLefschetz/BARRIERS.md` (distinct from the companion paper).
 
 ## Provenance and Review Status
 
-Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
+Generated and checked by AI systems. No human mathematician has yet refereed the proof. Palomar submission is pending; mechanical Lean checking and automated editorial review take place in the Palomar submission pipeline upon submission.
 
 Note: Checksums printed in the paper or companion dossier identify the audited source files; `READER_CHECKSUMS.json` maps each modified file to the reader copy supplied here.

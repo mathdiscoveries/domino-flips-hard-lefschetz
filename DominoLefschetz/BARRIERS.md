@@ -15,8 +15,8 @@ Conjectures A–D, excluded from proved denominators).
 - **Formalized in pure-kernel Lean 4 + Mathlib (`10` of `14` main results = `12` compared
   declarations, `3` of `3` supporting lemmas = `4` compared declarations, `26` Lean-proved
   sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and `17` additional structural theorems
-  across Tracks 1, 3, and 4 = `59` compared theorems in `Challenge.lean` / `comparator.json`;
-  `510` `#print axioms` declarations in `Verify.lean`; `304` Sanity theorems in `Sanity.lean`):**
+  across Tracks 1, 3, and 4 = `59` compared theorems checked against `Challenge.lean` via `Solution.lean` / `comparator.json`;
+  `510` declarations explicitly listed for `#print axioms` in `DominoLefschetz/Verify.lean`; `304` Sanity theorems in `DominoLefschetz/Sanity.lean`):**
   `Thm. 1`, `Cor. 2`, `Cor. 3`, `Thm. 4`, `Thm. 5`, `Prop. 6`, `Thm. 8`, `Thm. 10`, `Thm. 11`,
   `Thm. 12`, `Lem. 18`, `Lem. 21`, `Lem. 22`, the universally quantified finite-grid Thurston
   height-to-ideal order isomorphism (`Prop. 19`, `thurston_poset_bijection`), and the algebraic
@@ -24,8 +24,8 @@ Conjectures A–D, excluded from proved denominators).
   `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t`, the `2,447 × 1,153` `L(3, 6)` degree-1 local Laurent
   Gordan dual obstruction, and the contrasting `L(4, 4)` 14-term primal certificate), `Prop. 9(1)`,
   `Prop. 13` (universal `0 ≤ p ≤ m` Markov extension fiber `Φ(B(m, p))` unimodality and
-  intra-fiber SCD classification), and `Thm. 14(1)–(2)`. Zero `sorry`, zero `native_decide`,
-  standard axioms `{propext, Quot.sound, Classical.choice}` only.
+  intra-fiber SCD classification), and `Thm. 14(1)–(2)`. `Solution.lean` and the `DominoLefschetz` library use zero `sorry`, zero `native_decide`,
+  and standard axioms `{propext, Quot.sound, Classical.choice}` only (`Challenge.lean` intentionally holds 59 `sorry` specification placeholders).
 - **Remaining partially or non-Lean main results (`4` of `14`, plus `1` open block):** documented
   below with their narrowed residual `outside_lean_class` (`external_literature_not_in_mathlib`
   or `external_compute_scale`) and concrete Mathlib / Lean-kernel compute barriers.
@@ -77,8 +77,8 @@ Conjectures A–D, excluded from proved denominators).
      available in Mathlib v4.35.0.
   2. **Separate finite board census (`external_compute_scale`):** The 8-board single-`2s`-cube
      (`s ≤ 3`) exhaustive search across `{3×4, 4×4, 3×6, 3×8, 4×5, 5×4, 4×6, 6×4}` (`2` vs. `0`
-     sign contradictions) and the lower-germ `Q_{\le d}` parameter-count comparison remain verified
-     in the companion exact-arithmetic verification script archived at `https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`. (The `2,447 × 1,153` `L(3, 6)` Gordan
+     sign contradictions) and the lower-germ `Q_{\le d}` parameter-count comparison are reported as
+     external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record. (The `2,447 × 1,153` `L(3, 6)` Gordan
      dual certificate and `L(4, 4)` 14-term primal certificate are retired from this barrier and
      now proved unconditionally in pure-kernel Lean 4 as `C57`–`C58`.)
 
@@ -125,7 +125,7 @@ Conjectures A–D, excluded from proved denominators).
      `native_decide` exceeds kernel reduction limits.
   2. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
      2-bit state-parenthesization rules on `U_3`, and `0/698` subset-intersected / `720` ambient
-     Greene–Kleitman linear extensions on `P_{3, 6}`) remain verified in the companion exact-arithmetic script (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`).
+     Greene–Kleitman linear extensions on `P_{3, 6}`) are reported as external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record.
 
 ### 4. Theorem 14 (`thm_transfer_alg`, `outside_lean_class: external_literature_not_in_mathlib`)
 - **Already in pure-kernel Lean 4 (3 compared theorems `C52`–`C54`):**
@@ -185,5 +185,4 @@ path bound, `h_min ≤ h ≤ h_max`, `h ≡ h_min (mod 4)`, mutually inverse map
 correspondence of Hasse covers `I ⋖ J` with single `+4` interior plaquette height flips), plus
 `|J(P_{3, 2k})| = 11, 41, …, 29,681` for `k = 2..8` (`domino3_card_values_to_3x16`), matching the
 known width-3 planar domino tiling counts (OEIS A001835). Only the classical Thurston planar
-domino-matching graph-to-height correspondence itself remains outside Lean (cross-checked on 9
-boards in the companion verification archive).
+domino-matching graph-to-height correspondence itself remains outside Lean (reported as an external 9-board check in the companion materials, absent from this standalone package and not confirmed from this record).
