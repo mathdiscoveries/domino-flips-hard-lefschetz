@@ -3,6 +3,14 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
   "files": [
     {
+      "path": "CITATION.cff",
+      "source_sha256": "f34104299fbd5d97c18cc6c1ba68d1026870c5cc314bfa2a53590c198cabb90a",
+      "source_lines": 10,
+      "reader_sha256": "e1b2ddcd77b86999ace1d3abf87a93bb8435d0ada440153dc7dde7a1d1394900",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "DominoLefschetz/BARRIERS.md",
       "source_sha256": "bc41d42fa33478f01e1e372ea63c684dfb0ce0b961f3c601a8c03890afebf78c",
       "source_lines": 188,

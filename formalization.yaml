@@ -19,12 +19,12 @@ sources:
   - title: "Cover-Supported sl_2 Obstructions, Width-3 Unimodality, and Transpose-Covariant Dipole Operators on Domino Lattices"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/domino-flips-hard-lefschetz"
+    id: "https://doi.org/10.5281/zenodo.25024239"
     type: paper
-    location: "https://mathdiscoveries.org/results/domino-flips-hard-lefschetz"
+    location: "https://doi.org/10.5281/zenodo.25024239"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper proves 14 main results and 3 supporting lemmas (Lemmas 18, 21, 22) plus Proposition 19; this Lean 4 + Mathlib package formalizes 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection (59 compared theorems total) unconditionally in pure-kernel Lean 4, while residual external-literature and large-scale compute parts of 4 main results remain outside Lean due to irreducible Mathlib and kernel-compute barriers documented in DominoLefschetz/BARRIERS.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "The companion paper proves 14 main results and 3 supporting lemmas (Lemmas 18, 21, 22) plus Proposition 19; this Lean 4 + Mathlib package formalizes 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection (59 compared theorems total) unconditionally in pure-kernel Lean 4, while residual external-literature and large-scale compute parts of 4 main results remain outside Lean due to irreducible Mathlib and kernel-compute barriers documented in DominoLefschetz/BARRIERS.md. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/domino-flips-hard-lefschetz."
   - title: "Finite diamond-colored modular and distributive lattices with applications to combinatorial Lie representation theory"
     authors:
       - "R. G. Donnelly"
