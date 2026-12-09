@@ -12,9 +12,9 @@
     },
     {
       "path": "DominoLefschetz/README.md",
-      "source_sha256": "e59a1f443c8f48543e1eb6feacc2b4080d990d215c9131f7f08cd2d630d90368",
+      "source_sha256": "f9cf05b79f4a01b3e8e3b1ffdf337e42c4aa782d48041d98a00e9d21cd1e4bfd",
       "source_lines": 126,
-      "reader_sha256": "08b998ca40362b52f659c5c1e967bc2dbdb9e171ffd4c1dcb47c01ead373e4a7",
+      "reader_sha256": "5d1edda890cca9e9f4a327d24433f52528bdcbaa9fe0f384a3840d40578611e1",
       "reader_lines": 126,
       "summary": "standalone reader metadata export"
     },
