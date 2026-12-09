@@ -1,15 +1,7 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
   "files": [
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "f34104299fbd5d97c18cc6c1ba68d1026870c5cc314bfa2a53590c198cabb90a",
-      "source_lines": 10,
-      "reader_sha256": "e1b2ddcd77b86999ace1d3abf87a93bb8435d0ada440153dc7dde7a1d1394900",
-      "reader_lines": 11,
-      "summary": "standalone reader metadata export"
-    },
     {
       "path": "DominoLefschetz/BARRIERS.md",
       "source_sha256": "bc41d42fa33478f01e1e372ea63c684dfb0ce0b961f3c601a8c03890afebf78c",
@@ -46,7 +38,7 @@
       "path": "README.md",
       "source_sha256": "dc55ab90fe295055c0a4fbbae3182acbbdb63b8c5e4265665535237db5b7c250",
       "source_lines": 29,
-      "reader_sha256": "45afaf14d78ed784dbb1cafef27b199b27027d4b01c7cf3934e5a4f6826b6a11",
+      "reader_sha256": "088473513504331f71048eb355ccaafb18dce005860e25a5b6966977dc875032",
       "reader_lines": 31,
       "summary": "reader checksum note added"
     }
