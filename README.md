@@ -23,6 +23,7 @@ All 59 compared theorems in `Challenge.lean` (`comparator.json`) are proved unco
 - **R. P. Stanley**, *"Weyl groups, the hard Lefschetz theorem, and the Sperner property"* (`https://doi.org/10.1137/0601021`, SIAM J. Algebraic Discrete Methods 1 (1980), no. 2, 168-184) — Background source introducing the Hard Lefschetz / Peck poset framework (distinct from the companion paper).
 - **W. P. Thurston**, *"Conway's tiling groups"* (`https://doi.org/10.1080/00029890.1990.11995660`, Amer. Math. Monthly 97 (1990), no. 8, 757-773) — Background source introducing checkerboard Thurston height functions and flip connectivity (distinct from the companion paper).
 - **D. Eisenbud and B. Sturmfels**, *"Binomial ideals"* (`https://doi.org/10.1215/S0012-7094-96-08401-X`, Duke Math. J. 84 (1996), no. 1, 1-45) — Background reference for Laurent binomial ideal primary decomposition cited for the residual scheme-theoretic barrier in `DominoLefschetz/BARRIERS.md` (distinct from the companion paper).
+- **N. Harman, R. Rosas, C. Troutman III, and C. Wu**, *"Strong sl_2 actions and symmetric chain decompositions"* (`https://arxiv.org/abs/2610.24148`, preprint, October 2026, 36 pp.) — Full text read (arXiv:2610.24148v1); background reference on zero-permitted strong sl_2-actions and symmetric chain decompositions cited in the companion paper (distinct from the companion paper).
 
 ## Provenance and Review Status
 

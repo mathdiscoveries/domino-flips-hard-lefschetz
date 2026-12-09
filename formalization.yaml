@@ -62,6 +62,18 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background reference for Laurent binomial ideal primary decomposition and character-group torsion (cited for the residual scheme-theoretic barrier in DominoLefschetz/BARRIERS.md; distinct from the companion paper)."
+  - title: "Strong sl_2 actions and symmetric chain decompositions"
+    authors:
+      - "N. Harman"
+      - "R. Rosas"
+      - "C. Troutman III"
+      - "C. Wu"
+    id: "https://arxiv.org/abs/2610.24148"
+    type: paper
+    location: "arXiv:2610.24148v1 (16 October 2026), 36 pp."
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read (arXiv:2610.24148v1, Def. 1.1, Prop. 2.2). Background reference on zero-permitted strong sl_2-actions and symmetric chain decompositions cited in the companion paper (distinct from the companion paper)."
 
 related_formalizations: []
 
