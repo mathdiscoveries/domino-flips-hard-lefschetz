@@ -386,7 +386,7 @@ theorem exists_min_domino34 : ∃ u : DominoElem 3 4, IsPosetMin (dominoLe 3 4) 
   intro z hz
   exact hz.not_ge (hu' (Finset.mem_univ z) hz.le)
 
-/-! ## 2. Definition Tests (Affirmative and Negative for All 61 Public Declarations) -/
+/-! ## 2. Definition Tests (Specification Definitions; Pinned Receipt Records 125 Affirmative and 116 Negative Tests across Challenge.lean's 121 Public Definitions/Abbreviations/Structures plus 15 Instances) -/
 
 theorem strictRel_pos : StrictRel (· ≤ · : ℕ → ℕ → Prop) 0 1 :=
   ⟨Nat.zero_le 1, by omega⟩

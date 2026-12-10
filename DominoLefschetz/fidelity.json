@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "DominoLefschetz",
   "spec_module": "Challenge",
-  "sources_sha256": "02f86a0f11add88b0c31353ace26be8192f9ee76d6002be346fe95dd557d2443",
+  "sources_sha256": "71244396cfafb31648abf2f3aa29985b248cb376f637336b7d67ebb450f0d06a",
   "external_hypotheses": [],
   "claims": [
     {
@@ -762,7 +762,7 @@
     {
       "id": "C59",
       "label": "Proposition 13",
-      "informal_statement": "For all natural numbers `0 <= p <= m` (including `p = 0` and `m = p = 0`), the one-step Markov extension fiber `Phi(B(m, p))` has symmetric ranks `d_{-s} = d_s`, admits an intra-fiber symmetric chain decomposition iff `p <= 3`, is rank-unimodal iff `p <= 3`, and exhibits the exact bimodal dip `d_{-(m-1)} = 4`, `d_0 = 3`, `d_{m-1} = 4` whenever `4 <= p <= m`.",
+      "informal_statement": "For all natural numbers `0 <= p <= m` (including `p = 0` and `m = p = 0`), the abstract five-slice graded poset model `markovFiberSet m p` in `[-m, m] x [-2, 2]` has symmetric ranks `d_{-s} = d_s`, admits an intra-fiber symmetric chain decomposition iff `p <= 3`, is rank-unimodal iff `p <= 3`, and exhibits the exact bimodal dip `d_{-(m-1)} = 4`, `d_0 = 3`, `d_{m-1} = 4` whenever `4 <= p <= m` (the companion paper's balanced-chain definition and rank-preserving order isomorphism with actual one-step `MarkovWords` extensions remain outside Lean).",
       "lean_theorem": "DominoLefschetz.Statement.markovFiber_scd_unimodal_iff",
       "lean_statement_sha256": "e7ccb510a75c2d38e65b7ad5abf9a1cfb19c134caf9a2eb880384cd52f6ab8a3",
       "binders": 3,
@@ -782,7 +782,7 @@
       "role": "main",
       "is_main": true,
       "outside_lean_class": "external_literature_not_in_mathlib",
-      "outside_lean_barrier": "Mathlib v4.35.0 has neither binomial lattice-ideal primary decomposition (Eisenbud and Sturmfels, Binomial ideals, Duke Math. J. 84 (1996), Corollary 2.2) nor rectangular ℤ-Smith Normal Form invariant factors, which the scheme-theoretic reading of the saturated lattice ideal needs. The 8-board single-2s-cube census and the lower-germ parameter counts are finite exact-arithmetic computations kept in the companion verification archive. The group splitting and both local Laurent certificates are already proved as C56 to C58 (DominoLefschetz/BARRIERS.md, section 1)."
+      "outside_lean_barrier": "Mathlib v4.35.0 has neither binomial lattice-ideal primary decomposition (Eisenbud and Sturmfels, Binomial ideals, Duke Math. J. 84 (1996), Corollary 2.2) nor rectangular ℤ-Smith Normal Form invariant factors, which are needed for the scheme-theoretic reading of the lattice ideal I_{L_S} in ℂ[x_e^{+-1}] defined by the (in general non-saturated) square-rule row lattice L_S = im_ℤ(M(S)^T) localized at the coordinate variables (equivalently polynomial-ring ideal saturation at the product of variables, distinct from saturating the exponent lattice L_S in ℤ^E whose Laurent ideal over ℂ is prime). The 8-board single-2s-cube census and the lower-germ parameter counts are finite exact-arithmetic computations kept in the companion verification archive. The group splitting and both local Laurent certificates are already proved as C56 to C58 (DominoLefschetz/BARRIERS.md, section 1)."
     },
     {
       "id": "E2",
@@ -799,14 +799,14 @@
     {
       "id": "E3",
       "label": "Proposition 13 residual",
-      "informal_statement": "**Proposition 13 (`prop_width3_scd_frontier`, residual parts; 1 universal Lean sub-theorem in `C59`; barrier `external_compute_scale`):** The universal `0 <= p <= m` Markov fiber `Phi(B(m, p))` unimodality and intra-fiber SCD iff `p <= 3` classification is proved unconditionally in Lean as `C59`; remaining outside Lean are the finite local barrier censuses (`0/6,144` local state-parenthesization rules on `U_3`, `0/698` subset-intersected Greene–Kleitman linear extensions on `P_{3, 6}`, `0/4` greedy peelings on `W_3`) and 15/15 exact certified SCDs up to `3 x 16` (`29,681` tilings, `2,577` chains) via middle-outward simultaneous Dinic max-flow.",
+      "informal_statement": "**Proposition 13 (`prop_width3_scd_frontier`, residual parts; 1 universal Lean sub-theorem in `C59`; barrier `external_compute_scale`):** The universal `0 <= p <= m` unimodality and intra-fiber SCD iff `p <= 3` classification for the abstract five-slice graded poset model `markovFiberSet m p` is proved unconditionally in Lean as `C59`; remaining outside Lean are the companion paper's balanced-chain definition and rank-preserving order isomorphism identifying actual one-step `MarkovWords` extensions with `markovFiberSet m p`, the finite local barrier censuses (`0/6,144` local state-parenthesization rules on `U_3`, `0/698` subset-intersected Greene–Kleitman linear extensions on `P_{3, 6}`, `0/4` greedy peelings on `W_3`), and 15/15 exact certified SCDs up to `3 x 16` (`29,681` tilings, `2,577` chains) via middle-outward simultaneous Dinic max-flow.",
       "lean_theorem": null,
       "fidelity": "unformalized",
       "counts_as_lean": false,
       "role": "main",
       "is_main": true,
       "outside_lean_class": "external_compute_scale",
-      "outside_lean_barrier": "The 15/15 certified symmetric chain decompositions up to 3 × 16 (29,681 tilings partitioned into 2,577 chains, found by Dinic max-flow) and the finite local barrier censuses (0/6,144 parenthesization rules on U_3, 0/698 Greene–Kleitman extensions on P_{3,6}, 0/4 greedy peelings on W_3) would have to be encoded and checked inside the kernel, which exceeds kernel reduction limits without native_decide (DominoLefschetz/BARRIERS.md, section 3)."
+      "outside_lean_barrier": "The 15/15 certified symmetric chain decompositions up to 3 × 16 (29,681 tilings partitioned into 2,577 chains, found by Dinic max-flow) and the finite local barrier censuses (0/6,144 parenthesization rules on U_3, 0/698 Greene–Kleitman extensions on P_{3,6}, 0/4 greedy peelings on W_3) would have to be encoded and checked inside the kernel, which exceeds kernel reduction limits without native_decide; the balanced-chain definition and rank-preserving order isomorphism linking actual one-step MarkovWords extensions to the abstract five-slice model markovFiberSet m p also remain in the companion paper outside Lean (DominoLefschetz/BARRIERS.md, section 3)."
     },
     {
       "id": "E4",
@@ -1080,6 +1080,5 @@
       "line": 541,
       "justification": "8 - 2 * (i.1 : ℤ) and 2 - 2 * ((i.1 : ℤ) - 9) are ℤ arithmetic after casting."
     }
-  ],
-  "shipped_source_files": 22
+  ]
 }

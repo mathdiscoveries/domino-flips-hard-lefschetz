@@ -623,7 +623,7 @@ def localLaurentRowEval {P : Type} [Fintype P] [DecidableEq P] (le : P → P →
   (∑ w ∈ Finset.univ.filter (fun w : P => IsAddable I w),
     v (some w, fun a b => m a b + edgeRatioExp le I w a b)) +
   (((Fintype.card P : ℤ) - 2 * (I.1.card : ℤ) : ℤ) : R) * v (none, m)
-/-- Membership predicate for the one-step Markov extension fiber `Φ(B(m, p))` of a balanced symmetric chain `B(m, p)` (`0 ≤ p ≤ m`): integer pairs `(r, y) ∈ [-m, m] × [-2, 2]` with `y ≥ -1 - 1_{r < -m + p}` and `y ≤ 1 + 1_{r > m - p}`. -/
+/-- Membership predicate for the abstract five-slice graded poset model `markovFiberSet m p` (`0 ≤ p ≤ m`): integer pairs `(r, y) ∈ [-m, m] × [-2, 2]` with `y ≥ -1 - 1_{r < -m + p}` and `y ≤ 1 + 1_{r > m - p}`. In the companion paper this five-slice model represents the one-step extension fiber `Φ(B(m, p))` of a balanced symmetric chain; the balanced-chain condition and rank-preserving order isomorphism from actual `MarkovWords` extensions to this five-slice model are proved in the companion paper outside Lean. -/
 def IsMarkovFiberElem (m p : ℕ) (x : ℤ × ℤ) : Prop :=
   -(m : ℤ) ≤ x.1 ∧ x.1 ≤ (m : ℤ) ∧
   (if x.1 < -(m : ℤ) + (p : ℤ) then (-2 : ℤ) else -1) ≤ x.2 ∧
@@ -634,25 +634,25 @@ instance instDecidableIsMarkovFiberElem (m p : ℕ) (x : ℤ × ℤ) :
     -(m : ℤ) ≤ x.1 ∧ x.1 ≤ (m : ℤ) ∧
     (if x.1 < -(m : ℤ) + (p : ℤ) then (-2 : ℤ) else -1) ≤ x.2 ∧
     x.2 ≤ (if (m : ℤ) - (p : ℤ) < x.1 then (2 : ℤ) else 1)))
-/-- Finite set of elements of the one-step Markov extension fiber `Φ(B(m, p))` inside `ℤ × ℤ`. -/
+/-- Finite set of elements of the abstract five-slice graded poset model `markovFiberSet m p` inside `ℤ × ℤ`. -/
 def markovFiberSet (m p : ℕ) : Finset (ℤ × ℤ) :=
   (Finset.product (Finset.Icc (-(m : ℤ)) (m : ℤ)) (Finset.Icc (-2 : ℤ) 2)).filter
     (fun x => IsMarkovFiberElem m p x)
-/-- Componentwise partial order `(r₁, y₁) ≤ (r₂, y₂)` on `Φ(B(m, p))`. -/
+/-- Componentwise partial order `(r₁, y₁) ≤ (r₂, y₂)` on `markovFiberSet m p`. -/
 def markovFiberLe (x y : ℤ × ℤ) : Prop :=
   x.1 ≤ y.1 ∧ x.2 ≤ y.2
-/-- Centered rank `r + y` of an element `(r, y) ∈ Φ(B(m, p))`. -/
+/-- Centered rank `r + y` of an element `(r, y) ∈ markovFiberSet m p`. -/
 def markovFiberRank (x : ℤ × ℤ) : ℤ :=
   x.1 + x.2
-/-- Cardinality `d_s = |{(r, y) ∈ Φ(B(m, p)) : r + y = s}|` of centered rank level `s`. -/
+/-- Cardinality `d_s = |{(r, y) ∈ markovFiberSet m p : r + y = s}|` of centered rank level `s`. -/
 def markovFiberLevelCard (m p : ℕ) (s : ℤ) : ℕ :=
   ((markovFiberSet m p).filter (fun x => markovFiberRank x = s)).card
-/-- Rank unimodality of the fiber `Φ(B(m, p))`: there exists a peak `s₀ : ℤ` such that `d_s` is weakly increasing for `s ≤ s₀` and weakly decreasing for `s ≥ s₀`. -/
+/-- Rank unimodality of the five-slice model `markovFiberSet m p`: there exists a peak `s₀ : ℤ` such that `d_s` is weakly increasing for `s ≤ s₀` and weakly decreasing for `s ≥ s₀`. -/
 def IsMarkovFiberUnimodal (m p : ℕ) : Prop :=
   ∃ s₀ : ℤ,
     (∀ a b : ℤ, a ≤ b → b ≤ s₀ → markovFiberLevelCard m p a ≤ markovFiberLevelCard m p b) ∧
     (∀ a b : ℤ, s₀ ≤ a → a ≤ b → markovFiberLevelCard m p b ≤ markovFiberLevelCard m p a)
-/-- An intra-fiber symmetric chain in `Φ(B(m, p))`: a nonempty subset `C ⊆ Φ(B(m, p))` that is totally ordered componentwise and spans every integer rank in a centered symmetric interval `[-L, L]` (so consecutive elements automatically differ by a cover step `(1, 0)` or `(0, 1)`). -/
+/-- An intra-fiber symmetric chain in `markovFiberSet m p`: a nonempty subset `C ⊆ markovFiberSet m p` that is totally ordered componentwise and spans every integer rank in a centered symmetric interval `[-L, L]` (so consecutive elements automatically differ by a cover step `(1, 0)` or `(0, 1)`). -/
 def IsMarkovFiberSymChain (m p : ℕ) (C : Finset (ℤ × ℤ)) : Prop :=
   C.Nonempty ∧
   C ⊆ markovFiberSet m p ∧
@@ -840,7 +840,7 @@ theorem domino3x6_localLaurent_gordan_nogo : (∃ G : Finset (LowerIdeal (domino
 /-- Proposition 7(3) (`4 × 4` 14-Term Degree-1 Local Laurent Primal Certificate): contrasting with `domino3x6_localLaurent_gordan_nogo`, on `L(4, 4)` there exists a 14-element set `S` of allowed local Laurent generators (`IsLocalLaurentMult (dominoLe 4 4)`) whose all-`(-1)` linear combination `w μ = ∑ g ∈ S, (-1) * localLaurentCoeff (dominoLe 4 4) g.1 g.2 μ` is everywhere nonnegative (`0 ≤ w μ`), strictly positive on exactly 6 monomials, and has exact total positive weight `8`. -/
 theorem domino4x4_localLaurent_primal_cert : ∃ (S : Finset (LowerIdeal (dominoLe 4 4) × (DominoElem 4 4 → DominoElem 4 4 → ℤ))) (M : Finset (Option (DominoElem 4 4) × (DominoElem 4 4 → DominoElem 4 4 → ℤ))), S.card = 14 ∧ (∀ g ∈ S, IsLocalLaurentMult (dominoLe 4 4) g.1 g.2) ∧ (∀ μ, 0 ≤ ∑ g ∈ S, (-1 : ℤ) * localLaurentCoeff (dominoLe 4 4) g.1 g.2 μ) ∧ (∀ μ, (∑ g ∈ S, (-1 : ℤ) * localLaurentCoeff (dominoLe 4 4) g.1 g.2 μ) ≠ 0 ↔ μ ∈ M) ∧ M.card = 6 ∧
       (∑ μ ∈ M, ∑ g ∈ S, (-1 : ℤ) * localLaurentCoeff (dominoLe 4 4) g.1 g.2 μ) = 8 := by sorry
-/-- Proposition 13 (Universal `0 ≤ p ≤ m` Markov Fiber `Φ(B(m, p))` Classification): for all natural numbers `0 ≤ p ≤ m` (including the endpoint cases `p = 0` and `m = p = 0`): (1) the rank profile of `Φ(B(m, p))` is unconditionally symmetric (`d_{-s} = d_s` for all `s : ℤ`); (2) `Φ(B(m, p))` admits an intra-fiber symmetric chain decomposition iff `p ≤ 3`; (3) `Φ(B(m, p))` is rank-unimodal iff `p ≤ 3`; (4) `Φ(B(m, p))` is rank-unimodal iff it admits an intra-fiber symmetric chain decomposition; and (5) whenever `4 ≤ p ≤ m`, `d_{-(m-1)} = 4`, `d_0 = 3`, and `d_{m-1} = 4` (explicit bimodal dip). -/
+/-- Proposition 13 (Universal `0 ≤ p ≤ m` Five-Slice Fiber Model `markovFiberSet m p` Classification): for all natural numbers `0 ≤ p ≤ m` (including the endpoint cases `p = 0` and `m = p = 0`), on the abstract five-slice graded poset model `markovFiberSet m p ⊂ [-m, m] × [-2, 2]`: (1) the rank profile is unconditionally symmetric (`d_{-s} = d_s` for all `s : ℤ`); (2) `markovFiberSet m p` admits an intra-fiber symmetric chain decomposition iff `p ≤ 3`; (3) `markovFiberSet m p` is rank-unimodal iff `p ≤ 3`; (4) `markovFiberSet m p` is rank-unimodal iff it admits an intra-fiber symmetric chain decomposition; and (5) whenever `4 ≤ p ≤ m`, `d_{-(m-1)} = 4`, `d_0 = 3`, and `d_{m-1} = 4` (explicit bimodal dip). The companion paper identifies this five-slice model with the one-step `MarkovWords` extension fiber of a balanced symmetric chain (outside Lean). -/
 theorem markovFiber_scd_unimodal_iff {m p : ℕ} (hpm : p ≤ m) : (∀ s : ℤ, markovFiberLevelCard m p (-s) = markovFiberLevelCard m p s) ∧ ((∃ S : Finset (Finset (ℤ × ℤ)), IsMarkovFiberSCD m p S) ↔ p ≤ 3) ∧ (IsMarkovFiberUnimodal m p ↔ p ≤ 3) ∧ (IsMarkovFiberUnimodal m p ↔ ∃ S : Finset (Finset (ℤ × ℤ)), IsMarkovFiberSCD m p S) ∧ (4 ≤ p → markovFiberLevelCard m p (-((m : ℤ) - 1)) = 4 ∧ markovFiberLevelCard m p 0 = 3 ∧
       markovFiberLevelCard m p ((m : ℤ) - 1) = 4) := by sorry
 end DominoLefschetz.Statement

@@ -20,9 +20,9 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "686ff13fecdffc3a25e818ce6acf21fe11e8f95fb8f3f2b5ad1d9e78ea063040",
+      "source_sha256": "a388b79afdcd5783e501cd3d3db46b2bb6c7a608092a50ae91b0a999b84ad669",
       "source_lines": 846,
-      "reader_sha256": "686ff13fecdffc3a25e818ce6acf21fe11e8f95fb8f3f2b5ad1d9e78ea063040",
+      "reader_sha256": "a388b79afdcd5783e501cd3d3db46b2bb6c7a608092a50ae91b0a999b84ad669",
       "reader_lines": 846,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "e4545ef9b7060148577d7f50a0852c4053960cee07ccf18396462134eab77bb5"
@@ -38,26 +38,44 @@
     },
     {
       "path": "DominoLefschetz/BARRIERS.md",
-      "source_sha256": "e9811742cadbb6090760a81f33e2dafbcd77092b8d653d46a3d41e3fbd2c8bd6",
-      "source_lines": 200,
-      "reader_sha256": "9a987ad88541debbc40b4af465ea26962eaa83111b446c84f9d1a8afa11b14a1",
-      "reader_lines": 200,
+      "source_sha256": "1e695a7eaab40e8b7534eff471be6c2b5c6b6e8ad8fba5042de8c4e0238490fc",
+      "source_lines": 213,
+      "reader_sha256": "370f8a2066511d782f5863be0a72bc7fb0ce8674e59cfa20a66a0adcc72ed8cc",
+      "reader_lines": 213,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "DominoLefschetz/FiberSCD.lean",
+      "source_sha256": "f286e8d9f267be745041421ab7d7872554276eaecafe36a2c77b697a0e916e2b",
+      "source_lines": 790,
+      "reader_sha256": "f286e8d9f267be745041421ab7d7872554276eaecafe36a2c77b697a0e916e2b",
+      "reader_lines": 790,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "838d695c2d06b7b449f0a6b9024238621b810a0b878d4298a1e6741846941d60"
+    },
+    {
       "path": "DominoLefschetz/README.md",
-      "source_sha256": "f846316e1791383a3c69535abcf8e0a151cccece3a41d8ddbdc150756f68c5e0",
+      "source_sha256": "58a214a4a3a645733a15240efe52f67cb6f081bdd8c33e52f47967ea4cc9a5f5",
       "source_lines": 126,
-      "reader_sha256": "4382039e665f678790e727582d23d6f86190ed6d3f04e1da04b5022b121e3204",
+      "reader_sha256": "b2a4b1e0ef114a2addbec796f8e65a878cbebf55261f454a6b0fdfe5bedd44de",
       "reader_lines": 126,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "DominoLefschetz/Sanity.lean",
+      "source_sha256": "90053a24536247f5f9fe26c1cb9ca16624934d42b7e715f2c0355d0ab89c797e",
+      "source_lines": 1959,
+      "reader_sha256": "90053a24536247f5f9fe26c1cb9ca16624934d42b7e715f2c0355d0ab89c797e",
+      "reader_lines": 1959,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b0cc88559c49c63d516372f3343ab099056d7bfef3da1387f63666747ad07f51"
+    },
+    {
       "path": "DominoLefschetz/Statements.lean",
-      "source_sha256": "3bac5fdb7fd655ea1cf202dbb566986e39799477f0d44df5c6c5f11d344eacde",
-      "source_lines": 919,
-      "reader_sha256": "3bac5fdb7fd655ea1cf202dbb566986e39799477f0d44df5c6c5f11d344eacde",
-      "reader_lines": 919,
+      "source_sha256": "6bab9bb4f2d79123abe69697ea21c2ffcdb0972a3763a4f0f3c8fcb9b9ece590",
+      "source_lines": 924,
+      "reader_sha256": "6bab9bb4f2d79123abe69697ea21c2ffcdb0972a3763a4f0f3c8fcb9b9ece590",
+      "reader_lines": 924,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "34ca8b0dafdef95a0ff9f69295778fa7c175c1d6a7fc5dbfda4cab0a2cc471f2"
     },
@@ -72,18 +90,18 @@
     },
     {
       "path": "DominoLefschetz/fidelity.json",
-      "source_sha256": "b6aa3da55d703021247215abd56d990e7da9425804682055db997dbfe6a5cc2d",
+      "source_sha256": "8aed6d647931817e89898a25786d9842e2450e8646a09d9a94c82328cc96ba6f",
       "source_lines": 1167,
-      "reader_sha256": "1934ca0668b9bded993592e495804f657dcada3ed91d5e42d33a14a429e83b56",
-      "reader_lines": 1085,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "reader_sha256": "1f99a40d89c327cfe6f781e4f8856a32b7e8f4340af5653699aa1716f7efcbb8",
+      "reader_lines": 1084,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "DominoLefschetz/receipt.json",
-      "source_sha256": "a6439fe034cf83a1989589e3c0c14a2d6346a586da842efd294f85a7e23a96e1",
-      "source_lines": 11575,
-      "reader_sha256": "a9415270adf5a5f46bc0dc57e60f83064ea2cee194d44e6d043087c3667e879c",
-      "reader_lines": 11050,
+      "source_sha256": "77fd05b1075a82467f3c0ff13177a0d68164c898397331ccc4ba63c8477c87c2",
+      "source_lines": 11560,
+      "reader_sha256": "e099fb78256e6791c08df47c4e5597b01a84f402ed0f4b5dccb139aabb46af0c",
+      "reader_lines": 11049,
       "summary": "standalone reader metadata export"
     },
     {

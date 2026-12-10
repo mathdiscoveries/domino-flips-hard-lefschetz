@@ -25,8 +25,9 @@ Conjectures A–D, excluded from proved denominators).
   and certificate cores of `Prop. 7(1)–(3)` (including the elementary complex group splitting
   `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t`, the `2,447 × 1,153` `L(3, 6)` degree-1 local Laurent
   Gordan dual obstruction, and the contrasting `L(4, 4)` 14-term primal certificate), `Prop. 9(1)`,
-  `Prop. 13` (universal `0 ≤ p ≤ m` Markov extension fiber `Φ(B(m, p))` unimodality and
-  intra-fiber SCD classification), and `Thm. 14(1)–(2)`. `Solution.lean` and the `DominoLefschetz` library use zero `sorry`, zero `native_decide`,
+  `Prop. 13` (universal `0 ≤ p ≤ m` unimodality and intra-fiber SCD classification for the
+  abstract five-slice graded poset model `markovFiberSet m p`; the balanced-chain definition and
+  order isomorphism with actual `MarkovWords` extensions remain in the companion paper), and `Thm. 14(1)–(2)`. `Solution.lean` and the `DominoLefschetz` library use zero `sorry`, zero `native_decide`,
   and standard axioms `{propext, Quot.sound, Classical.choice}` only (`Challenge.lean` intentionally holds 59 `sorry` specification placeholders).
 - **Remaining partially or non-Lean main results (`4` of `14`, plus `1` open block):** documented
   below with their narrowed residual `outside_lean_class` (`external_literature_not_in_mathlib`
@@ -76,7 +77,12 @@ Conjectures A–D, excluded from proved denominators).
      `t` is proved unconditionally in pure-kernel Lean 4 (`squareRule_complex_group_decomp`).
      The residual external-literature barrier is narrowed strictly to the scheme-theoretic /
      toric binomial ideal primary decomposition and rectangular `ℤ`-Smith Normal Form invariant
-     factor interpretation of the saturated lattice ideal `I_L ⊂ ℂ[x_e^{±1}]` (D. Eisenbud and
+     factor interpretation of the lattice ideal `I_{L_S} ⊂ ℂ[x_e^{±1}]` defined by the (in
+     general non-saturated) square-rule row lattice `L_S = im_ℤ(M(S)^T) ⊂ ℤ^E` — i.e., localized
+     at the coordinate variables `x_e` (equivalently, polynomial-ring ideal saturation
+     `(I_{S,\mathrm{poly}} : (\prod x_e)^\infty)`), which is distinct from saturating the
+     exponent lattice `L_S` inside `ℤ^E` (whose Laurent ideal over `ℂ` is prime and does not
+     separate the `2^t` components arising from the 2-torsion of `ℤ^E / L_S`) (D. Eisenbud and
      B. Sturmfels, *Binomial ideals*, Duke Math. J. 84 (1996), no. 1, 1–45, Corollary 2.2).
      Neither rectangular `ℤ`-Smith Normal Form nor binomial ideal primary decomposition is
      available in Mathlib v4.35.0.
@@ -114,21 +120,28 @@ Conjectures A–D, excluded from proved denominators).
 
 ### 3. Proposition 13 (`prop_width3_scd_frontier`, `outside_lean_class: external_compute_scale`)
 - **Already in pure-kernel Lean 4 (1 compared theorem `C59`):**
-  - Universal `0 ≤ p ≤ m` Markov extension fiber classification (`markovFiber_scd_unimodal_iff`):
+  - Universal `0 ≤ p ≤ m` classification of the abstract five-slice graded poset model
+    `markovFiberSet m p ⊂ [-m, m] × [-2, 2]` (`markovFiber_scd_unimodal_iff`):
     for ALL natural numbers `0 ≤ p ≤ m` (including the endpoint cases `p = 0` and `m = p = 0`),
-    the one-step Markov extension fiber `Φ(B(m, p))` has unconditionally symmetric ranks
-    (`d_{-s} = d_s`), admits an intra-fiber symmetric chain decomposition iff `p ≤ 3` (via explicit
-    1-chain construction at `m = p = 0` and 3-chain closed-form partition for `m ≥ 1`, `p ≤ 3`),
-    is rank-unimodal iff `p ≤ 3`, and exhibits the exact bimodal rank dip
-    `d_{-(m-1)} = 4`, `d_0 = 3`, `d_{m-1} = 4` whenever `4 ≤ p ≤ m` (in particular refuting
-    unimodality and intra-fiber SCDs on `Φ(B(4, 4))`).
-- **Narrowed residual barriers (kernel-compute):**
-  1. The 15/15 exact symmetric chain decompositions (`14` canonical shapes up to transpose) up to
+    the abstract five-slice model `markovFiberSet m p` (ordered componentwise and graded by
+    `r + y`) has unconditionally symmetric ranks (`d_{-s} = d_s`), admits an intra-fiber symmetric
+    chain decomposition iff `p ≤ 3` (via explicit 1-chain construction at `m = p = 0` and 3-chain
+    closed-form partition for `m ≥ 1`, `p ≤ 3`), is rank-unimodal iff `p ≤ 3`, and exhibits the
+    exact bimodal rank dip `d_{-(m-1)} = 4`, `d_0 = 3`, `d_{m-1} = 4` whenever `4 ≤ p ≤ m` (in
+    particular refuting unimodality and intra-fiber SCDs on `markovFiberSet 4 4`).
+- **Narrowed residual barriers (external model bridge + kernel-compute):**
+  1. **External balanced-chain-to-five-slice bridge:** Defining the balanced symmetric chain
+     condition `B(m, p)` inside `MarkovWords k` and proving that prefix restriction and symbol
+     appending induce a rank-preserving order isomorphism between the actual one-step extension
+     fiber `π⁻¹(B(m, p)) ⊆ MarkovWords (k + 1)` and the abstract five-slice model
+     `markovFiberSet m p` are proved in the companion paper outside Lean (so `C59` directly
+     certifies the abstract five-slice model rather than actual `MarkovWords` extensions).
+  2. The 15/15 exact symmetric chain decompositions (`14` canonical shapes up to transpose) up to
      `3 × 16` (`29,681` tilings, `2,577` chains) and `6 × 6` (`6,728` tilings, `571` chains) are
      produced by middle-outward simultaneous Dinic max-flow; encoding and checking a
      `29,681`-element partition into `2,577` chains purely inside the Lean kernel without
      `native_decide` exceeds kernel reduction limits.
-  2. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
+  3. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
      2-bit state-parenthesization rules on `U_3`, and `0/698` subset-intersected / `720` ambient
      Greene–Kleitman linear extensions on `P_{3, 6}`) are reported as external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record.
 

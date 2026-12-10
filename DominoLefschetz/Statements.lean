@@ -859,9 +859,12 @@ def localLaurentRowEval {P : Type} [Fintype P] [DecidableEq P]
     v (some w, fun a b => m a b + edgeRatioExp le I w a b)) +
   (((Fintype.card P : ℤ) - 2 * (I.1.card : ℤ) : ℤ) : R) * v (none, m)
 
-/-- Membership predicate for the one-step Markov extension fiber `Φ(B(m, p))` of a balanced
-symmetric chain `B(m, p)` (`0 ≤ p ≤ m`): integer pairs `(r, y) ∈ [-m, m] × [-2, 2]` with
-`y ≥ -1 - 1_{r < -m + p}` and `y ≤ 1 + 1_{r > m - p}`. -/
+/-- Membership predicate for the abstract five-slice graded poset model `markovFiberSet m p`
+(`0 ≤ p ≤ m`): integer pairs `(r, y) ∈ [-m, m] × [-2, 2]` with `y ≥ -1 - 1_{r < -m + p}` and
+`y ≤ 1 + 1_{r > m - p}`. In the companion paper this five-slice model represents the one-step
+extension fiber `Φ(B(m, p))` of a balanced symmetric chain; the balanced-chain definition and
+rank-preserving order isomorphism from actual `MarkovWords` extensions to this five-slice model
+are proved in the companion paper outside Lean. -/
 def IsMarkovFiberElem (m p : ℕ) (x : ℤ × ℤ) : Prop :=
   -(m : ℤ) ≤ x.1 ∧ x.1 ≤ (m : ℤ) ∧
   (if x.1 < -(m : ℤ) + (p : ℤ) then (-2 : ℤ) else -1) ≤ x.2 ∧
@@ -874,33 +877,35 @@ instance instDecidableIsMarkovFiberElem (m p : ℕ) (x : ℤ × ℤ) :
     (if x.1 < -(m : ℤ) + (p : ℤ) then (-2 : ℤ) else -1) ≤ x.2 ∧
     x.2 ≤ (if (m : ℤ) - (p : ℤ) < x.1 then (2 : ℤ) else 1)))
 
-/-- Finite set of elements of the one-step Markov extension fiber `Φ(B(m, p))` inside `ℤ × ℤ`. -/
+/-- Finite set of elements of the abstract five-slice graded poset model `markovFiberSet m p`
+inside `ℤ × ℤ`. -/
 def markovFiberSet (m p : ℕ) : Finset (ℤ × ℤ) :=
   (Finset.product (Finset.Icc (-(m : ℤ)) (m : ℤ)) (Finset.Icc (-2 : ℤ) 2)).filter
     (fun x => IsMarkovFiberElem m p x)
 
-/-- Componentwise partial order `(r₁, y₁) ≤ (r₂, y₂)` on `Φ(B(m, p))`. -/
+/-- Componentwise partial order `(r₁, y₁) ≤ (r₂, y₂)` on `markovFiberSet m p`. -/
 def markovFiberLe (x y : ℤ × ℤ) : Prop :=
   x.1 ≤ y.1 ∧ x.2 ≤ y.2
 
-/-- Centered rank `r + y` of an element `(r, y) ∈ Φ(B(m, p))`. -/
+/-- Centered rank `r + y` of an element `(r, y) ∈ markovFiberSet m p`. -/
 def markovFiberRank (x : ℤ × ℤ) : ℤ :=
   x.1 + x.2
 
-/-- Cardinality `d_s = |{(r, y) ∈ Φ(B(m, p)) : r + y = s}|` of centered rank level `s`. -/
+/-- Cardinality `d_s = |{(r, y) ∈ markovFiberSet m p : r + y = s}|` of centered rank level `s`. -/
 def markovFiberLevelCard (m p : ℕ) (s : ℤ) : ℕ :=
   ((markovFiberSet m p).filter (fun x => markovFiberRank x = s)).card
 
-/-- Rank unimodality of the fiber `Φ(B(m, p))`: there exists a peak `s₀ : ℤ` such that
-`d_s` is weakly increasing for `s ≤ s₀` and weakly decreasing for `s ≥ s₀`. -/
+/-- Rank unimodality of the five-slice model `markovFiberSet m p`: there exists a peak `s₀ : ℤ`
+such that `d_s` is weakly increasing for `s ≤ s₀` and weakly decreasing for `s ≥ s₀`. -/
 def IsMarkovFiberUnimodal (m p : ℕ) : Prop :=
   ∃ s₀ : ℤ,
     (∀ a b : ℤ, a ≤ b → b ≤ s₀ → markovFiberLevelCard m p a ≤ markovFiberLevelCard m p b) ∧
     (∀ a b : ℤ, s₀ ≤ a → a ≤ b → markovFiberLevelCard m p b ≤ markovFiberLevelCard m p a)
 
-/-- An intra-fiber symmetric chain in `Φ(B(m, p))`: a nonempty subset `C ⊆ Φ(B(m, p))` that is
-totally ordered componentwise and spans every integer rank in a centered symmetric interval
-`[-L, L]` (so consecutive elements automatically differ by a cover step `(1, 0)` or `(0, 1)`). -/
+/-- An intra-fiber symmetric chain in `markovFiberSet m p`: a nonempty subset
+`C ⊆ markovFiberSet m p` that is totally ordered componentwise and spans every integer rank in a
+centered symmetric interval `[-L, L]` (so consecutive elements automatically differ by a cover
+step `(1, 0)` or `(0, 1)`). -/
 def IsMarkovFiberSymChain (m p : ℕ) (C : Finset (ℤ × ℤ)) : Prop :=
   C.Nonempty ∧
   C ⊆ markovFiberSet m p ∧
@@ -909,8 +914,8 @@ def IsMarkovFiberSymChain (m p : ℕ) (C : Finset (ℤ × ℤ)) : Prop :=
     (∀ s : ℤ, -(L : ℤ) ≤ s → s ≤ (L : ℤ) → ∃ x ∈ C, markovFiberRank x = s) ∧
     (∀ x ∈ C, -(L : ℤ) ≤ markovFiberRank x ∧ markovFiberRank x ≤ (L : ℤ))
 
-/-- An intra-fiber symmetric chain decomposition (SCD) partitioning `Φ(B(m, p))` into pairwise
-disjoint intra-fiber symmetric chains. -/
+/-- An intra-fiber symmetric chain decomposition (SCD) partitioning `markovFiberSet m p` into
+pairwise disjoint intra-fiber symmetric chains. -/
 def IsMarkovFiberSCD (m p : ℕ) (S : Finset (Finset (ℤ × ℤ))) : Prop :=
   (∀ C ∈ S, IsMarkovFiberSymChain m p C) ∧
   (∀ C₁ ∈ S, ∀ C₂ ∈ S, C₁ ≠ C₂ → Disjoint C₁ C₂) ∧

@@ -13,12 +13,16 @@ import Mathlib.Tactic
 set_option autoImplicit false
 
 /-!
-# Universal `0 ≤ p ≤ m` Classification of the Width-3 Markov Extension Fiber `Φ(B(m, p))`
+# Universal `0 ≤ p ≤ m` Classification of the Abstract Five-Slice Fiber Model `markovFiberSet m p`
 
 Proves Proposition 13's universal intra-fiber symmetric chain decomposition and rank-unimodality
 classification for ALL natural numbers `0 ≤ p ≤ m` (including the endpoint cases `p = 0` and
-`m = p = 0`) unconditionally in pure-kernel Lean 4 + Mathlib (zero `sorry`, zero `native_decide`,
-standard axioms only):
+`m = p = 0`) on the abstract five-slice graded poset model `markovFiberSet m p ⊂ [-m, m] × [-2, 2]`
+unconditionally in pure-kernel Lean 4 + Mathlib (zero `sorry`, zero `native_decide`, standard
+axioms only). In the companion paper this five-slice model represents the one-step extension fiber
+`Φ(B(m, p))` of a balanced symmetric chain; defining the balanced-chain condition inside
+`MarkovWords k` and proving the rank-preserving order isomorphism between actual `MarkovWords`
+extensions and `markovFiberSet m p` are proved in the companion paper outside Lean:
 
 1. Exact 5-term rank-level identity `markovFiberLevelCard_eq_five` and unconditional rank symmetry
    `d_{-s} = d_s` (`markovFiberLevelCard_neg`).
@@ -57,7 +61,7 @@ private lemma mem_markovFiberSet {m p : ℕ} {x : ℤ × ℤ} :
     · have h := hx.2.2.1; split_ifs at h <;> omega
     · have h := hx.2.2.2; split_ifs at h <;> omega
 
-/-- Exact 5-slice rank cardinality formula for `Φ(B(m, p))` at every centered rank `s : ℤ`. -/
+/-- Exact 5-slice rank cardinality formula for `markovFiberSet m p` at every centered rank `s : ℤ`. -/
 theorem markovFiberLevelCard_eq_five (m p : ℕ) (s : ℤ) :
     markovFiberLevelCard m p s =
       (if IsMarkovFiberElem m p (s + 2, -2) then 1 else 0) +
