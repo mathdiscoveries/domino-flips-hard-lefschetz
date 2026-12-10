@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "DominoLefschetz",
   "spec_module": "Challenge",
-  "sources_sha256": "a8f7115ba1caf6a83a34d6caaa5d3c7a9c2607942e0e2e4ce4dc53f537296cb9",
+  "sources_sha256": "61257a3c000b2bd79a077bc36ae83fed30e032daa085606ab5aa785ecc39263b",
   "external_hypotheses": [],
   "claims": [
     {
@@ -398,7 +398,7 @@
     {
       "id": "C31",
       "label": "",
-      "informal_statement": "Exact tiling counts `|L(3, 2k)|` for `k = 2, ..., 8` equal `11, 41, 153, 571, 2131, 7953, 29681`.",
+      "informal_statement": "Exact width-3 lower-ideal counts `|L(3, 2k)|` for `k = 2, ..., 8` equal `11, 41, 153, 571, 2131, 7953, 29681` (interpreted as planar domino tiling counts via Thurston's external matching-to-height correspondence combined with `thurston_poset_bijection`).",
       "lean_theorem": "DominoLefschetz.Statement.domino3_card_values_to_3x16",
       "lean_statement_sha256": "41d5f55cb63cb7f1c30834e74b0cbfa7842b78ad201c3387fbdcf4a2ee492382",
       "binders": 0,

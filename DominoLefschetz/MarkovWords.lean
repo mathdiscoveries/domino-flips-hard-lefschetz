@@ -25,8 +25,8 @@ the companion write-up:
 2. **Proposition E1(2) (`prop_E1_orderIso_markovWords`):**
    Unconditional order isomorphism `OrderIdeal (DominoPoset 3 (2 * k)) ≃o MarkovWords k`
    preserving rank (`prop_E1_rank_eq`) for **every** `k ≥ 2`, together with explicit
-   specializations `domino3x4_orderIso_markovWords2` (`3 × 4`, `11` tilings) and
-   `domino3x6_orderIso_markovWords3` (`3 × 6`, `41` tilings) and pure-kernel `decide` checks.
+   specializations `domino3x4_orderIso_markovWords2` (`3 × 4`, `11` lower ideals) and
+   `domino3x6_orderIso_markovWords3` (`3 × 6`, `41` lower ideals) and pure-kernel `decide` checks.
 3. **`HalfColumnPoset k` and Proposition E2 (`prop_E2_half_column_defect`):**
    For the half-column extension poset `P^{(2)}_k = P_{3, 2k} ∪ {a_k, b_k} = P_{3, 2k+2} \ {c_k, d_k}`
    of height `4k`, proves unconditionally for **every** `k ≥ 2` that the rank-generating

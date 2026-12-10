@@ -1759,8 +1759,10 @@ theorem card_domino3_recurrence {k : ℕ} (hk : 2 ≤ k) :
     Fintype.card_congr (prop_E1_orderIso_markovWords (by omega : 2 ≤ k + 1)).toEquiv]
   exact card_markovWords_recurrence hk
 
-/-- Exact width-3 tiling counts through `3 × 16 = 29,681` derived unconditionally from the
-all-`k` recurrence and base cases `|L(3, 4)| = 11`, `|L(3, 6)| = 41`. -/
+/-- Exact width-3 lower-ideal counts `|L(3, 2k)|` through `3 × 16 = 29,681` derived
+unconditionally from the all-`k` recurrence and base cases `|L(3, 4)| = 11`, `|L(3, 6)| = 41`
+(interpreted as planar domino tiling counts via Thurston's external matching-to-height
+correspondence). -/
 theorem card_domino3_values_to_3x16 :
     Fintype.card (OrderIdeal (DominoPoset 3 8)) = 153 ∧
     Fintype.card (OrderIdeal (DominoPoset 3 10)) = 571 ∧
