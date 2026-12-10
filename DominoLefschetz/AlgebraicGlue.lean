@@ -24,9 +24,9 @@ proof components across Tracks 2, 3, and 5:
    - Explicit signed nonzero-integer `11 × 11` cover-supported `sl_2` witness on `L(3, 4)`
      with cover edge products in `{-8, -2, 2, 6, 8, 18}` (all nonzero, four negative).
    - Unconditional minimal/maximal cardinality asymmetry `d_1 = b - a ≠ b - a + 1 = d_{N-1}`
-     on `L(2a, 2b)` for all `2 ≤ a < b`, together with a full characteristic-zero field `sl_2`
-     no-go ruling out every matrix triple `(E, F, H)` solving `[E, F] = H`, `[H, E] = 2E`,
-     `[H, F] = -2F` on `L(2a, 2b)`.
+     on `L(2a, 2b)` for all `2 ≤ a < b`, together with a characteristic-zero field `sl_2` no-go
+     ruling out any square matrices `E, F` solving `[E, F] = H`, `[H, E] = 2E`, `[H, F] = -2F`
+     for the lattice's fixed centered rank Cartan `H = cartanH` on `L(2a, 2b)` (`2 ≤ a < b`).
 2. **Proposition 7(1) (`squareRule_cube3_squared`, `b3_squareRule_sharpness_ideal`,
    `squareRuleParam_sound_inj`, `squareRule_sq_factors`, `squareRule_pos_factors`,
    `coverSl2_edgeProd_factors`):**
@@ -58,11 +58,12 @@ proof components across Tracks 2, 3, and 5:
      `Fin 12 × Fin 12 × Fin 12 → K` at every parameter tuple with nonzero coordinate blocks
      `(a0, a1, a2) ≠ 0`, `(b0, b1, b2) ≠ 0`, and `(c0, c1) ≠ 0` over every characteristic-zero
      commutative integral domain `K`.
-   - Exact finite `sl2CharMul 36` recurrence and arithmetic for the degree 0–4 target character
-     tables `c0..c4` and `h0..h4`: dimensions `(1, 12, 107, 888, 7224)` and `(1, 12, 108, 900, 7332)`,
-     positive excess `48` over `transferSym2V1`, degree-3 `d = 13, 11` entries, and degree-4
-     entries `(1, 3, 3, 5, 13, 18, 22)` (identifying these target tables with graded components
-     of a width-4 transfer algebra quotient is external in the companion paper).
+   - Exact finite `sl2CharMul 36` recurrence and arithmetic for the degree 0–4 hypothetical target
+     character tables `c0..c4` and `h0..h4`: dimensions `(1, 12, 107, 888, 7224)` and
+     `(1, 12, 108, 900, 7332)`, positive excess `48` over `transferSym2V1`, degree-3 `d = 13, 11`
+     entries, and degree-4 entries `(1, 3, 3, 5, 13, 18, 22)` (in the companion paper's external
+     argument, comparing `h3(11) = 12` against the relation-space upper bound `≤ 11` yields the
+     non-realizability obstruction for the `R_h` quotient).
 
 Pure-kernel Lean 4 + Mathlib only (zero `sorry`, zero `native_decide`, standard axioms only).
 Generated and checked by AI systems.
@@ -900,8 +901,9 @@ theorem sl2_triple_levelNSub1_le_level1 {P : Type*} [PartialOrder P] [Fintype P]
   simp only [Module.finrank_pi, Fintype.card_coe] at hdim
   exact hdim
 
-/-- Over every characteristic-zero field `K` and all `2 ≤ a < b`, `L(2a, 2b)` admits no full
-`sl_2` matrix triple `(E, F, H)`. -/
+/-- Over every characteristic-zero field `K` and all `2 ≤ a < b`, `L(2a, 2b)` admits no square
+matrices `E, F` solving `[E, F] = H`, `[H, E] = 2E`, `[H, F] = -2F` for the fixed centered rank
+Cartan `H = cartanH (DominoPoset (2 * a) (2 * b)) K`. -/
 theorem evenRect_no_sl2_triple {K : Type*} [Field K] [CharZero K]
     {a b : ℕ} (ha : 2 ≤ a) (hab : a < b) :
     ¬ ∃ E F : Matrix (OrderIdeal (DominoPoset (2 * a) (2 * b)))
@@ -3589,8 +3591,9 @@ private theorem char_deg3_ok :
     Statement.sl2CharDim 36 (fun d => if d = 13 ∨ d = 11 ∨ d = 7 ∨ d = 5 ∨ d = 1 then 1 else 0) = 37 := by
   decide
 
-/-- Degree 0–4 target character-table arithmetic for Theorem 14(1)–(2) (identifying `c0..c4` and
-`h0..h4` with graded components of a width-4 transfer algebra quotient is external). -/
+/-- Degree 0–4 hypothetical target character-table arithmetic for Theorem 14(1)–(2) (in the
+companion paper's external argument, comparing `h3(11) = 12` against the relation-space upper bound
+`≤ 11` yields the non-realizability obstruction for the `R_h` quotient). -/
 theorem transfer_character_summary :
     ∃ c0 c1 c2 c3 c4 h0 h1 h2 h3 h4 : ℕ → ℤ,
       (∀ d < 36, c0 d = if d = 1 then 1 else 0) ∧

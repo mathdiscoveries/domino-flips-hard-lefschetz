@@ -654,11 +654,11 @@ def sl2CharDim (N : ℕ) (a : ℕ → ℤ) : ℤ :=
 def transferV1 (d : ℕ) : ℤ :=
   if d = 9 ∨ d = 3 then 1 else 0
 
-/-- Recurrence coefficient table `transferQ1 = [9] + [3] - [1]` used to define target character tables `c_0..c_4` and `h_0..h_4`. -/
+/-- Recurrence coefficient table `transferQ1 = [9] + [3] - [1]` used to define hypothetical target character tables `c_0..c_4` and `h_0..h_4`. -/
 def transferQ1 (d : ℕ) : ℤ :=
   if d = 9 ∨ d = 3 then 1 else if d = 1 then -1 else 0
 
-/-- Recurrence coefficient table `transferQ2 = [7]^2 - 2[9] - 2[3]` used to define target character tables `c_0..c_4` and `h_0..h_4`. -/
+/-- Recurrence coefficient table `transferQ2 = [7]^2 - 2[9] - 2[3]` used to define hypothetical target character tables `c_0..c_4` and `h_0..h_4`. -/
 def transferQ2 (d : ℕ) : ℤ :=
   cgMult 7 7 d - (if d = 9 ∨ d = 3 then 2 else 0)
 
