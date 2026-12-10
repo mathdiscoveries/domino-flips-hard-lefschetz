@@ -11,18 +11,27 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "3c9dbe7146e1655195305bb54c9a3d4a262abce153e5bfc0350d647ddbb1d50e",
+      "source_lines": 846,
+      "reader_sha256": "3c9dbe7146e1655195305bb54c9a3d4a262abce153e5bfc0350d647ddbb1d50e",
+      "reader_lines": 846,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "e4545ef9b7060148577d7f50a0852c4053960cee07ccf18396462134eab77bb5"
+    },
+    {
       "path": "DominoLefschetz/BARRIERS.md",
-      "source_sha256": "bc41d42fa33478f01e1e372ea63c684dfb0ce0b961f3c601a8c03890afebf78c",
-      "source_lines": 188,
-      "reader_sha256": "73f2d92b988dfd1e3ac5e1f4b0713ee3ef50afbd787fb6bd37134efaa2b1d92a",
-      "reader_lines": 188,
+      "source_sha256": "03786fb9b1321e365a357d08fe2ed2d77a29e5a29773a64c555e1d33d0886e5b",
+      "source_lines": 190,
+      "reader_sha256": "0f362b7e85fbd4155ecb4fd2fb01e54f56d4436c9cc19e9bbf40e056cf4eabe1",
+      "reader_lines": 190,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "DominoLefschetz/README.md",
-      "source_sha256": "f9cf05b79f4a01b3e8e3b1ffdf337e42c4aa782d48041d98a00e9d21cd1e4bfd",
+      "source_sha256": "97555a20e99952a62b4611a4cde11142489c003fc1efb5b1f322ba27e0c277be",
       "source_lines": 126,
-      "reader_sha256": "5d1edda890cca9e9f4a327d24433f52528bdcbaa9fe0f384a3840d40578611e1",
+      "reader_sha256": "0c120f438f350f6ee1d58e6c9ec70f90363eee39fc04e3cdb017e3b7bd9a3e44",
       "reader_lines": 126,
       "summary": "standalone reader metadata export"
     },
@@ -36,17 +45,17 @@
     },
     {
       "path": "DominoLefschetz/receipt.json",
-      "source_sha256": "0929b47b43a4708e8195b755273f1149851efde7463227d3d49455e24b0b9c64",
-      "source_lines": 11189,
-      "reader_sha256": "fd47e7ef3963ba611f9b2b5c603296aaba07400afa779ebec6353dd6250a2296",
-      "reader_lines": 11165,
+      "source_sha256": "dda79346c954fad30ce2f824cc7756cd2a036f022126e8fd6e0d2808f28de1ea",
+      "source_lines": 11571,
+      "reader_sha256": "244bc932a6a296d971f0f8fdcf97a70a2f9e0ed761340f2be863daab32591b9c",
+      "reader_lines": 11060,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
       "source_sha256": "fe3dab8d0729a7eefd5aeb70bb09dac06be1f2c5715081bbacc144b326bf3a0c",
       "source_lines": 30,
-      "reader_sha256": "822e3aeb6b3221b4d384ac55ad2a7510a755aaeeb6396864c9c01a35b1fcf4ef",
+      "reader_sha256": "1a3bc86c7ae20271ad18284659e3f10610f230702b08e232351a5ccdc28c9e23",
       "reader_lines": 32,
       "summary": "reader checksum note added"
     }

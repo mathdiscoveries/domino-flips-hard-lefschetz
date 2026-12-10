@@ -13,7 +13,7 @@ set_option autoImplicit false
 - Track 2: Universal `2s`-cube positive cancellation identity and sign obstruction, `4 × 4` strictly positive cover-supported `sl_2` no-go, explicit rational `{2, 5, 6}` positive witness and signed nonzero-integer `{-8, -2, 2, 6, 8, 18}` witness on `3 × 4`, general `(S)`-solution squared 3-cube cross-ratio invariance, `B_3` 2-torsion sharpness and non-liftability, universal exponent-2 `Φ` factorization bridge (plus positive isomorphism, vanishing of 2-torsion on full-support lifts, and elementary complex group decomposition `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t`), all-`(2a × 2b)` (`2 ≤ a < b`) rank-1 asymmetry and characteristic-zero `sl_2` no-go, exact width `width(P_{3, 2k}) = k` (ruling out 4-cubes on `3 × 6`), and degree-1 local Laurent cone certificates (`L(3, 6)` `2,447 × 1,153` Gordan dual obstruction vs. `L(4, 4)` 14-term primal certificate of weight `8`).
 - Track 3: All-`(m, n)` transpose duality, even-square rank symmetry, dipole moment swap `D ↔ D̄`, exact transpose covariance of `U_tc`, `U_{sd,×}`, and `U_{sd,+}`, coboundary collapse and `L(4, 4)` Hard Lefschetz failure of `U_lin`, and exact discrepancy / `3 × 4` refutations of `U_naive` and `U_dip`.
 - Track 4: Width-3 Markov-word and ternary-word graded order isomorphisms, exact cardinality recurrence and counts through `3 × 16` (`29,681` tilings), second-order `q`-recurrence (Lemma 22), unconditional all-`k ≥ 2` rank-unimodality of `L(3, 2k)`, half-column rank-symmetry defect `q^{2k+1} - q^{2k-1}`, arbitrary-matrix `Tr(H) = +2` half-column `sl_2` and SCD no-go, all-`k ≥ 2` negation-paired (`τ`-paired) SCD impossibility on `L(3, 2k)`, and universal `0 ≤ p ≤ m` Markov fiber `Φ(B(m, p))` unimodality / intra-fiber SCD classification (`p ≤ 3`, Proposition 13).
-- Track 5: Width-4 transfer algebra `V_1 = [9] ⊕ [3]` Chevalley `sl_2` action, highest-weight `[11]` generators of `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)`, all-point chart-free rank-12 linear independence over every characteristic-zero integral domain, and exact finite `sl_2` character recurrence, dimensions, commutative deficit (`48`), and degree-4 multiplicities. Every definition below is pure term-mode (zero tactic blocks, zero `sorry`). All 59 compared theorems are proved with identical names, types, and kernel definitions in `Solution.lean` (`DominoLefschetz`). Generated and checked by AI systems.
+- Track 5: Explicit Chevalley `sl_2` matrix identities on `Fin 12` (`sl2E1`, `sl2F1`, `sl2H1`), weight-10 support and `applyE3 = 0` annihilation plus all-point chart-free rank-12 linear independence over every characteristic-zero integral domain for the twelve explicit coordinate tensors `transferGen11`, and exact finite `sl2CharMul 36` recurrence, dimensions, positive excess (`48`) over `transferSym2V1`, and degree-4 entries for the degree 0–4 target character tables `c_0..c_4` and `h_0..h_4` (the identification of `transferGen11` with a quadratic relation subspace tensored with `V_1` on either side and of `c_0..c_4`, `h_0..h_4` with graded components of a width-4 transfer algebra quotient is an external argument in the companion paper, documented in `DominoLefschetz/BARRIERS.md`). Every definition below is pure term-mode (zero tactic blocks, zero `sorry`). All 59 compared theorems are proved with identical names, types, and kernel definitions in `Solution.lean` (`DominoLefschetz`). Generated and checked by AI systems.
 -/
 @[expose] public section
 namespace DominoLefschetz.Statement
@@ -387,14 +387,14 @@ def applyE3 {K : Type} [CommRing K] (t : Fin 12 × Fin 12 × Fin 12 → K) (p : 
   (if h3 : p.2.2.1 ≠ 8 ∧ p.2.2.1 + 1 < 12 then
       (sl2E1Step (p.2.2.1 + 1) : K) * t (p.1, p.2.1, ⟨p.2.2.1 + 1, h3.2⟩)
     else 0)
-/-- Unique `[13]` highest-weight relation generator in `V_1^{⊗2}` (weight `12`). -/
+/-- Explicit weight-12 coordinate tensor `relHW13` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW13 {K : Type} [CommRing K] (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 2 => 4
   | 1, 1 => -7
   | 2, 0 => 4
   | _, _ => 0
-/-- Parameterized `[11]` highest-weight relation generator in `V_1^{⊗2}` (weight `10`). -/
+/-- Parameterized weight-10 explicit coordinate tensor `relHW11` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW11 {K : Type} [CommRing K] (a0 a1 a2 : K) (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 3 => -4 * a0
@@ -404,7 +404,7 @@ def relHW11 {K : Type} [CommRing K] (a0 a1 a2 : K) (p : Fin 12 × Fin 12) : K :=
   | 0, 9 => a1
   | 9, 0 => a2
   | _, _ => 0
-/-- Parameterized `[7]` highest-weight relation generator in `V_1^{⊗2}` (weight `6`). -/
+/-- Parameterized weight-6 explicit coordinate tensor `relHW7` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW7 {K : Type} [CommRing K] (b0 b1 b2 : K) (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 5 => -14 * b0
@@ -420,7 +420,7 @@ def relHW7 {K : Type} [CommRing K] (b0 b1 b2 : K) (p : Fin 12 × Fin 12) : K :=
   | 10, 1 => -7 * b2
   | 11, 0 => 28 * b2
   | _, _ => 0
-/-- Parameterized `[5]` highest-weight relation generator in `V_1^{⊗2}` (weight `4`). -/
+/-- Parameterized weight-4 explicit coordinate tensor `relHW5` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW5 {K : Type} [CommRing K] (c0 c1 : K) (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 6 => 28 * c0
@@ -432,15 +432,15 @@ def relHW5 {K : Type} [CommRing K] (c0 c1 : K) (p : Fin 12 × Fin 12) : K :=
   | 6, 0 => 28 * c0
   | 9, 9 => c1
   | _, _ => 0
-/-- Clebsch–Gordan contraction into `V_1^{⊗2} ⊗ V_1` from `(r, v_idx, coeff)` triples. -/
+/-- Coordinate contraction `tensorCG_RV` into `Fin 12 × Fin 12 × Fin 12 → K` from `(r, v_idx, coeff)` triples acting on the first two coordinates via `iterF2`. -/
 def tensorCG_RV {K : Type} [CommRing K] (terms : List (ℕ × ℕ × ℤ)) (u : Fin 12 × Fin 12 → K) (p : Fin 12 × Fin 12 × Fin 12) : K :=
   (terms.map (fun t =>
     if p.2.2.1 = t.2.1 then (t.2.2 : K) * iterF2 t.1 u (p.1, p.2.1) else 0)).sum
-/-- Clebsch–Gordan contraction into `V_1 ⊗ V_1^{⊗2}` from `(v_idx, r, coeff)` triples. -/
+/-- Coordinate contraction `tensorCG_VR` into `Fin 12 × Fin 12 × Fin 12 → K` from `(v_idx, r, coeff)` triples acting on the last two coordinates via `iterF2`. -/
 def tensorCG_VR {K : Type} [CommRing K] (terms : List (ℕ × ℕ × ℤ)) (u : Fin 12 × Fin 12 → K) (p : Fin 12 × Fin 12 × Fin 12) : K :=
   (terms.map (fun t =>
     if p.1.1 = t.1 then (t.2.2 : K) * iterF2 t.2.1 u (p.2.1, p.2.2) else 0)).sum
-/-- The 12 highest-weight `[11]` generators of `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)` in `V_1^{⊗3}` (`0..5` from `R_h ⊗ V_1`, `6..11` from `V_1 ⊗ R_h`). -/
+/-- The twelve explicit coordinate tensors `transferGen11` in `Fin 12 × Fin 12 × Fin 12 → K` (`0..5` formed via `tensorCG_RV` and `6..11` via `tensorCG_VR` from `relHW13`, `relHW11`, `relHW7`, `relHW5`; identifying this family with a quadratic relation subspace tensored with `V_1` on either side in a graded algebra quotient is an external argument in the companion paper). -/
 def transferGen11 {K : Type} [CommRing K] (a0 a1 a2 b0 b1 b2 c0 c1 : K) (g : Fin 12) :
     Fin 12 × Fin 12 × Fin 12 → K :=
   match g.1 with
@@ -471,16 +471,16 @@ def sl2CharMul (N : ℕ) (a b : ℕ → ℤ) (d : ℕ) : ℤ :=
 /-- Dimension `∑_{d < N} d * a(d)` of a finite `sl_2` virtual character. -/
 def sl2CharDim (N : ℕ) (a : ℕ → ℤ) : ℤ :=
   ∑ d ∈ Finset.range N, (d : ℤ) * a d
-/-- Degree-1 width-4 transfer character `V_1 = [9] + [3]`. -/
+/-- Target degree-1 character table `transferV1 = [9] + [3]`. -/
 def transferV1 (d : ℕ) : ℤ :=
   if d = 9 ∨ d = 3 then 1 else 0
-/-- Linear coefficient `Q_1 = [9] + [3] - [1]` in `Q(X) = 1 - Q_1 X + Q_2 X^2 - Q_1 X^3 + X^4`. -/
+/-- Recurrence coefficient table `transferQ1 = [9] + [3] - [1]` used to define the target character tables `c_0..c_4` and `h_0..h_4`. -/
 def transferQ1 (d : ℕ) : ℤ :=
   if d = 9 ∨ d = 3 then 1 else if d = 1 then -1 else 0
-/-- Quadratic coefficient `Q_2 = [7]^2 - 2[9] - 2[3]` in `Q(X)`. -/
+/-- Recurrence coefficient table `transferQ2 = [7]^2 - 2[9] - 2[3]` used to define the target character tables `c_0..c_4` and `h_0..h_4`. -/
 def transferQ2 (d : ℕ) : ℤ :=
   cgMult 7 7 d - (if d = 9 ∨ d = 3 then 2 else 0)
-/-- Symmetric square `Sym^2(V_1) = [17] + [13] + [11] + 2[9] + [7] + 2[5] + 2[1]`. -/
+/-- Explicit character table `transferSym2V1 = [17] + [13] + [11] + 2[9] + [7] + 2[5] + 2[1]`. -/
 def transferSym2V1 (d : ℕ) : ℤ :=
   match d with
   | 17 | 13 | 11 | 7 => 1
@@ -819,13 +819,13 @@ theorem opUlin_coboundary_identity (m n : ℕ) : (∀ (I J : LowerIdeal (dominoL
 /-- Proposition 9(1) (Transpose Covariance of `U_{sd,×}` and `U_{sd,+}` vs. Non-Covariance of `U_dip`): for all `m, n ≥ 3` with `Even (m * n)`, both `opUsdx` and `opUsdp` satisfy exact transpose covariance `U(n, m)_{tI, tJ} = U(m, n)_{J, I}`, whereas `opUdip` fails transpose covariance on an explicit cover edge of `L(3, 4)`. -/
 theorem opUsdx_opUsdp_transpose_covariant {m n : ℕ} (hm : 3 ≤ m) (hn : 3 ≤ n) (hev : Even (m * n)) : (∀ (I J : LowerIdeal (dominoLe m n)) (tI tJ : LowerIdeal (dominoLe n m)), IsTransposeIdeal I tI → IsTransposeIdeal J tJ → opUsdx n m tI tJ = opUsdx m n J I ∧ opUsdp n m tI tJ = opUsdp m n J I) ∧ (∃ (I J : LowerIdeal (dominoLe 3 4)) (tI tJ : LowerIdeal (dominoLe 4 3)), IdealCovers I J ∧ IsTransposeIdeal I tI ∧ IsTransposeIdeal J tJ ∧
         opUdip 4 3 tI tJ ≠ opUdip 3 4 J I) := by sorry
-/-- Theorem 14(1) (Chevalley `sl_2` Action on `V_1 = [9] ⊕ [3]` and Weight-10 Raising-Annihilated Generators): `(sl2E1, sl2F1, sl2H1)` is an exact integer `sl_2` representation on `Fin 12` (`[E, F] = H`, `[H, E] = 2E`, `[H, F] = -2F`), and over every commutative ring `K` and every parameter tuple `(a0, a1, a2, b0, b1, b2, c0, c1)`, all 12 generators `transferGen11` of `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)` are annihilated by the raising operator (`applyE3 = 0`) and supported strictly in total `H`-weight `10` (nonvanishing and rank-12 linear independence require the nonzero-block hypotheses of `transfer_M5_generators_linearIndependent`). -/
+/-- Theorem 14(1) (Explicit Chevalley `sl_2` Matrices on `Fin 12` and Twelve Weight-10 Raising-Annihilated Coordinate Tensors): `(sl2E1, sl2F1, sl2H1)` satisfies the exact integer `sl_2` matrix commutation identities on `Fin 12` (`[E, F] = H`, `[H, E] = 2E`, `[H, F] = -2F`), and over every commutative ring `K` and every parameter tuple `(a0, a1, a2, b0, b1, b2, c0, c1)`, all twelve explicit coordinate tensors `transferGen11` are annihilated by `applyE3` (`applyE3 = 0`) and supported strictly in total `v1Weight` `10` (identifying `transferGen11` with generators of a quadratic relation subspace tensored with `V_1` on either side in a graded algebra quotient is an external argument in the companion paper; nonvanishing and linear independence require the nonzero-block hypotheses of `transfer_M5_generators_linearIndependent`). -/
 theorem transfer_sl2_chevalley_and_hw11_generators : (sl2E1 * sl2F1 - sl2F1 * sl2E1 = sl2H1 ∧ sl2H1 * sl2E1 - sl2E1 * sl2H1 = (2 : ℤ) • sl2E1 ∧ sl2H1 * sl2F1 - sl2F1 * sl2H1 = (-2 : ℤ) • sl2F1) ∧ (∀ {K : Type} [CommRing K] (a0 a1 a2 b0 b1 b2 c0 c1 : K) (g : Fin 12) (p : Fin 12 × Fin 12 × Fin 12), applyE3 (transferGen11 a0 a1 a2 b0 b1 b2 c0 c1 g) p = 0 ∧ (transferGen11 a0 a1 a2 b0 b1 b2 c0 c1 g p ≠ 0 →
         v1Weight p.1 + v1Weight p.2.1 + v1Weight p.2.2 = 10)) := by sorry
-/-- Theorem 14(1) (All-Point Chart-Free Rank-12 Independence of `M_5`): over every characteristic-zero commutative integral domain `K` (in particular `ℂ` and `ℚ`), at every projective parameter point `([a0 : a1 : a2], [b0 : b1 : b2], [c0 : c1]) ∈ ℙ²(K) × ℙ²(K) × ℙ¹(K)`, the 12 highest-weight `[11]` generators `transferGen11 a0 a1 a2 b0 b1 b2 c0 c1` of `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)` are linearly independent in `V_1^{⊗3}`. -/
+/-- Theorem 14(1) (All-Point Chart-Free Rank-12 Independence of Twelve Explicit Coordinate Tensors): over every characteristic-zero commutative integral domain `K` (in particular `ℂ` and `ℚ`), at every tuple `(a0, a1, a2, b0, b1, b2, c0, c1)` with nonzero coordinate blocks `(a0, a1, a2) ≠ 0`, `(b0, b1, b2) ≠ 0`, and `(c0, c1) ≠ 0`, the twelve explicit coordinate tensors `transferGen11 a0 a1 a2 b0 b1 b2 c0 c1` are linearly independent in `Fin 12 × Fin 12 × Fin 12 → K` (the passage from this explicit 12-tensor family to a graded algebra quotient is an external argument in the companion paper). -/
 theorem transfer_M5_generators_linearIndependent {K : Type} [CommRing K] [IsDomain K] [CharZero K] (a0 a1 a2 b0 b1 b2 c0 c1 : K) (ha : a0 ≠ 0 ∨ a1 ≠ 0 ∨ a2 ≠ 0) (hb : b0 ≠ 0 ∨ b1 ≠ 0 ∨ b2 ≠ 0) (hc : c0 ≠ 0 ∨ c1 ≠ 0) (w : Fin 12 → K) (hlin : ∀ p : Fin 12 × Fin 12 × Fin 12, ∑ g : Fin 12, w g * transferGen11 a0 a1 a2 b0 b1 b2 c0 c1 g p = 0) :
     ∀ g : Fin 12, w g = 0 := by sorry
-/-- Theorem 14(1)–(2) (Exact Finite `sl_2`-Character Recurrence, Dimensions, Commutative Deficit, Degree-3 `[13]`/`[11]` Obstruction Arithmetic, and Degree-4 High-Weight Target Multiplicities): for the width-4 transfer character sequences `c_0..c_4` and `h_0..h_4` generated by `Q(X) = 1 - Q_1 X + Q_2 X^2 - Q_1 X^3 + X^4`: (1) exact dimensions are `(1, 12, 107, 888, 7224)` for `c_0..c_4` and `(1, 12, 108, 900, 7332)` for `h_0..h_4`; (2) quadratic relations are `R_h = V_1^2 - h_2 = [13] + [11] + [7] + [5]` (dim `36`) and `R_c = V_1^2 - c_2 = R_h + [1]` (dim `37`); (3) degree-3 `[13]`/`[11]` multiplicities satisfy `V_1^3([13], [11]) = (19, 23)`, `(R_h * V_1)([13], [11]) = (R_c * V_1)([13], [11]) = (6, 6)`, and target `c_3([13], [11]) = h_3([13], [11]) = (8, 12)` (so `23 - 12 = 11 < 12` under rank-12 `M_5`); (4) `dim Sym^2(V_1) = 78` and the positive isotypic deficit `max(0, c_2 - Sym^2(V_1)) = max(0, h_2 - Sym^2(V_1)) = [15] + [11] + [9] + [7] + 2[3]` has exact dimension `48`; (5) degree-4 high-weight multiplicities on `[33], [31], [29], [27], [25], [23], [21]` equal `(1, 3, 3, 5, 13, 18, 22)` for both `c_4` and `h_4`. -/
+/-- Theorem 14(1)–(2) (Arithmetic for Degree-0 Through Degree-4 Target Character Tables): there exist integer tables `c0..c4` and `h0..h4` satisfying the `sl2CharMul 36` recurrences defined by `transferQ1` and `transferQ2` on `d < 36` such that: (1) `sl2CharDim 36` evaluates to `(1, 12, 107, 888, 7224)` on `c0..c4` and `(1, 12, 108, 900, 7332)` on `h0..h4`; (2) the quadratic difference tables are `transferV1^2 - h2 = [13] + [11] + [7] + [5]` (dim `36`) and `transferV1^2 - c2 = [13] + [11] + [7] + [5] + [1]` (dim `37`); (3) the degree-3 `d = 13, 11` entries satisfy `(transferV1^3)(13, 11) = (19, 23)`, `((transferV1^2 - h2) * transferV1)(13, 11) = ((transferV1^2 - c2) * transferV1)(13, 11) = (6, 6)`, and `c3(13, 11) = h3(13, 11) = (8, 12)`; (4) `sl2CharDim 36 transferSym2V1 = 78` and the positive excess `max(0, c2 - transferSym2V1) = max(0, h2 - transferSym2V1) = [15] + [11] + [9] + [7] + 2[3]` has `sl2CharDim 36` equal to `48`; (5) the degree-4 entries at `d = 33, 31, 29, 27, 25, 23, 21` equal `(1, 3, 3, 5, 13, 18, 22)` for both `c4` and `h4` (identifying these target tables with graded components of a width-4 transfer algebra quotient is an external argument in the companion paper). -/
 theorem transfer_character_dimensions_and_deficits : ∃ c0 c1 c2 c3 c4 h0 h1 h2 h3 h4 : ℕ → ℤ, (∀ d < 36, c0 d = if d = 1 then 1 else 0) ∧ (∀ d < 36, c1 d = (if d = 1 then 1 else 0) + sl2CharMul 36 transferQ1 c0 d ∧ c1 d = transferV1 d) ∧ (∀ d < 36, c2 d = sl2CharMul 36 transferQ1 c1 d - sl2CharMul 36 transferQ2 c0 d) ∧ (∀ d < 36, c3 d = sl2CharMul 36 transferQ1 c2 d - sl2CharMul 36 transferQ2 c1 d + sl2CharMul 36 transferQ1 c0 d) ∧ (∀ d < 36, c4 d = sl2CharMul 36 transferQ1 c3 d - sl2CharMul 36 transferQ2 c2 d + sl2CharMul 36 transferQ1 c1 d - c0 d) ∧ (∀ d < 36, h0 d = c0 d) ∧ (∀ d < 36, h1 d = c1 d) ∧ (∀ d < 36, h2 d = c2 d + h0 d) ∧ (∀ d < 36, h3 d = c3 d + h1 d) ∧ (∀ d < 36, h4 d = c4 d + h2 d) ∧ (sl2CharDim 36 c0 = 1 ∧ sl2CharDim 36 c1 = 12 ∧ sl2CharDim 36 c2 = 107 ∧ sl2CharDim 36 c3 = 888 ∧ sl2CharDim 36 c4 = 7224) ∧ (sl2CharDim 36 h0 = 1 ∧ sl2CharDim 36 h1 = 12 ∧ sl2CharDim 36 h2 = 108 ∧ sl2CharDim 36 h3 = 900 ∧ sl2CharDim 36 h4 = 7332) ∧ (∀ d < 36, sl2CharMul 36 transferV1 transferV1 d - h2 d = if d = 13 ∨ d = 11 ∨ d = 7 ∨ d = 5 then 1 else 0) ∧ (∀ d < 36, sl2CharMul 36 transferV1 transferV1 d - c2 d = if d = 13 ∨ d = 11 ∨ d = 7 ∨ d = 5 ∨ d = 1 then 1 else 0) ∧ (sl2CharDim 36 (fun d => sl2CharMul 36 transferV1 transferV1 d - h2 d) = 36 ∧ sl2CharDim 36 (fun d => sl2CharMul 36 transferV1 transferV1 d - c2 d) = 37) ∧ (sl2CharMul 36 (sl2CharMul 36 transferV1 transferV1) transferV1 13 = 19 ∧ sl2CharMul 36 (sl2CharMul 36 transferV1 transferV1) transferV1 11 = 23 ∧ sl2CharMul 36 (fun d => sl2CharMul 36 transferV1 transferV1 d - h2 d) transferV1 13 = 6 ∧ sl2CharMul 36 (fun d => sl2CharMul 36 transferV1 transferV1 d - h2 d) transferV1 11 = 6 ∧ sl2CharMul 36 (fun d => sl2CharMul 36 transferV1 transferV1 d - c2 d) transferV1 13 = 6 ∧ sl2CharMul 36 (fun d => sl2CharMul 36 transferV1 transferV1 d - c2 d) transferV1 11 = 6 ∧ c3 13 = 8 ∧ c3 11 = 12 ∧ h3 13 = 8 ∧ h3 11 = 12) ∧ (sl2CharDim 36 transferSym2V1 = 78 ∧ (∀ d < 36, max 0 (c2 d - transferSym2V1 d) = max 0 (h2 d - transferSym2V1 d)) ∧ (∀ d < 36, max 0 (c2 d - transferSym2V1 d) = if d = 15 ∨ d = 11 ∨ d = 9 ∨ d = 7 then 1 else if d = 3 then 2 else 0) ∧ sl2CharDim 36 (fun d => max 0 (c2 d - transferSym2V1 d)) = 48) ∧ (c4 33 = 1 ∧ c4 31 = 3 ∧ c4 29 = 3 ∧ c4 27 = 5 ∧ c4 25 = 13 ∧ c4 23 = 18 ∧ c4 21 = 22 ∧
        h4 33 = 1 ∧ h4 31 = 3 ∧ h4 29 = 3 ∧ h4 27 = 5 ∧ h4 25 = 13 ∧ h4 23 = 18 ∧ h4 21 = 22) := by sorry
 /-- Proposition 19 (Universally Quantified Finite-Grid Thurston Height-to-Ideal Bijection): for all `m, n ≥ 3` with `Even (m * n)`, valid checkerboard Thurston height functions on `[0, m] × [0, n]` satisfy the `dTh`-Lipschitz bound, the global envelope `h_min ≤ h ≤ h_max`, and `h ≡ h_min (mod 4)`, and the explicit maps `Ψ = thurstonToIdealSet` and `Φ = idealToThurston` form a mutually inverse pointwise order isomorphism `ThurstonHeightGrid m n ≃ LowerIdeal (dominoLe m n)` sending Hasse covers `I ⋖ J` to single `+4` interior plaquette height flips. -/
