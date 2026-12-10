@@ -213,7 +213,7 @@ path bound, `h_min ≤ h ≤ h_max`, `h ≡ h_min (mod 4)`, mutually inverse map
 correspondence of Hasse covers `I ⋖ J` with single `+4` interior plaquette height flips), plus
 exact lower-ideal counts `|J(P_{3, 2k})| = 11, 41, …, 29,681` for `k = 2..8`
 (`domino3_card_values_to_3x16`), matching OEIS A001835. Interpreting these lower-ideal counts
-(and height-function grids) as planar domino tiling counts relies externally on Thurston's (1990)
+(and height-function grids) as planar domino tiling counts relies externally on W. P. Thurston (1990)
 general planar domino-matching graph-to-height correspondence (outside Lean); separately, the
 companion materials report an external 9-board direct graph check (absent from this standalone
 package and not confirmed from this record).
