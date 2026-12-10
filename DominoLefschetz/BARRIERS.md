@@ -64,13 +64,16 @@ Conjectures A–D, excluded from proved denominators).
   - `Prop. 7(3)` width obstruction and degree-1 local Laurent cone certificates:
     `width(P_{3, 2k}) = k` for all `k ≥ 2` and no 4-cube in `P_{3, 6}`
     (`domino3_antichain_card_le`, `domino3_exists_antichain_card_k`, `domino3x6_no_four_cube`);
-    the complete `L(3, 6)` degree-1 local Laurent cone Gordan dual obstruction
-    (`domino3x6_localLaurent_gordan_nogo`, proving exact cone dimensions `1,153` generators and
-    `2,447` support monomials, an everywhere strictly positive integer dual `u > 0` with
-    `Φᵀ u = 0` via zero-Mathlib sharded pure-kernel verification, and the elementary ordered-ring
-    impossibility of any nonzero nonnegative linear combination); and the contrasting `L(4, 4)`
-    14-term all-`(-1)` primal local Laurent certificate (`domino4x4_localLaurent_primal_cert`,
-    everywhere nonnegative with exactly 6 strictly positive monomials summing to `8`).
+    the ratio-only `L(3, 6)` degree-1 local Laurent cone Gordan dual obstruction
+    (`domino3x6_localLaurent_gordan_nogo`, for the ratio-only multiplier family `IsLocalLaurentMult`
+    comprising identity, inverses of row-monomial ratio factors—`r`-parts only, excluding `f(x)^{-1}`—and
+    single ratio variables `r_{a, b}^{±1}` on `I ∪ addable(I)`: proving exact cone dimensions
+    `1,153` generators and `2,447` support monomials, an everywhere strictly positive integer dual
+    `u > 0` with `Φᵀ u = 0` via zero-Mathlib sharded pure-kernel verification, and the elementary
+    ordered-ring impossibility of any nonzero nonnegative linear combination in this ratio-only
+    family); and the contrasting `L(4, 4)` 14-term all-`(-1)` primal ratio-only local Laurent
+    certificate (`domino4x4_localLaurent_primal_cert`, everywhere nonnegative with exactly 6
+    strictly positive monomials summing to `8`).
 - **Narrowed residual barriers (Mathlib + external finite census):**
   1. **External literature / Mathlib barrier (`external_literature_not_in_mathlib`):** The abstract
      complex solution group splitting `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t` with exact `d` and

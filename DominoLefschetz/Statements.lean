@@ -822,9 +822,10 @@ def edgeRatioExp {P : Type} [DecidableEq P] (le : P → P → Prop) [DecidableRe
       if u = x ∧ v ∈ I.1 then 1 else if v = x ∧ u ∈ I.1 then -1 else 0
     else 0
 
-/-- Allowed local ratio-monomial multipliers `m` at order ideal `I`:
+/-- Allowed ratio-only local Laurent multipliers `m` at order ideal `I`:
 (1) the identity `m = 0`;
-(2) the inverse `-edgeRatioExp le I x` of any row monomial (`x ∈ max(I) ∪ addable(I)`); or
+(2) the inverse `-edgeRatioExp le I x` of the ratio factor (`r`-part only, excluding `f(x)^{-1}`)
+    of any row monomial (`x ∈ max(I) ∪ addable(I)`); or
 (3) a single ratio variable `r_{a, b}` (or its inverse `r_{b, a}`) for an incomparable pair
     `a ∥ b` in the local element set `I ∪ addable(I)`. -/
 def IsLocalLaurentMult {P : Type} [DecidableEq P] (le : P → P → Prop) [DecidableRel le]

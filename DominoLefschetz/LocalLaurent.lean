@@ -22,8 +22,11 @@ set_option autoImplicit false
 /-!
 # Pure-Kernel Local Degree-1 Laurent Cone Certificates (`L(3, 6)` Gordan Dual & `L(4, 4)` Primal)
 
-Establishes the complete local degree-1 Laurent cone barrier of Proposition 7(3) unconditionally
-in pure-kernel Lean 4 + Mathlib (zero `sorry`, zero `native_decide`, standard axioms only):
+Establishes the ratio-only local degree-1 Laurent cone barrier of Proposition 7(3) (multiplier
+family `IsLocalLaurentMult`: identity, inverses of the ratio factors—`r`-parts only, excluding
+`f(x)^{-1}`—of row monomials, and single ratio variables `r_{a, b}^{±1}` on `I ∪ addable(I)`)
+unconditionally in pure-kernel Lean 4 + Mathlib (zero `sorry`, zero `native_decide`, standard
+axioms only):
 
 1. General finite-poset duality (`localLaurent_row_pairing` and `gordan_dual_implies_nogo`):
    any everywhere strictly positive integer functional `u > 0` satisfying `localLaurentRowEval = 0`
