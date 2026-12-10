@@ -793,7 +793,7 @@ def InSquareRuleTorus (P : Type) [PartialOrder P] [DecidableEq P]
     (∀ x y : P, ¬ x ≤ y → ¬ y ≤ x → r x y * r y x = 1) ∧
     ∀ e : CoverEdge P, π e = squareRuleParamUnits f r e
 
-/-! ### 6c. Local Degree-1 Laurent Cone and Width-3 Markov Fiber `Φ(B(m, p))` -/
+/-! ### 6c. Local Degree-1 Laurent Cone and Abstract Five-Slice Fiber Model `markovFiberSet m p` -/
 
 /-- Maximal-element predicate `x ∈ max(I)` for an order ideal `I ∈ J(P, le)`. -/
 def IsIdealMax {P : Type} {le : P → P → Prop} (I : LowerIdeal le) (x : P) : Prop :=

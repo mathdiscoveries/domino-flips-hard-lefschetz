@@ -110,7 +110,7 @@ private lemma isMarkovFiberElem_neg (m p : ℕ) (r y : ℤ) :
   dsimp only
   constructor <;> (intro h; split_ifs at h ⊢ <;> omega)
 
-/-- Unconditional rank symmetry `d_{-s} = d_s` of `Φ(B(m, p))` for all `m, p : ℕ` and `s : ℤ`. -/
+/-- Unconditional rank symmetry `d_{-s} = d_s` of the abstract five-slice model `markovFiberSet m p` for all `m, p : ℕ` and `s : ℤ`. -/
 theorem markovFiberLevelCard_neg (m p : ℕ) (s : ℤ) :
     markovFiberLevelCard m p (-s) = markovFiberLevelCard m p s := by
   rw [markovFiberLevelCard_eq_five, markovFiberLevelCard_eq_five]
@@ -170,7 +170,7 @@ theorem markovFiber_bimodal_dip {m p : ℕ} (hpm : p ≤ m) (hp4 : 4 ≤ p) :
     rw [ite_eq_right h1, ite_eq_left h2, ite_eq_left h3, ite_eq_left h4, ite_eq_right h5]
   exact ⟨by rw [markovFiberLevelCard_neg, hm1], h0, hm1⟩
 
-/-- Non-unimodality of `Φ(B(m, p))` for every `4 ≤ p ≤ m` (ruling out any peak `s₀ : ℤ`). -/
+/-- Non-unimodality of the abstract five-slice model `markovFiberSet m p` for every `4 ≤ p ≤ m` (ruling out any peak `s₀ : ℤ`). -/
 theorem markovFiber_not_unimodal_of_four_le {m p : ℕ} (hpm : p ≤ m) (hp4 : 4 ≤ p) :
     ¬ IsMarkovFiberUnimodal m p := by
   rintro ⟨s₀, hinc, hdec⟩
@@ -212,7 +212,7 @@ private lemma chain_rank_filter_card {m p : ℕ} {C : Finset (ℤ × ℤ)}
       exact hs (hyr ▸ hbd y hyC)
     rw [heq, Finset.card_empty]
 
-/-- Any intra-fiber symmetric chain decomposition of `Φ(B(m, p))` implies rank unimodality
+/-- Any symmetric chain decomposition of the abstract five-slice model `markovFiberSet m p` implies rank unimodality
 (with centered peak `s₀ = 0`). -/
 theorem markovFiber_unimodal_of_scd {m p : ℕ} {S : Finset (Finset (ℤ × ℤ))}
     (hS : IsMarkovFiberSCD m p S) : IsMarkovFiberUnimodal m p := by
@@ -256,7 +256,7 @@ theorem markovFiber_unimodal_of_scd {m p : ℕ} {S : Finset (Finset (ℤ × ℤ)
 
 /-! ## 3. Explicit Intra-Fiber SCD Construction for All `0 ≤ p ≤ 3`, `p ≤ m` -/
 
-/-- Closed-form chain label `0, 1, 2` partitioning `Φ(B(m, p))` for `0 ≤ p ≤ 3`, `p ≤ m`. -/
+/-- Closed-form chain label `0, 1, 2` partitioning the abstract five-slice model `markovFiberSet m p` for `0 ≤ p ≤ 3`, `p ≤ m`. -/
 private def fiberChainOf (m p : ℕ) (x : ℤ × ℤ) : Fin 3 :=
   if x.2 = -2 then (0 : Fin 3)
   else if x.2 = -1 then
@@ -684,7 +684,7 @@ private lemma fiberChainSet_isSymChain {m p : ℕ} (hpm : p ≤ m) (hp3 : p ≤ 
     exact ⟨fiberChainElem m p c s, fiberChainElem_mem hpm hp3 c hmc hlo hhi,
       fiberChainElem_rank m p c s⟩
 
-/-- Explicit intra-fiber SCD of `Φ(B(m, p))` for every `0 ≤ p ≤ 3` with `p ≤ m`. -/
+/-- Explicit symmetric chain decomposition of the abstract five-slice model `markovFiberSet m p` for every `0 ≤ p ≤ 3` with `p ≤ m`. -/
 theorem markovFiber_exists_scd_of_le_three {m p : ℕ} (hpm : p ≤ m) (hp3 : p ≤ 3) :
     ∃ S : Finset (Finset (ℤ × ℤ)), IsMarkovFiberSCD m p S := by
   by_cases hm0 : m = 0

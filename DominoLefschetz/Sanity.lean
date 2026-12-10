@@ -1371,7 +1371,7 @@ theorem inSquareRuleTorus_neg :
     squareRule_complex_group_decomp (P := DiscreteFin 2)
   exact isSquareRuleSol_neg (hTG ((hT_iff _).mpr h))
 
-/-! ### 2c. Section 6c Sanity Tests (Local Degree-1 Laurent Cone & Markov Fiber `Φ(B(m, p))`) -/
+/-! ### 2c. Section 6c Sanity Tests (Local Degree-1 Laurent Cone & Abstract Five-Slice Fiber Model `markovFiberSet m p`) -/
 
 theorem isIdealMax_pos :
     IsIdealMax sing0_2 (⟨0⟩ : DiscreteFin 2) := by
