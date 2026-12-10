@@ -34,13 +34,15 @@ Conjectures A–D, excluded from proved denominators).
 
 ### 1. Proposition 7 (`prop_2torsion_laurent`, `outside_lean_class: external_literature_not_in_mathlib`)
 - **Already in pure-kernel Lean 4 (17 compared theorems `C16`–`C20`, `C40`–`C48`, `C56`–`C58`):**
-  - `Prop. 7(1)` algebraic core and elementary complex group splitting: general `(S)`-solution
-    squared 3-cube cross-ratio over any integral domain (`squareRule_cube3_squared_cross_ratio`,
-    strengthening `cube3_squared_cross_ratio`), `B_3` sign-flip sharpness and non-liftability over
-    any integral domain with `-1 ≠ 1` (`b3_squareRule_sharpness`, `b3_two_torsion_separation`),
-    soundness of `Φ = squareRuleParam` and recovery of `f` everywhere and `r` on all incomparable
-    pairs from equal cover weights for nonvanishing `(f_1, r_1)` with comparable entries of `r`
-    arbitrary (`squareRuleParam_spec`), universal exponent-2 factorization `π^2 ∈ im(Φ)` for
+  - `Prop. 7(1)` algebraic core and elementary complex group splitting: general cover-nonvanishing
+    (`π I J ≠ 0` on all cover edges) `(S)`-solution squared 3-cube cross-ratio over any integral
+    domain (`squareRule_cube3_squared_cross_ratio`, strengthening `cube3_squared_cross_ratio`),
+    `B_3` sign-flip sharpness and non-liftability over any integral domain with `-1 ≠ 1`
+    (`b3_squareRule_sharpness`, `b3_two_torsion_separation`), soundness of `Φ = squareRuleParam`
+    (satisfying `(S)` whenever `r x y * r y x = 1` on incomparable pairs), preservation of cover
+    nonvanishing when in addition `f x ≠ 0` and `r x y ≠ 0` on incomparable pairs, and recovery of
+    `f` everywhere and `r` on all incomparable pairs from equal cover weights for nonvanishing
+    `(f_1, r_1)` with comparable entries of `r` arbitrary (`squareRuleParam_spec`), universal exponent-2 factorization `π^2 ∈ im(Φ)` for
     cover-nonvanishing solutions over any field (`squareRule_sq_factors_through_phi`), positive
     factorization `Φ_{R_{>0}}` over any linear ordered field (`squareRule_pos_factors_through_phi`),
     vanishing of 2-torsion on full-support cover-supported `sl_2` lifts over any field

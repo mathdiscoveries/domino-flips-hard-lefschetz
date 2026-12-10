@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "DominoLefschetz",
   "spec_module": "Challenge",
-  "sources_sha256": "26fd8a23e7b5417f6462792d43795d50aa99952b97688511ba6a6961cbacd9bf",
+  "sources_sha256": "5df2db64c715ecb6ec9fa0acbbe228a52151b2e372284509ed67c60a7b6defdc",
   "external_hypotheses": [],
   "claims": [
     {
@@ -1080,5 +1080,6 @@
       "line": 541,
       "justification": "8 - 2 * (i.1 : ℤ) and 2 - 2 * ((i.1 : ℤ) - 9) are ℤ arithmetic after casting."
     }
-  ]
+  ],
+  "shipped_source_files": 22
 }

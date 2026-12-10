@@ -257,13 +257,13 @@ def ternaryLe {k : ℕ} (u v : TernaryWord k) : Prop :=
 def ternaryCenteredRank {k : ℕ} (u : TernaryWord k) : ℤ :=
   (∑ j : Fin k, ternaryLetter (u.1.1 j)) +
     ∑ j : { j : Fin k // j.1 + 1 < k }, ternaryLetter (u.1.2 j)
-/-- Membership predicate for the half-column extension poset `P^{(2)}_k = P_{3, 2k+2} \ {c_k, d_k}` of height `4k`. -/
+/-- Membership predicate for the half-column extension poset `P^{(2)}_k = P_{3, 2k+2} \ {c_k, d_k}` of ground-poset cardinality (ideal-lattice top rank) `4k`. -/
 def IsHalfColumnElem (k : ℕ) (x : Fin 3 × Fin (2 * (k + 1)) × Fin 3) : Prop :=
   IsDominoElem 3 (2 * (k + 1)) x ∧ (x.1.1 = 0 ∨ x.2.1.1 + 1 < 2 * k)
 instance instDecidableIsHalfColumnElem (k : ℕ) (x : Fin 3 × Fin (2 * (k + 1)) × Fin 3) :
     Decidable (IsHalfColumnElem k x) :=
   inferInstanceAs (Decidable (IsDominoElem 3 (2 * (k + 1)) x ∧ (x.1.1 = 0 ∨ x.2.1.1 + 1 < 2 * k)))
-/-- Half-column extension poset `P^{(2)}_k = P_{3, 2k+2} \ {c_k, d_k}` of height `4k`. -/
+/-- Half-column extension poset `P^{(2)}_k = P_{3, 2k+2} \ {c_k, d_k}` of ground-poset cardinality (ideal-lattice top rank) `4k`. -/
 abbrev HalfColumnElem (k : ℕ) : Type :=
   { x : Fin 3 × Fin (2 * (k + 1)) × Fin 3 // IsHalfColumnElem k x }
 /-- Induced partial order on `HalfColumnElem k`. -/
@@ -741,7 +741,7 @@ theorem opUsd_transpose_discrepancy {m n : ℕ} (hm : 3 ≤ m) (hn : 3 ≤ n) (h
 /-- Proposition 9(1) (`3 × 4` Counterexample): `opUsd` (`U_naive`) fails transpose covariance on a cover edge of `L(3, 4)`. -/
 theorem opUsd_not_transpose_covariant_3x4 : ∃ (I J : LowerIdeal (dominoLe 3 4)) (tI tJ : LowerIdeal (dominoLe 4 3)), IdealCovers I J ∧ IsTransposeIdeal I tI ∧ IsTransposeIdeal J tJ ∧
         opUsd 4 3 tI tJ ≠ opUsd 3 4 J I := by sorry
-/-- Exact height of `P_{3, 2k}`: for every `k ≥ 2`, `|P_{3, 2k}| + 2 = 4k`. -/
+/-- Exact ground-poset cardinality (ideal-lattice top rank) of `P_{3, 2k}`: for every `k ≥ 2`, `|P_{3, 2k}| + 2 = 4k`. -/
 theorem domino3_poset_card {k : ℕ} (hk : 2 ≤ k) :
     Fintype.card (DominoElem 3 (2 * k)) + 2 = 4 * k := by sorry
 /-- Width-3 Markov-Word Isomorphism: for every `k ≥ 2`, `L(3, 2k)` admits an order- and rank-preserving bijection onto `MarkovWord k`. -/

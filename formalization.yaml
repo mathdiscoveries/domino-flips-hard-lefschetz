@@ -74,11 +74,24 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Full text read (arXiv:2610.24148v1, Def. 1.1, Prop. 2.2). Background reference on zero-permitted strong sl_2-actions and symmetric chain decompositions cited in the companion paper (distinct from the companion paper)."
+  - title: "Rank polynomials of fence posets are unimodal"
+    authors:
+      - "E. Kantarcı Oğuz"
+      - "M. Ravichandran"
+    id: "https://doi.org/10.1016/j.disc.2022.113218"
+    type: paper
+    location: "Discrete Math. 346 (2023), no. 2, 113218 (arXiv:2112.00518)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text read (arXiv:2112.00518v1). Background theorem establishing rank-unimodality of fence posets, serving as the width-2 domino-strip benchmark invoked in DominoLefschetz/BeyondBaseline.lean (distinct from the companion paper)."
 
-related_formalizations: []
+related_formalizations:
+  - id: "https://github.com/mathdiscoveries/domino-flips/blob/7732bfa2ce5f6be58e4187d43a397105d58209b5/Challenge.lean"
+    relationship: independent
+    note: "Earlier Lean 4 export mathdiscoveries/domino-flips (commit 7732bfa2ce5f6be58e4187d43a397105d58209b5, Challenge.lean) already states and formalizes width-3 rank symmetry and unimodality for both board orientations and a larger parameter range using a flat-row decomposition. This package independently proves width-3 rank-unimodality of L(3, 2k) (k >= 2) via positive cancellation on the second-order q-recurrence and formalizes the broader Tracks 1-5 results (cover-supported sl_2 obstructions, B_3 2-torsion, complex square-rule group splitting, local Laurent certificates, dipole operators, half-column/tau-paired SCD no-go, Markov-fiber classification, and Track 5 coordinate tensors)."
 
 status:
-  scope: "Lean 4 + Mathlib formalization whose Solution.lean and supporting DominoLefschetz proof library prove all 59 compared theorems (with 510 declarations explicitly listed in DominoLefschetz/Verify.lean and 304 Sanity theorems in DominoLefschetz/Sanity.lean) unconditionally in pure-kernel Lean 4 using zero sorry, zero native_decide, and standard axioms only. Comparator checks Solution.lean against Challenge.lean (which intentionally holds 59 sorry specification placeholders) per comparator.json; Palomar submission is pending. Covers 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection."
+  scope: "Lean 4 + Mathlib formalization whose Solution.lean and supporting DominoLefschetz proof library prove all 59 compared theorems (with 510 declarations explicitly listed in DominoLefschetz/Verify.lean and 304 Sanity theorems in DominoLefschetz/Sanity.lean) unconditionally in pure-kernel Lean 4 using zero sorry, zero native_decide, and standard axioms only. Challenge.lean intentionally holds 59 sorry specification placeholders configured for Comparator checking against Solution.lean per comparator.json; Palomar submission and Comparator verification are pending (local kernel-bound checks verified all 59 compared theorems). Covers 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -104,7 +117,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Solution.lean and the supporting DominoLefschetz proof library prove all 59 compared theorems (510 declarations explicitly listed in DominoLefschetz/Verify.lean) using zero sorry, zero native_decide, and standard axioms only; Challenge.lean intentionally holds 59 sorry specification placeholders checked against Solution.lean by Comparator per comparator.json. The package is not yet submitted to the Palomar Registry, and Comparator verification takes place in the Palomar submission pipeline upon submission. An automated statement-fidelity assessment mapped the 59 formal Lean theorem statements against their informal mathematical statements; the pinned DominoLefschetz/fidelity.json records the claim-mapping ledger, non-vacuity witness references, and domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
+  notes: "Solution.lean and the supporting DominoLefschetz proof library prove all 59 compared theorems (510 declarations explicitly listed in DominoLefschetz/Verify.lean, alongside the receipt's separate definition audit) using zero sorry, zero native_decide, and standard axioms only; Challenge.lean intentionally holds 59 sorry specification placeholders configured for Comparator checking against Solution.lean per comparator.json. The package is not yet submitted to the Palomar Registry, and Comparator verification is pending and takes place in the Palomar submission pipeline upon submission (local kernel-bound checks verified all 59 compared theorems). An automated statement-fidelity assessment mapped the 59 formal Lean theorem statements against their informal mathematical statements; the pinned DominoLefschetz/fidelity.json records the claim-mapping ledger, non-vacuity witness references, and domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "DominoLefschetz.Statement"
@@ -198,7 +211,7 @@ alignment:
     - name: "b3_squareRule_sharpness"
       informal: "Proposition 7(1): on B_3 over any integral domain R with -1 != 1, b3SignVal R satisfies (S), violates unsquared 3-cube cross-ratio equality, and admits no cover-supported sl_2 lift."
     - name: "squareRuleParam_spec"
-      informal: "Proposition 7(1): soundness of the monomial square-rule parameterization Phi = squareRuleParam on any finite poset and integral domain, and recovery of f everywhere and r on all incomparable pairs from equal cover weights for nonvanishing (f_1, r_1) (comparable entries of r arbitrary)."
+      informal: "Proposition 7(1): on any finite poset and commutative integral domain, soundness of Phi = squareRuleParam (satisfying (S) whenever r x y * r y x = 1 on incomparable pairs), preservation of cover nonvanishing when in addition f x != 0 and r x y != 0 on incomparable pairs, and unique recovery of f everywhere and r on all incomparable pairs from equal cover weights for nonvanishing (f_1, r_1) (comparable entries of r arbitrary)."
     - name: "squareRule_sq_factors_through_phi"
       informal: "Proposition 7(1): universal exponent-2 factorization pi^2 = Phi(f, r) for every cover-nonvanishing solution pi of (S) on any finite poset over any field."
     - name: "squareRule_pos_factors_through_phi"

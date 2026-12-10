@@ -13,11 +13,14 @@ set_option autoImplicit false
 /-!
 # Axiom Verification Audit for `DominoLefschetz`
 
-Prints the Lean 4 kernel axioms used by every formalized theorem, lemma,
-proposition, corollary, order isomorphism, bridge lemma, and compared theorem
-in `DominoLefschetz`. A clean audit must show ONLY Lean's standard logical
-axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
-`Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
+Prints the Lean 4 kernel axioms used by the 510 declarations explicitly listed
+below in `DominoLefschetz` (covering all 59 compared theorems, supporting
+theorems, lemmas, propositions, corollaries, order isomorphisms, and bridge
+lemmas; public definitions such as `DominoLefschetz.plainU` and `Sanity.lean`
+theorems are checked separately in the build receipt's definition audit). A
+clean audit must show ONLY Lean's standard logical axioms (`propext`,
+`Classical.choice`, `Quot.sound`) — NEVER `sorryAx`, `Lean.ofReduceBool`,
+`Lean.trustCompiler`, or any custom axiom.
 
 Generated and checked by AI systems.
 -/
