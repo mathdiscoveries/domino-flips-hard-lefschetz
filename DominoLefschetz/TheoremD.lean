@@ -24,7 +24,7 @@ This module proves unconditionally:
    (`lemma_D1_four_cube`, `lemma_D1_two_cube`):**
    Over any linear ordered field `R` (`[Field R] [LinearOrder R] [IsStrictOrderedRing R]`),
    for any cover-supported `sl_2` triple `(E, F)` with `π > 0` on all cover edges and any
-   Boolean 4-cube `K₀ + 2^{a,b,c,d} ⊆ OrderIdeal P`, all 16 interior `π`-terms cancel in the
+   Boolean 4-cube `K₀ + 2^{a,b,c,d} ⊆ OrderIdeal P`, all 16 transversal-incident interior `π`-terms cancel in the
    positive linear combination:
    `r_ac * r_bd * ext({a,b}) + ext({c,d}) + r_bd * ext({b,c}) + r_ac * ext({a,d}) =`
    `(2 * (|K₀| + 2) - |P|) * (1 + r_ac) * (1 + r_bd)`.
@@ -674,7 +674,7 @@ private theorem finset_sdiff_14 {α : Type*} [DecidableEq α] {a b c d : α}
 Over any linear ordered field `R`, for any cover-supported `sl_2` triple `(E, F)` on
 `OrderIdeal P` with `π > 0` on all cover edges and any 4-element antichain `C = {a, b, c, d}` of
 addable elements above `K₀`, setting `r_ac = π({c}, {a,c}) / π(∅, {a}) > 0` and
-`r_bd = π({d}, {b,d}) / π(∅, {b}) > 0`, all 16 interior edge products cancel identically:
+`r_bd = π({d}, {b,d}) / π(∅, {b}) > 0`, all 16 interior edge products incident to the four transversals `{a,b}`, `{c,d}`, `{b,c}`, `{a,d}` cancel identically:
 `r_ac * r_bd * ext({a,b}) + ext({c,d}) + r_bd * ext({b,c}) + r_ac * ext({a,d}) =`
 `(2 * (|K₀| + 2) - |P|) * (1 + r_ac) * (1 + r_bd)`. -/
 theorem lemma_D1_four_cube {R : Type*} [Field R] [LinearOrder R] [IsStrictOrderedRing R]

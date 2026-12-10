@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "DominoLefschetz",
   "spec_module": "Challenge",
-  "sources_sha256": "61257a3c000b2bd79a077bc36ae83fed30e032daa085606ab5aa785ecc39263b",
+  "sources_sha256": "3ffe293b946820d29644d89734caa99367288b5a21aebf2fc35dabc957a7a85d",
   "external_hypotheses": [],
   "claims": [
     {
@@ -151,7 +151,7 @@
     {
       "id": "C12",
       "label": "Theorem 4",
-      "informal_statement": "For every `s : ℕ`, any finite poset `P : Type`, any linear ordered field `R : Type`, any cover-supported `sl_2` triple `(E, F)` with strictly positive cover edge products `edgeProd E F I J > 0`, and any `2s` pairwise distinct addable elements `a, b` above `K_0`, all interior `2s`-cube edge products cancel in `sum_T w(T) ext(S(T)) = (2(|K_0| + s) - |P|) * prod_t (1 + r(a_t, b_t))`.",
+      "informal_statement": "For every `s : ℕ`, any finite poset `P : Type`, any linear ordered field `R : Type`, any cover-supported `sl_2` triple `(E, F)` with strictly positive cover edge products `edgeProd E F I J > 0`, and any `2s` pairwise distinct addable elements `a, b` above `K_0`, every interior `2s`-cube edge product incident to a transversal `K_0 ∪ S(T)` cancels in `sum_T w(T) ext(S(T)) = (2(|K_0| + s) - |P|) * prod_t (1 + r(a_t, b_t))`.",
       "lean_theorem": "DominoLefschetz.Statement.twoS_cube_identity",
       "lean_statement_sha256": "94bcbe157456735976d341a6861f9324525354906eab4f03c707becd37a20bd6",
       "binders": 21,
@@ -825,25 +825,25 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.IsMarkovFiberElem",
-      "line": 898,
+      "line": 629,
       "justification": "All bounds -(m:ℤ), (m:ℤ) - (p:ℤ), -(m:ℤ) + (p:ℤ) and the literals -2, -1, 1, 2 are in ℤ after casting; no ℕ subtraction occurs."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.IsTransposeIdeal",
-      "line": 313,
+      "line": 189,
       "justification": "-dominoHeight x - 4 is ℤ negation and subtraction on the ℤ-valued height; nothing is computed in ℕ."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.IsValidMarkovWord",
-      "line": 359,
+      "line": 224,
       "justification": "markovLetter is ℤ-valued and the literals -1, -2 are ℤ; the only ℕ arithmetic is j.1 + 1 in an index bound."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.ValidThurstonHeight",
-      "line": 264,
+      "line": 151,
       "justification": "Boundary and step clauses compute in ℤ (h is ℤ-valued, gridParity is cast to ℤ); m % 2 and n % 2 are ℕ remainders in {0, 1} cast to ℤ, which is the intended parity."
     },
     {
@@ -861,13 +861,13 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.applyF2",
-      "line": 562,
+      "line": 370,
       "justification": "p.1.1 - 1 and p.2.1 - 1 in ℕ are guarded by p.1.1 ≠ 0 and p.2.1 ≠ 0, so they never truncate; the 9-guards mark the top of the [3] block, matching sl2F1."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.b3Sign",
-      "line": 235,
+      "line": 128,
       "justification": "Returns the ℤ literals -1 and 1; no subtraction at all."
     },
     {
@@ -879,13 +879,13 @@
     {
       "kind": "division_operator",
       "declaration": "DominoLefschetz.Statement.cubeRatio",
-      "line": 218,
+      "line": 118,
       "justification": "Field division in R. Its only consumer, twoS_cube_identity through transWeight, assumes every cover edge product is strictly positive, and cubeBase is the edge product of the cover K₀ ⋖ K₀ ∪ {x}, so the divisor is nonzero and the x / 0 = 0 convention is never used."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.dTh",
-      "line": 257,
+      "line": 145,
       "justification": "(r:ℤ) - r₀, (r₀:ℤ) - r, (c:ℤ) - c₀, (c₀:ℤ) - c and the gridParity differences are all ℤ after casting."
     },
     {
@@ -897,31 +897,31 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.domino3_orderIso_ternaryWords",
-      "line": 1236,
+      "line": 752,
       "justification": "(I.1.card : ℤ) - (2 * (k : ℤ) - 1) is ℤ subtraction after casting; the centered rank can be negative, as intended."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.domino3_rankPoly_recurrence",
-      "line": 1268,
+      "line": 763,
       "justification": "Subtraction and negation are in the ring Polynomial ℤ; the exponent 2 * k + 1 has no subtraction."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.dominoLe",
-      "line": 297,
+      "line": 179,
       "justification": "dominoHeight y - dominoHeight x is ℤ subtraction of ℤ-valued heights."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.even_rect_no_sl2_triple",
-      "line": 1361,
+      "line": 793,
       "justification": "E * F - F * E and the other commutators are matrix subtraction over the field K."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.even_rect_rank1_asymmetry",
-      "line": 1346,
+      "line": 790,
       "justification": "b - a in ℕ is exact because hab : a < b; Fintype.card (DominoElem (2a) (2b)) - 1 is exact because the poset is nonempty for 2 ≤ a < b, so level N - 1 is the true co-rank-1 level."
     },
     {
@@ -933,55 +933,55 @@
     {
       "kind": "division_operator",
       "declaration": "DominoLefschetz.Statement.hMax",
-      "line": 251,
+      "line": 140,
       "justification": "Nat floor divisions (m + 1) / 2 and n / 2 deliberately give 2·⌈m/2⌉ and 2·⌊n/2⌋; every subtraction (2r − parity, 2(...) − r, 2c + parity, 2(...) − c) is in ℤ after casting. C55 independently pins hMax as the pointwise envelope of all valid heights."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.hMax",
-      "line": 250,
+      "line": 139,
       "justification": "Nat floor divisions (m + 1) / 2 and n / 2 deliberately give 2·⌈m/2⌉ and 2·⌊n/2⌋; every subtraction (2r − parity, 2(...) − r, 2c + parity, 2(...) − c) is in ℤ after casting. C55 independently pins hMax as the pointwise envelope of all valid heights."
     },
     {
       "kind": "division_operator",
       "declaration": "DominoLefschetz.Statement.hMin",
-      "line": 245,
+      "line": 135,
       "justification": "Nat floor divisions m / 2 and (n + 1) / 2 deliberately give 2·⌊m/2⌋ and 2·⌈n/2⌉; the subtractions ((2·(m/2) : ℕ) : ℤ) − r and − gridParity are in ℤ. C02 and C03 prove the closed form is the minimum valid height, so the rounding is verified rather than assumed."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.hMin",
-      "line": 245,
+      "line": 135,
       "justification": "Nat floor divisions m / 2 and (n + 1) / 2 deliberately give 2·⌊m/2⌋ and 2·⌈n/2⌉; the subtractions ((2·(m/2) : ℕ) : ℤ) − r and − gridParity are in ℤ. C02 and C03 prove the closed form is the minimum valid height, so the rounding is verified rather than assumed."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.halfColumnRevPoly",
-      "line": 427,
+      "line": 276,
       "justification": "4 * k - I.1.card in ℕ never truncates: HalfColumnElem k is P_{3,2k+2} (4(k+1) − 2 = 4k + 2 elements by the C26 count) minus the two elements c_k, d_k excluded by IsHalfColumnElem, so it has 4k elements and I.1.card ≤ 4k."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.halfColumn_level_defect",
-      "line": 1295,
+      "line": 772,
       "justification": "The level cardinalities are cast to ℤ before subtracting, and the indicator difference is in ℤ."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.halfColumn_no_any_matrix_sl2",
-      "line": 1311,
+      "line": 779,
       "justification": "E * F - F * E is matrix subtraction over the commutative ring R."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.halfColumn_rankPoly_defect",
-      "line": 1288,
+      "line": 769,
       "justification": "Subtraction is in Polynomial ℤ; the ℕ exponent 2 * k - 1 is exact for k ≥ 2."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.instDecidableDominoLe",
-      "line": 302,
+      "line": 183,
       "justification": "Decidability instance restating dominoLe verbatim; the subtraction is in ℤ."
     },
     {
@@ -993,43 +993,43 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.instDecidableIsMarkovFiberElem",
-      "line": 905,
+      "line": 635,
       "justification": "Decidability instance restating IsMarkovFiberElem verbatim; every subtraction is in ℤ after casting m and p."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.markovFiber_scd_unimodal_iff",
-      "line": 1743,
+      "line": 844,
       "justification": "-((m : ℤ) - 1) and (m : ℤ) - 1 are ℤ after casting, so the endpoints m = 0 and m = 1 are handled correctly."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.markovLetter",
-      "line": 355,
+      "line": 221,
       "justification": "(t.1 : ℤ) - 2 is ℤ subtraction after casting, giving letters in {-2, ..., 2}."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.opUlin_coboundary_identity",
-      "line": 1501,
+      "line": 817,
       "justification": "The moment differences (Σ z_i) - x_i and (Σ z_j) - x_j are ℤ sums of ℤ casts."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.opUsd_transpose_discrepancy",
-      "line": 1205,
+      "line": 739,
       "justification": "opUsd entries are ℤ (the matrices are over ℤ) and x_j - x_i is ℤ after casting."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.sl2E1Step",
-      "line": 545,
+      "line": 357,
       "justification": "(i : ℤ) * (9 - (i : ℤ)) and ((i : ℤ) - 9) * (12 - (i : ℤ)) are ℤ arithmetic after casting."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.ternaryLetter",
-      "line": 379,
+      "line": 240,
       "justification": "(t.1 : ℤ) - 1 is ℤ subtraction after casting, giving letters in {-1, 0, 1}."
     },
     {
@@ -1041,43 +1041,43 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.thurston_poset_bijection",
-      "line": 1626,
+      "line": 832,
       "justification": "h r c - h r₀ c₀ and h r c - hMin m n r c are ℤ; (h - hMin) % 4 = 0 is Int.emod and means exactly 4 ∣ (h - hMin), so it is correct for every sign of the argument."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.transferQ1",
-      "line": 690,
+      "line": 479,
       "justification": "Returns the ℤ literals 1, -1, 0; no subtraction is computed."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.transferQ2",
-      "line": 694,
+      "line": 482,
       "justification": "cgMult 7 7 d - (...) is ℤ subtraction of ℤ values."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.transfer_character_dimensions_and_deficits",
-      "line": 1580,
+      "line": 829,
       "justification": "All character sequences are ℕ → ℤ and sl2CharMul is ℤ-valued, so every subtraction in the recurrences and deficits is in ℤ."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.transfer_sl2_chevalley_and_hw11_generators",
-      "line": 1533,
+      "line": 823,
       "justification": "Commutators of ℤ-matrices and the weight arithmetic are ℤ subtraction."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.twoS_cube_identity",
-      "line": 1074,
+      "line": 703,
       "justification": "2 * ((K₀.1.card + s : ℕ) : R) - (Fintype.card P : R) is subtraction in the field R after casting, so negative values are kept."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "DominoLefschetz.Statement.v1Weight",
-      "line": 541,
+      "line": 354,
       "justification": "8 - 2 * (i.1 : ℤ) and 2 - 2 * ((i.1 : ℤ) - 9) are ℤ arithmetic after casting."
     }
   ]

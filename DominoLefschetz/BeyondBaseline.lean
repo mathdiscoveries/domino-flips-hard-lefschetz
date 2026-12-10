@@ -504,8 +504,8 @@ theorem sum_transWeight {R : Type*} [Field R]
 
 /-- **Theorem F1(2) — Universal `2s`-Cube Product Identity `(★_{2s})` (`theorem_F1_twoS_cube_identity`):**
 For **every** `s : ℕ`, over any linear ordered field `R` with `π > 0`, for any `2s` pairwise
-distinct addable elements `a, b : Fin s → P` (`C = image a ∪ image b ⊆ addables K₀`), all
-interior cube edges cancel identically in the positive transversal sum:
+distinct addable elements `a, b : Fin s → P` (`C = image a ∪ image b ⊆ addables K₀`), every
+interior `2s`-cube edge incident to a transversal `K₀ ∪ S(T)` cancels identically in the positive transversal sum:
 `∑_{T : Fin s → Bool} w(T) * ext(S(T)) = (2(|K₀| + s) - |P|) * ∏_{t : Fin s} (1 + r(a_t, b_t))`. -/
 theorem theorem_F1_twoS_cube_identity {R : Type*} [Field R] [LinearOrder R] [IsStrictOrderedRing R]
     {E F : Matrix (OrderIdeal P) (OrderIdeal P) R} (htriple : IsCoverSl2Triple E F)
