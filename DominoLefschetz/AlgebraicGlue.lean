@@ -62,8 +62,10 @@ proof components across Tracks 2, 3, and 5:
      character tables `c0..c4` and `h0..h4`: dimensions `(1, 12, 107, 888, 7224)` and
      `(1, 12, 108, 900, 7332)`, positive excess `48` over `transferSym2V1`, degree-3 `d = 13, 11`
      entries, and degree-4 entries `(1, 3, 3, 5, 13, 18, 22)` (in the companion paper's external
-     argument, comparing `h3(11) = 12` against the relation-space upper bound `≤ 11` yields the
-     non-realizability obstruction for the `R_h` quotient).
+     argument, twelve independent highest-weight `[11]` tensors give a lower bound `≥ 12` in the
+     relation space `R_h ⊗ V_1 + V_1 ⊗ R_h`, yielding the degree-3 quotient upper bound
+     `mult_{[11]}(V_1^{⊗3} / ⟨R_h⟩) ≤ 23 - 12 = 11 < 12 = h3(11)` and hence the non-realizability
+     obstruction for the `R_h` quotient).
 
 Pure-kernel Lean 4 + Mathlib only (zero `sorry`, zero `native_decide`, standard axioms only).
 Generated and checked by AI systems.
@@ -3592,8 +3594,10 @@ private theorem char_deg3_ok :
   decide
 
 /-- Degree 0–4 hypothetical target character-table arithmetic for Theorem 14(1)–(2) (in the
-companion paper's external argument, comparing `h3(11) = 12` against the relation-space upper bound
-`≤ 11` yields the non-realizability obstruction for the `R_h` quotient). -/
+companion paper's external argument, twelve independent highest-weight `[11]` tensors give a lower
+bound `≥ 12` in the relation space `R_h ⊗ V_1 + V_1 ⊗ R_h`, yielding the degree-3 quotient upper
+bound `mult_{[11]}(V_1^{⊗3} / ⟨R_h⟩) ≤ 23 - 12 = 11 < 12 = h3(11)` and hence the non-realizability
+obstruction for the `R_h` quotient). -/
 theorem transfer_character_summary :
     ∃ c0 c1 c2 c3 c4 h0 h1 h2 h3 h4 : ℕ → ℤ,
       (∀ d < 36, c0 d = if d = 1 then 1 else 0) ∧

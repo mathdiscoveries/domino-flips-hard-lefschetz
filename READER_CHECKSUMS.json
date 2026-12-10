@@ -20,9 +20,9 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "e74e493430629ebe3344bf897b9e2c8edf8c811f2c8fe382282879e8f8b83a60",
+      "source_sha256": "590b15cd6f5704e2509e555b83a5e93854405695b2ed30af0de12015af29bb98",
       "source_lines": 846,
-      "reader_sha256": "e74e493430629ebe3344bf897b9e2c8edf8c811f2c8fe382282879e8f8b83a60",
+      "reader_sha256": "590b15cd6f5704e2509e555b83a5e93854405695b2ed30af0de12015af29bb98",
       "reader_lines": 846,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "e4545ef9b7060148577d7f50a0852c4053960cee07ccf18396462134eab77bb5"
@@ -38,10 +38,10 @@
     },
     {
       "path": "DominoLefschetz/AlgebraicGlue.lean",
-      "source_sha256": "cc17bcab7e1116dd3ad1b80c292db4b78ed3d0583244488e68169ea1988c80ac",
-      "source_lines": 3781,
-      "reader_sha256": "cc17bcab7e1116dd3ad1b80c292db4b78ed3d0583244488e68169ea1988c80ac",
-      "reader_lines": 3781,
+      "source_sha256": "94c43da4a08c576d29d5de01eb96f8a6b994d73284a0a2937eeb0dd355248b7f",
+      "source_lines": 3785,
+      "reader_sha256": "94c43da4a08c576d29d5de01eb96f8a6b994d73284a0a2937eeb0dd355248b7f",
+      "reader_lines": 3785,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "f98277fc64d58b80bdba19e075e237dae81c74a770a134100206e3d1dbc55fab"
     },
@@ -108,17 +108,17 @@
     },
     {
       "path": "DominoLefschetz/fidelity.json",
-      "source_sha256": "f098a00f329860fd34c0627fe1385792882a8d6b9bf7fbeebe99c267b253cb96",
+      "source_sha256": "9fb542e3473fe0f2e0564af177d9a165a51de85d3b206381cd5f01c0fb8a8caa",
       "source_lines": 1167,
-      "reader_sha256": "9fd5a5f6332863a51987dfc0976798f85fafe97b93d305fa66abb77987850eeb",
+      "reader_sha256": "6e453181cde8d6394f66d9e2f1fab247e0434794f2f8f7e53f6966c21af69346",
       "reader_lines": 1084,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "DominoLefschetz/receipt.json",
-      "source_sha256": "23bb1f0649e3f05c49a1914fddfdbe3f28b1b5becf323fb881064c2286e711be",
+      "source_sha256": "ef0f0b3ca14dd7b73726ee6b2595737de1c65b3d4bd9b20e54eae0fb0c9ad2a3",
       "source_lines": 11560,
-      "reader_sha256": "9fcd6462a29be05e4959405ea037b634d22fa78107c094155662771eede70022",
+      "reader_sha256": "66aef362dea77a6e29a6fed7b04e801f84b935549d47890b3a77079e0727f4ab",
       "reader_lines": 11049,
       "summary": "standalone reader metadata export"
     },
