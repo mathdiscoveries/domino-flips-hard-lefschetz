@@ -1056,7 +1056,7 @@ theorem dipoleDBar_eq {m n : ℕ} (I J : Statement.LowerIdeal (Statement.dominoL
 
 end DominoLefschetz.Bridge
 
-/-! ## 6. Proofs of All 54 Compared Theorems in `DominoLefschetz.Statement` -/
+/-! ## 6. Proofs of All 59 Compared Theorems in `DominoLefschetz.Statement` -/
 
 namespace DominoLefschetz.Statement
 
