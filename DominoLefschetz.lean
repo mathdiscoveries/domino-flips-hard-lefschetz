@@ -36,8 +36,9 @@ lattices (`m, n ≥ 3`, `mn` even), together with the statement-layer definition
 (`DominoLefschetz.ThurstonBijection`), the complex square-rule solution group splitting
 (`DominoLefschetz.SquareRuleGroup`), the degree-1 local Laurent cone certificates
 (`DominoLefschetz.LocalLaurent`, backed by zero-Mathlib sharded Gordan verification modules
-`GordanCertCore`, `GordanCertData`, `GordanCertShard0`–`3`), the universal `0 ≤ p ≤ m` width-3
-Markov fiber classification (`DominoLefschetz.FiberSCD`), and all 59 compared theorems
+`GordanCertCore`, `GordanCertData`, `GordanCertShard0`–`3`), the universal `0 ≤ p ≤ m` abstract
+five-slice fiber-model classification (`DominoLefschetz.FiberSCD`; link to actual `MarkovWords`
+extensions external in the companion paper), and all 59 compared theorems
 (`DominoLefschetz.MainTheorems`) matching `Challenge.lean`.
 
 Generated and checked by AI systems.

@@ -757,10 +757,12 @@ theorem markovFiber_exists_scd_of_le_three {m p : ℕ} (hpm : p ≤ m) (hp3 : p 
 
 /-! ## 4. Main Universal Classification Theorem (Proposition 13) -/
 
-/-- **Proposition 13 (Universal `0 ≤ p ≤ m` Markov Fiber `Φ(B(m, p))` Classification):**
-for all natural numbers `0 ≤ p ≤ m`, `Φ(B(m, p))` has symmetric ranks, admits an intra-fiber SCD
-iff `p ≤ 3`, is rank-unimodal iff `p ≤ 3`, and exhibits the exact bimodal dip `d_{±(m-1)} = 4 > 3 = d_0`
-whenever `4 ≤ p ≤ m`. -/
+/-- **Proposition 13 (Universal `0 ≤ p ≤ m` Abstract Five-Slice Fiber Model `markovFiberSet m p` Classification):**
+for all natural numbers `0 ≤ p ≤ m`, the abstract five-slice graded poset model `markovFiberSet m p`
+has symmetric ranks, admits an intra-fiber SCD iff `p ≤ 3`, is rank-unimodal iff `p ≤ 3`, and
+exhibits the exact bimodal dip `d_{±(m-1)} = 4 > 3 = d_0` whenever `4 ≤ p ≤ m`. (The companion
+paper's balanced-chain definition and rank-preserving order isomorphism identifying actual one-step
+`MarkovWords` extensions with `markovFiberSet m p` remain outside Lean.) -/
 theorem markovFiber_scd_unimodal_iff_proof {m p : ℕ} (hpm : p ≤ m) :
     (∀ s : ℤ, markovFiberLevelCard m p (-s) = markovFiberLevelCard m p s) ∧
     ((∃ S : Finset (Finset (ℤ × ℤ)), IsMarkovFiberSCD m p S) ↔ p ≤ 3) ∧

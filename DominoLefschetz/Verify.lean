@@ -349,7 +349,7 @@ Generated and checked by AI systems.
 #print axioms DominoLefschetz.squareRuleGroup_sq_in_torus
 #print axioms DominoLefschetz.squareRule_complex_group_decomp_proof
 
--- 9. Local Degree-1 Laurent Cone Certificates & Universal Markov Fiber Classification (LocalLaurent.lean, FiberSCD.lean)
+-- 9. Local Degree-1 Laurent Cone Certificates & Universal Abstract Five-Slice Fiber-Model Classification (LocalLaurent.lean, FiberSCD.lean)
 #print axioms DominoLefschetz.localLaurent_row_pairing
 #print axioms DominoLefschetz.gordan_dual_implies_nogo
 #print axioms DominoLefschetz.checkTreeBounds_spec
