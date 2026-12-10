@@ -73,9 +73,9 @@
     },
     {
       "path": "DominoLefschetz/README.md",
-      "source_sha256": "4f0f4c47362a157451321caa95d923ed54749f72e2b5b37a1857733a4fd629b9",
+      "source_sha256": "2092de900366839dd25be5f15a40a7d3a7823d232838805fd176b8acffb2ee01",
       "source_lines": 126,
-      "reader_sha256": "bff13844ff722cfd0cf73ce6978949d3b6ea1d8aaf244597e7eda11d885f8ce4",
+      "reader_sha256": "4cc86069c4c9fa7769b794740d7a9fded22f7415a46fd0f108963146db619d7b",
       "reader_lines": 126,
       "summary": "standalone reader metadata export"
     },
@@ -124,9 +124,9 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "09757564bc0510da458e7ab8751ade217fb7a7e98968e0ce0758f831a21dc71f",
+      "source_sha256": "c4a225e0b08940fc5ec1ab09f60651e39e96af939bfd42a6e622e13d20a217d8",
       "source_lines": 36,
-      "reader_sha256": "24807f91d1abf2f9ac4d9b435fef6815110dd74736facfbc1b605940046b85f1",
+      "reader_sha256": "73d966b0e21bdc37b9387798c26f50f32f2de137fac59610b28eba24e7a14de0",
       "reader_lines": 38,
       "summary": "reader checksum note added"
     }

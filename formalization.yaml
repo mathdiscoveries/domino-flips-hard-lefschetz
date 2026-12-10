@@ -88,7 +88,7 @@ sources:
 related_formalizations:
   - id: "https://github.com/mathdiscoveries/domino-flips/blob/7732bfa2ce5f6be58e4187d43a397105d58209b5/Challenge.lean"
     relationship: independent
-    note: "Earlier Lean 4 export mathdiscoveries/domino-flips (commit 7732bfa2ce5f6be58e4187d43a397105d58209b5, Challenge.lean) already states and formalizes width-3 rank symmetry and unimodality for both board orientations and a larger parameter range using a flat-row decomposition. This package independently proves width-3 rank-unimodality of L(3, 2k) (k >= 2) via positive cancellation on the second-order q-recurrence and formalizes the broader Tracks 1-5 results (cover-supported sl_2 obstructions, B_3 2-torsion, complex square-rule group splitting, local Laurent certificates, dipole operators, half-column/tau-paired SCD no-go, abstract five-slice fiber-model classification, and Track 5 coordinate tensors)."
+    note: "Earlier Lean 4 export mathdiscoveries/domino-flips (commit 7732bfa2ce5f6be58e4187d43a397105d58209b5, Challenge.lean) already formalizes, for both board orientations and the larger range k >= 1, width-3 rank symmetry and unimodality via a flat-row decomposition, as well as the same ternary-word order and rank model via proved paper_prop2_slice_lattice (by interleaving vertex and bond letters; credited alongside domino3_orderIso_ternaryWords) and the same counting recurrence (credited alongside domino3_card_recurrence). This package supplies a distinct proof of width-3 rank-unimodality of L(3, 2k) (k >= 2) via positive cancellation on the second-order q-recurrence and formalizes the broader Tracks 1-5 results (cover-supported sl_2 obstructions, B_3 2-torsion, complex square-rule group splitting, local Laurent certificates, dipole operators, half-column/tau-paired SCD no-go, abstract five-slice fiber-model classification, and Track 5 coordinate tensors)."
 
 status:
   scope: "Lean 4 + Mathlib formalization whose Solution.lean and supporting DominoLefschetz proof library prove all 59 compared theorems (with 510 declarations explicitly listed in DominoLefschetz/Verify.lean and 304 Sanity theorems in DominoLefschetz/Sanity.lean) unconditionally in pure-kernel Lean 4 using zero sorry, zero native_decide, and standard axioms only. Challenge.lean intentionally holds 59 sorry specification placeholders configured for Comparator checking against Solution.lean per comparator.json; Palomar submission and Comparator verification are pending (local kernel-bound checks verified all 59 compared theorems). Covers 10 of 14 main results (12 declarations), all 3 supporting lemmas (4 declarations), 26 sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and 17 additional structural theorems including the finite-grid Thurston height-to-ideal bijection."
@@ -177,11 +177,11 @@ alignment:
     - name: "domino3_orderIso_markovWords"
       informal: "Graded order isomorphism between L(3, 2k) and MarkovWord k for every k >= 2."
     - name: "domino3_orderIso_ternaryWords"
-      informal: "Graded order isomorphism between L(3, 2k) and TernaryWord k preserving centered rank for every k >= 2."
+      informal: "Graded order isomorphism between L(3, 2k) and TernaryWord k preserving centered rank for every k >= 2 (independently reproves the ternary-word order and rank model already established for k >= 1 by paper_prop2_slice_lattice in mathdiscoveries/domino-flips@7732bfa via vertex/bond interleaving)."
     - name: "domino3_rank_symmetric"
       informal: "All-k >= 2 rank symmetry d_r = d_s of L(3, 2k) whenever r + s + 2 = 4k."
     - name: "domino3_card_recurrence"
-      informal: "Exact width-3 tiling recurrence |L(3, 2(k + 2))| + |L(3, 2k)| = 4 |L(3, 2(k + 1))| for every k >= 2."
+      informal: "Exact width-3 tiling recurrence |L(3, 2(k + 2))| + |L(3, 2k)| = 4 |L(3, 2(k + 1))| for every k >= 2 (independently reproves the same counting recurrence already established for k >= 1 in mathdiscoveries/domino-flips@7732bfa)."
     - name: "domino3_card_values_to_3x16"
       informal: "Exact width-3 tiling counts through 3 x 16: 11, 41, 153, 571, 2131, 7953, 29681."
     - name: "domino3_rankPoly_recurrence"
