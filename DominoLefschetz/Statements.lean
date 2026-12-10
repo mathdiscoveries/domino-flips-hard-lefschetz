@@ -550,7 +550,7 @@ def applyE3 {K : Type} [CommRing K] (t : Fin 12 × Fin 12 × Fin 12 → K)
       (sl2E1Step (p.2.2.1 + 1) : K) * t (p.1, p.2.1, ⟨p.2.2.1 + 1, h3.2⟩)
     else 0)
 
-/-- Unique `[13]` highest-weight relation generator in `V_1^{⊗2}` (weight `12`). -/
+/-- Explicit weight-12 coordinate tensor `relHW13` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW13 {K : Type} [CommRing K] (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 2 => 4
@@ -558,7 +558,7 @@ def relHW13 {K : Type} [CommRing K] (p : Fin 12 × Fin 12) : K :=
   | 2, 0 => 4
   | _, _ => 0
 
-/-- Parameterized `[11]` highest-weight relation generator in `V_1^{⊗2}` (weight `10`). -/
+/-- Parameterized weight-10 explicit coordinate tensor `relHW11` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW11 {K : Type} [CommRing K] (a0 a1 a2 : K) (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 3 => -4 * a0
@@ -569,7 +569,7 @@ def relHW11 {K : Type} [CommRing K] (a0 a1 a2 : K) (p : Fin 12 × Fin 12) : K :=
   | 9, 0 => a2
   | _, _ => 0
 
-/-- Parameterized `[7]` highest-weight relation generator in `V_1^{⊗2}` (weight `6`). -/
+/-- Parameterized weight-6 explicit coordinate tensor `relHW7` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW7 {K : Type} [CommRing K] (b0 b1 b2 : K) (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 5 => -14 * b0
@@ -586,7 +586,7 @@ def relHW7 {K : Type} [CommRing K] (b0 b1 b2 : K) (p : Fin 12 × Fin 12) : K :=
   | 11, 0 => 28 * b2
   | _, _ => 0
 
-/-- Parameterized `[5]` highest-weight relation generator in `V_1^{⊗2}` (weight `4`). -/
+/-- Parameterized weight-4 explicit coordinate tensor `relHW5` in `Fin 12 × Fin 12 → K` (used in `transferGen11`). -/
 def relHW5 {K : Type} [CommRing K] (c0 c1 : K) (p : Fin 12 × Fin 12) : K :=
   match p.1.1, p.2.1 with
   | 0, 6 => 28 * c0
@@ -599,20 +599,22 @@ def relHW5 {K : Type} [CommRing K] (c0 c1 : K) (p : Fin 12 × Fin 12) : K :=
   | 9, 9 => c1
   | _, _ => 0
 
-/-- Clebsch–Gordan contraction into `V_1^{⊗2} ⊗ V_1` from `(r, v_idx, coeff)` triples. -/
+/-- Coordinate contraction `tensorCG_RV` into `Fin 12 × Fin 12 × Fin 12 → K` from `(r, v_idx, coeff)` triples acting on the first two coordinates via `iterF2`. -/
 def tensorCG_RV {K : Type} [CommRing K] (terms : List (ℕ × ℕ × ℤ))
     (u : Fin 12 × Fin 12 → K) (p : Fin 12 × Fin 12 × Fin 12) : K :=
   (terms.map (fun t =>
     if p.2.2.1 = t.2.1 then (t.2.2 : K) * iterF2 t.1 u (p.1, p.2.1) else 0)).sum
 
-/-- Clebsch–Gordan contraction into `V_1 ⊗ V_1^{⊗2}` from `(v_idx, r, coeff)` triples. -/
+/-- Coordinate contraction `tensorCG_VR` into `Fin 12 × Fin 12 × Fin 12 → K` from `(v_idx, r, coeff)` triples acting on the last two coordinates via `iterF2`. -/
 def tensorCG_VR {K : Type} [CommRing K] (terms : List (ℕ × ℕ × ℤ))
     (u : Fin 12 × Fin 12 → K) (p : Fin 12 × Fin 12 × Fin 12) : K :=
   (terms.map (fun t =>
     if p.1.1 = t.1 then (t.2.2 : K) * iterF2 t.2.1 u (p.2.1, p.2.2) else 0)).sum
 
-/-- The 12 highest-weight `[11]` generators of `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)` in
-`V_1^{⊗3}` (`0..5` from `R_h ⊗ V_1`, `6..11` from `V_1 ⊗ R_h`). -/
+/-- Twelve explicit coordinate tensors `transferGen11` in `Fin 12 × Fin 12 × Fin 12 → K`
+(`0..5` via `tensorCG_RV` and `6..11` via `tensorCG_VR` from `relHW13`, `relHW11`, `relHW7`,
+`relHW5`; identifying this family with a quadratic relation subspace tensored with `V_1` on
+either side in a graded algebra quotient is external in the companion paper). -/
 def transferGen11 {K : Type} [CommRing K]
     (a0 a1 a2 b0 b1 b2 c0 c1 : K) (g : Fin 12) :
     Fin 12 × Fin 12 × Fin 12 → K :=
@@ -648,19 +650,19 @@ def sl2CharMul (N : ℕ) (a b : ℕ → ℤ) (d : ℕ) : ℤ :=
 def sl2CharDim (N : ℕ) (a : ℕ → ℤ) : ℤ :=
   ∑ d ∈ Finset.range N, (d : ℤ) * a d
 
-/-- Degree-1 width-4 transfer character `V_1 = [9] + [3]`. -/
+/-- Target degree-1 character table `transferV1 = [9] + [3]`. -/
 def transferV1 (d : ℕ) : ℤ :=
   if d = 9 ∨ d = 3 then 1 else 0
 
-/-- Linear coefficient `Q_1 = [9] + [3] - [1]` in `Q(X) = 1 - Q_1 X + Q_2 X^2 - Q_1 X^3 + X^4`. -/
+/-- Recurrence coefficient table `transferQ1 = [9] + [3] - [1]` used to define target character tables `c_0..c_4` and `h_0..h_4`. -/
 def transferQ1 (d : ℕ) : ℤ :=
   if d = 9 ∨ d = 3 then 1 else if d = 1 then -1 else 0
 
-/-- Quadratic coefficient `Q_2 = [7]^2 - 2[9] - 2[3]` in `Q(X)`. -/
+/-- Recurrence coefficient table `transferQ2 = [7]^2 - 2[9] - 2[3]` used to define target character tables `c_0..c_4` and `h_0..h_4`. -/
 def transferQ2 (d : ℕ) : ℤ :=
   cgMult 7 7 d - (if d = 9 ∨ d = 3 then 2 else 0)
 
-/-- Symmetric square `Sym^2(V_1) = [17] + [13] + [11] + 2[9] + [7] + 2[5] + 2[1]`. -/
+/-- Explicit character table `transferSym2V1 = [17] + [13] + [11] + 2[9] + [7] + 2[5] + 2[1]`. -/
 def transferSym2V1 (d : ℕ) : ℤ :=
   match d with
   | 17 | 13 | 11 | 7 => 1

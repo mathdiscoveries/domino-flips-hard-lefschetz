@@ -20,12 +20,21 @@
     },
     {
       "path": "Challenge.lean",
-      "source_sha256": "23e5815e8f98ae9c0edd52ec97a50f00da3e041b01ab184d31160e37b922859f",
+      "source_sha256": "8f479e051b8875e86405fa57b2e1a2fa9d0e0a4c8647a6e5cc9202413afd170c",
       "source_lines": 846,
-      "reader_sha256": "23e5815e8f98ae9c0edd52ec97a50f00da3e041b01ab184d31160e37b922859f",
+      "reader_sha256": "8f479e051b8875e86405fa57b2e1a2fa9d0e0a4c8647a6e5cc9202413afd170c",
       "reader_lines": 846,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "e4545ef9b7060148577d7f50a0852c4053960cee07ccf18396462134eab77bb5"
+    },
+    {
+      "path": "DominoLefschetz/AlgebraicGlue.lean",
+      "source_sha256": "c15007fb528fa296e5739709d678125745b76c8f6e112ce7f5cf661283b65cbe",
+      "source_lines": 3778,
+      "reader_sha256": "c15007fb528fa296e5739709d678125745b76c8f6e112ce7f5cf661283b65cbe",
+      "reader_lines": 3778,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f98277fc64d58b80bdba19e075e237dae81c74a770a134100206e3d1dbc55fab"
     },
     {
       "path": "DominoLefschetz/BARRIERS.md",
@@ -37,18 +46,27 @@
     },
     {
       "path": "DominoLefschetz/README.md",
-      "source_sha256": "6ee8063560dcf6cc5f407e744047bce7f76f0d3221aa73b3c5a6e80e50fc6e8d",
+      "source_sha256": "ea0ad358d4dc1ab1282ec7d01de479a60665e14512bb64749e8d3c15b04938d3",
       "source_lines": 126,
-      "reader_sha256": "58fcb9556bebb4786bad57abb761a027badf432273ac0b7ca0344096684f80c3",
+      "reader_sha256": "9574cca88e3a0d77bfa3154764782523d44ece17e1e3df4961b2c31782036717",
       "reader_lines": 126,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "DominoLefschetz/Statements.lean",
+      "source_sha256": "5b9113c1da3955d84c5dcb683196ec9c299240f414e560dd080ec7754ec7aada",
+      "source_lines": 919,
+      "reader_sha256": "5b9113c1da3955d84c5dcb683196ec9c299240f414e560dd080ec7754ec7aada",
+      "reader_lines": 919,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "34ca8b0dafdef95a0ff9f69295778fa7c175c1d6a7fc5dbfda4cab0a2cc471f2"
+    },
+    {
       "path": "DominoLefschetz/Verify.lean",
-      "source_sha256": "b5dfa3679494dbee02302f0fd17e780270b225177be3a6ef43571b9e10fdb530",
-      "source_lines": 558,
-      "reader_sha256": "b5dfa3679494dbee02302f0fd17e780270b225177be3a6ef43571b9e10fdb530",
-      "reader_lines": 558,
+      "source_sha256": "78a7268c2e7a229385cf6e5f6d204f799797849f5a8adb2fd8414f4302df528f",
+      "source_lines": 560,
+      "reader_sha256": "78a7268c2e7a229385cf6e5f6d204f799797849f5a8adb2fd8414f4302df528f",
+      "reader_lines": 560,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "58ca5c7454ab891282926d84001676dce93d13e78efa34095334981306888be7"
     },
@@ -56,15 +74,15 @@
       "path": "DominoLefschetz/fidelity.json",
       "source_sha256": "b6aa3da55d703021247215abd56d990e7da9425804682055db997dbfe6a5cc2d",
       "source_lines": 1167,
-      "reader_sha256": "eb9bc3bf3f30c883c638e07ca48600b9c89049b2568819626d6f57796759ead1",
+      "reader_sha256": "ce4461963fc0d77c414092b49070d57cac96919f60dd3807b60e87c1fbe9709a",
       "reader_lines": 1085,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "DominoLefschetz/receipt.json",
-      "source_sha256": "16773bc4a73e6bff7897f09e303d382eb8d8e76b2aad52c0081123623b78d56d",
-      "source_lines": 11584,
-      "reader_sha256": "b89145ec019e7fc9057181f0ea35d1450caad572621c079444e85cb9565c8a6b",
+      "source_sha256": "97bc27a33f842b767042eee790eafd32ffd8326cfdd02e604cc6f8184dbd14f0",
+      "source_lines": 11586,
+      "reader_sha256": "8ae61270341bcdb2d5b3b2eea1a275e47cbb41010bca4ee9e896b98ac40532d0",
       "reader_lines": 11061,
       "summary": "standalone reader metadata export"
     },

@@ -30,12 +30,15 @@ proof components across Tracks 2, 3, and 5:
 2. **Proposition 7(1) (`squareRule_cube3_squared`, `b3_squareRule_sharpness_ideal`,
    `squareRuleParam_sound_inj`, `squareRule_sq_factors`, `squareRule_pos_factors`,
    `coverSl2_edgeProd_factors`):**
-   - General `(S)`-solution squared 3-cube cross-ratio over any integral domain (without
-     assuming an `sl_2` matrix lift), `B_3` sharpness and non-liftability over any domain with
-     `-1 ≠ 1`.
-   - Soundness and injectivity of `Φ = squareRuleParam`, universal exponent-2 factorization
-     `π^2 ∈ im(Φ)` on every finite poset over any field, positive isomorphism `Φ_{R_{>0}}`,
-     and universal vanishing of 2-torsion on full-support cover-supported `sl_2` lifts.
+   - General cover-nonvanishing (`π I J ≠ 0` on every cover edge) `(S)`-solution squared 3-cube
+     cross-ratio over any integral domain (without assuming an `sl_2` matrix lift), and `B_3`
+     sharpness and non-liftability over any domain with `-1 ≠ 1`.
+   - Soundness of `Φ = squareRuleParam` under reciprocity (`r x y * r y x = 1` on incomparable
+     pairs), preservation of cover nonvanishing when in addition `f ≠ 0`, and recovery of `f`
+     everywhere and `r` on all incomparable pairs for nonvanishing `(f₁, r₁)`; universal
+     exponent-2 factorization `π^2 ∈ im(Φ)` for cover-nonvanishing solutions `π` of `(S)` on every
+     finite poset over any field; positive isomorphism `Φ_{R_{>0}}`; and universal vanishing of
+     2-torsion on full-support cover-supported `sl_2` lifts.
 3. **Proposition 9(1) (`dipole_transpose_swap_ideal`, `opUlin_coboundary_collapse`,
    `opUsdx_opUsdp_covariant_and_udip_refutation`):**
    - All-`(m, n)` dipole moment transformation exchanging `D ↔ D̄` under board transpose `τ`.
@@ -46,14 +49,20 @@ proof components across Tracks 2, 3, and 5:
      explicit `3 × 4` refutation of `U_dip` transpose covariance.
 4. **Theorem 14(1)–(2) (`transfer_sl2_chevalley`, `transfer_gen11_hw_and_weight`,
    `transfer_M5_linearIndependent`, `transfer_character_summary`):**
-   - Exact integer Chevalley `sl_2` representation on `V_1 = [9] ⊕ [3]` (`Fin 12`), Leibniz
-     highest-weight and weight-`10` proof for all 12 `[11]` generators `transferGen11` of
-     `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)`.
-   - All-point, chart-free linear independence of all 12 generators on
-     `ℙ²(K) × ℙ²(K) × ℙ¹(K)` over every characteristic-zero integral domain `K`.
-   - Exact finite `sl_2`-character recurrence, dimensions `(1, 12, 107, 888, 7224)` and
-     `(1, 12, 108, 900, 7332)`, commutative bound `48`, degree-3 `[13]`/`[11]` obstruction
-     arithmetic, and degree-4 high-weight multiplicities `(1, 3, 3, 5, 13, 18, 22)`.
+   - Exact integer Chevalley `sl_2` matrices `(sl2E1, sl2F1, sl2H1)` on `Fin 12`, and proof of
+     `applyE3 = 0` and pure total `v1Weight` `10` for all twelve explicit coordinate tensors
+     `transferGen11` (the identification of `transferGen11` with generators of a quadratic
+     relation subspace in a graded algebra quotient is external in the companion paper; see
+     `DominoLefschetz/BARRIERS.md`).
+   - Chart-free linear independence of the twelve explicit coordinate tensors `transferGen11` in
+     `Fin 12 × Fin 12 × Fin 12 → K` at every parameter tuple with nonzero coordinate blocks
+     `(a0, a1, a2) ≠ 0`, `(b0, b1, b2) ≠ 0`, and `(c0, c1) ≠ 0` over every characteristic-zero
+     commutative integral domain `K`.
+   - Exact finite `sl2CharMul 36` recurrence and arithmetic for the degree 0–4 target character
+     tables `c0..c4` and `h0..h4`: dimensions `(1, 12, 107, 888, 7224)` and `(1, 12, 108, 900, 7332)`,
+     positive excess `48` over `transferSym2V1`, degree-3 `d = 13, 11` entries, and degree-4
+     entries `(1, 3, 3, 5, 13, 18, 22)` (identifying these target tables with graded components
+     of a width-4 transfer algebra quotient is external in the companion paper).
 
 Pure-kernel Lean 4 + Mathlib only (zero `sorry`, zero `native_decide`, standard axioms only).
 Generated and checked by AI systems.
@@ -1636,8 +1645,8 @@ theorem factor_through_idealPhi {R : Type*} [Field R]
   rw [hJeq, idealPhi_apply_ins f r I x hx]
   exact hprod_all _ x I hx rfl
 
-/-- Universal exponent-2 factorization: `π^2` factors through `idealPhi` on every finite poset
-over every field `R`. -/
+/-- Universal exponent-2 factorization: for every cover-nonvanishing solution `π` of `(S)`,
+`π^2` factors through `idealPhi` on every finite poset over every field `R`. -/
 theorem squareRule_sq_factors {R : Type*} [Field R]
     {π : OrderIdeal P → OrderIdeal P → R}
     (hsq : IdealSquareRule π)
@@ -2682,8 +2691,9 @@ private theorem tensorCG_VR_weight {K : Type} [CommRing K] {u : Fin 12 × Fin 12
       rw [h1, zero_add] at hp
       exact ih hrest hp
 
-/-- Over every commutative ring `K` and every parameter tuple, all 12 `[11]` generators
-`transferGen11` satisfy `applyE3 = 0` and pure `H`-weight `10`. -/
+/-- Over every commutative ring `K` and every parameter tuple, all twelve explicit coordinate
+tensors `transferGen11` satisfy `applyE3 = 0` and pure total `v1Weight` `10` (passage to a
+quadratic relation subspace of a graded algebra quotient is external). -/
 theorem transfer_gen11_hw_and_weight {K : Type} [CommRing K]
     (a0 a1 a2 b0 b1 b2 c0 c1 : K) (g : Fin 12) (p : Fin 12 × Fin 12 × Fin 12) :
     Statement.applyE3 (Statement.transferGen11 a0 a1 a2 b0 b1 b2 c0 c1 g) p = 0 ∧
@@ -3110,10 +3120,12 @@ private theorem eval_rowMatches {K : Type} [CommRing K]
     e18, e19, e20, e21, e22, e23, e24, e25] at h0
   exact h0
 
-/-- **All-Point Chart-Free Rank-12 Independence of `M_5` (`transfer_M5_linearIndependent`):**
-Over every characteristic-zero integral domain `K` (in particular `ℂ` and `ℚ`), at every
-projective parameter point `([a0 : a1 : a2], [b0 : b1 : b2], [c0 : c1]) ∈ ℙ²(K) × ℙ²(K) × ℙ¹(K)`,
-the 12 highest-weight `[11]` generators `transferGen11` are linearly independent in `V_1^{⊗3}`. -/
+/-- **Chart-Free Rank-12 Independence of Explicit Coordinate Tensors (`transfer_M5_linearIndependent`):**
+Over every characteristic-zero commutative integral domain `K` (in particular `ℂ` and `ℚ`), at
+every parameter tuple with nonzero coordinate blocks `(a0, a1, a2) ≠ 0`, `(b0, b1, b2) ≠ 0`, and
+`(c0, c1) ≠ 0`, the twelve explicit coordinate tensors `transferGen11` are linearly independent in
+`Fin 12 × Fin 12 × Fin 12 → K` (passage to a quadratic relation subspace of a graded algebra
+quotient is external in the companion paper; see `DominoLefschetz/BARRIERS.md`). -/
 theorem transfer_M5_linearIndependent {K : Type} [CommRing K] [IsDomain K] [CharZero K]
     (a0 a1 a2 b0 b1 b2 c0 c1 : K)
     (ha : a0 ≠ 0 ∨ a1 ≠ 0 ∨ a2 ≠ 0)
@@ -3577,7 +3589,8 @@ private theorem char_deg3_ok :
     Statement.sl2CharDim 36 (fun d => if d = 13 ∨ d = 11 ∨ d = 7 ∨ d = 5 ∨ d = 1 then 1 else 0) = 37 := by
   decide
 
-/-- Complete finite `sl_2` character package for Theorem 14(1)–(2). -/
+/-- Degree 0–4 target character-table arithmetic for Theorem 14(1)–(2) (identifying `c0..c4` and
+`h0..h4` with graded components of a width-4 transfer algebra quotient is external). -/
 theorem transfer_character_summary :
     ∃ c0 c1 c2 c3 c4 h0 h1 h2 h3 h4 : ℕ → ℤ,
       (∀ d < 36, c0 d = if d = 1 then 1 else 0) ∧

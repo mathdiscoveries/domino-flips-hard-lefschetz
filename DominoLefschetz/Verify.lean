@@ -16,11 +16,13 @@ set_option autoImplicit false
 Prints the Lean 4 kernel axioms used by the 510 declarations explicitly listed
 below in `DominoLefschetz` (covering all 59 compared theorems, supporting
 theorems, lemmas, propositions, corollaries, order isomorphisms, and bridge
-lemmas; public definitions such as `DominoLefschetz.plainU` and `Sanity.lean`
-theorems are checked separately in the build receipt's definition audit). A
-clean audit must show ONLY Lean's standard logical axioms (`propext`,
-`Classical.choice`, `Quot.sound`) — NEVER `sorryAx`, `Lean.ofReduceBool`,
-`Lean.trustCompiler`, or any custom axiom.
+lemmas). Public definitions such as `DominoLefschetz.plainU` are audited
+separately in the build receipt's definition audit; `DominoLefschetz/Sanity.lean`
+contains 304 theorem names in source, for which the pinned receipt records 131
+affirmative and 121 negative definition tests plus a separate 50-entry
+non-vacuity witness record. A clean audit must show ONLY Lean's standard logical
+axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
+`Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
 
 Generated and checked by AI systems.
 -/
