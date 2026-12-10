@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "DominoLefschetz",
   "spec_module": "Challenge",
-  "sources_sha256": "075d94fbc02cf64d51aeb257f1d634a3e06b462807ea9882a2f706117dc687af",
+  "sources_sha256": "02f86a0f11add88b0c31353ace26be8192f9ee76d6002be346fe95dd557d2443",
   "external_hypotheses": [],
   "claims": [
     {

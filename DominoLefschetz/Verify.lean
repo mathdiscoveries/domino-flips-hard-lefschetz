@@ -18,8 +18,8 @@ below in `DominoLefschetz` (covering all 59 compared theorems, supporting
 theorems, lemmas, propositions, corollaries, order isomorphisms, and bridge
 lemmas). Public definitions such as `DominoLefschetz.plainU` are audited
 separately in the build receipt's definition audit; `DominoLefschetz/Sanity.lean`
-contains 304 theorem names in source, for which the pinned receipt records 131
-affirmative and 121 negative definition tests plus a separate 50-entry
+contains 304 theorem names in source, for which the pinned receipt records 125
+affirmative and 116 negative definition tests plus a separate 50-entry
 non-vacuity witness record. A clean audit must show ONLY Lean's standard logical
 axioms (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
 `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.

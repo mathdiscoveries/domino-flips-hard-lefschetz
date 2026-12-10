@@ -568,7 +568,7 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "DominoLefschetz/Sanity.lean",
   "source_files": 22,
-  "sources_sha256": "075d94fbc02cf64d51aeb257f1d634a3e06b462807ea9882a2f706117dc687af",
+  "sources_sha256": "02f86a0f11add88b0c31353ace26be8192f9ee76d6002be346fe95dd557d2443",
   "per_file_sha256": {
     "DominoLefschetz.lean": "9e9a79eada73d13feb932ed96a10cd6e1bfd83ec0a6522bec606644a5ea14985",
     "DominoLefschetz/AlgebraicGlue.lean": "cc17bcab7e1116dd3ad1b80c292db4b78ed3d0583244488e68169ea1988c80ac",
@@ -591,10 +591,10 @@
     "DominoLefschetz/TheoremA.lean": "e46d875690ccf1c492f3aa49a464033b73a96a9f2658b030044c5d17c31c59ea",
     "DominoLefschetz/TheoremD.lean": "c856aa5712b01fbbc5cdb36ebb36535d5b4a299776f8e83149542d145c21dda1",
     "DominoLefschetz/ThurstonBijection.lean": "4d1efe08c48e40e62405a8ba58fe81637d55d18046e3d8aa7154fb4889274e48",
-    "DominoLefschetz/Verify.lean": "78a7268c2e7a229385cf6e5f6d204f799797849f5a8adb2fd8414f4302df528f"
+    "DominoLefschetz/Verify.lean": "eb0c6e460e95e1eb6f20282111d43cc0788302e00d13ab6bb0a8dc4dc50b57fe"
   },
   "inputs_sha256": {
-    "DominoLefschetz/Verify.lean": "78a7268c2e7a229385cf6e5f6d204f799797849f5a8adb2fd8414f4302df528f",
+    "DominoLefschetz/Verify.lean": "eb0c6e460e95e1eb6f20282111d43cc0788302e00d13ab6bb0a8dc4dc50b57fe",
     "DominoLefschetz.lean": "9e9a79eada73d13feb932ed96a10cd6e1bfd83ec0a6522bec606644a5ea14985",
     "DominoLefschetz/AlgebraicGlue.lean": "cc17bcab7e1116dd3ad1b80c292db4b78ed3d0583244488e68169ea1988c80ac",
     "DominoLefschetz/BeyondBaseline.lean": "44b990b87f98151c6dbe07e0890e6cd8b179f00a57b02da6c9b07bc3275e93ef",
