@@ -1014,7 +1014,7 @@ def ideal4x4_r2_bot : OrderIdeal (DominoPoset 4 4) where
   carrier := {mkP44 1 1 (by decide) (by decide), mkP44 2 1 (by decide) (by decide)}
   isLower := by decide
 
-/-- Explicit rank-4 ideals of `DominoPoset 4 4` spanning `ker(U^2 : V_4 → V_6)`. -/
+/-- Six explicit rank-4 ideals of `DominoPoset 4 4` serving as the support coordinates for the nonzero witness vector in `ker(U^2 : V_4 → V_6)` (the individual basis vectors are not themselves in `ker(U^2)`). -/
 def ideal4x4_r4_0 : OrderIdeal (DominoPoset 4 4) where
   carrier := {mkP44 0 0 (by decide) (by decide), mkP44 0 1 (by decide) (by decide),
               mkP44 0 2 (by decide) (by decide), mkP44 1 1 (by decide) (by decide)}
@@ -3588,10 +3588,12 @@ theorem halfColumn_not_rank_symmetric {k : ℕ} (hk : 2 ≤ k) :
   simp only [↓reduceIte, hne] at h
   omega
 
-/-- **Exact Nonzero Cartan Trace (`halfColumn_trace_cartanH_eq_two`):**
+/-- **Exact Cartan Trace (`+2`) (`halfColumn_trace_cartanH_eq_two`):**
 For **every** `k ≥ 2` and **any** commutative ring `R`, the trace of the centered Cartan grading
-operator on `OrderIdeal (HalfColumnPoset k)` equals `+2`:
-`Matrix.trace (cartanH (HalfColumnPoset k) R) = 2`. -/
+operator on `OrderIdeal (HalfColumnPoset k)` equals `2`:
+`Matrix.trace (cartanH (HalfColumnPoset k) R) = 2`. This trace is nonzero precisely when
+`(2 : R) ≠ 0` (in characteristic `2`, `2 = 0` and `cartanH (HalfColumnPoset k) R = 0` because
+`|HalfColumnPoset k| = 4k`, so `E = F = 0` satisfies `[E, F] = H`). -/
 theorem halfColumn_trace_cartanH_eq_two {R : Type*} [CommRing R] {k : ℕ} (hk : 2 ≤ k) :
     Matrix.trace (cartanH (HalfColumnPoset k) R) = 2 := by
   have htrZ : (∑ I : OrderIdeal (HalfColumnPoset k), (2 * (I.card : ℤ) - (4 * k : ℤ))) = 2 := by
