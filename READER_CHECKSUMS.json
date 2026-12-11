@@ -47,10 +47,10 @@
     },
     {
       "path": "DominoLefschetz/BARRIERS.md",
-      "source_sha256": "748027bdc38e5f56285480e6a7260a711627ef8ed78b5f5c6eaab4f689deb7e8",
-      "source_lines": 222,
-      "reader_sha256": "ee31a3e1430e9c0b387bd73389e3c63f989683c85d2d4258583f37b01ce694b5",
-      "reader_lines": 222,
+      "source_sha256": "d8b9440c3cc4d387f0c57cc1f729d9c8bd70b1b5dbda4ac4239d8606796f01e8",
+      "source_lines": 231,
+      "reader_sha256": "d049cbc765e2c3d04d6eb95a198eddb6e2a9dbcc6cb369652d2e2efdc3f4d1e8",
+      "reader_lines": 231,
       "summary": "standalone reader metadata export"
     },
     {
@@ -100,9 +100,9 @@
     },
     {
       "path": "DominoLefschetz/README.md",
-      "source_sha256": "248352e6d3325a5fad3698a169060100092380f6ad0c879d2ef7219a9f464d20",
+      "source_sha256": "48ce50d940dcbfc1518170f5a9b24013f004202649abc8bfa1b6f7b3ff1ab400",
       "source_lines": 126,
-      "reader_sha256": "0f83ad28913ac7d21363f2e2f06e720b1f4f0b068c69ef5bf1979fc53e7a0784",
+      "reader_sha256": "96fe677f109637e14be045c3449199bf8079ff1c83e5cfe4491680e34039e206",
       "reader_lines": 126,
       "summary": "standalone reader metadata export"
     },
@@ -144,18 +144,18 @@
     },
     {
       "path": "DominoLefschetz/fidelity.json",
-      "source_sha256": "c48341460becfd1e6f30f87c65ce73ceb092fe2fe1d562898ba606032d3d4a56",
+      "source_sha256": "ba128fa6db15aa0136df2b0cf42ce0a6d9f64d3c2a10af02f7032adbfd4b0354",
       "source_lines": 1167,
-      "reader_sha256": "3905f88944d4762ab426aed30f991cc8f1a4030a926f33696863766a43c33593",
-      "reader_lines": 1085,
-      "summary": "standalone reader metadata export; shipped source digests recomputed"
+      "reader_sha256": "1710edc2519218f7d1a057f6c7460882d6b7bd9caad8499d50d552724ceb5c1b",
+      "reader_lines": 1084,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "DominoLefschetz/receipt.json",
-      "source_sha256": "06fbee07dd52fc1b09eb006cca8dc41d977597c9550360040787c5ea87fab95e",
-      "source_lines": 11576,
-      "reader_sha256": "c865eb4309fb1da644c34a6082ec76b89104d0b276b9e9f0f114a94dc68df022",
-      "reader_lines": 11050,
+      "source_sha256": "35350ec4beca01db7ed968445d415fea77a2ebcc4a612dc1e2db5fb9bf8d09d4",
+      "source_lines": 11560,
+      "reader_sha256": "ce6d15688bef548ad5e122546565b82eb3826ce2b7960a70353a9f867c390cec",
+      "reader_lines": 11049,
       "summary": "standalone reader metadata export"
     },
     {

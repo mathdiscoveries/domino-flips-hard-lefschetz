@@ -782,7 +782,7 @@
       "role": "main",
       "is_main": true,
       "outside_lean_class": "external_literature_not_in_mathlib",
-      "outside_lean_barrier": "Mathlib v4.35.0 has neither binomial lattice-ideal primary decomposition (Eisenbud and Sturmfels, Binomial ideals, Duke Math. J. 84 (1996), Corollary 2.2) nor rectangular ℤ-Smith Normal Form invariant factors, which are needed for the scheme-theoretic reading of the lattice ideal I_{L_S} in ℂ[x_e^{+-1}] defined by the (in general non-saturated) square-rule row lattice L_S = im_ℤ(M(S)^T) localized at the coordinate variables (equivalently polynomial-ring ideal saturation at the product of variables, distinct from saturating the exponent lattice L_S in ℤ^E whose Laurent ideal over ℂ is prime). The 8-board single-2s-cube census and the lower-germ parameter counts are finite exact-arithmetic computations kept in the companion verification archive. The group splitting and both local Laurent certificates are already proved as C56 to C58 (DominoLefschetz/BARRIERS.md, section 1)."
+      "outside_lean_barrier": "Mathlib v4.35.0 provides Submodule.smithNormalForm for submodule inclusions over ℤ, but the explicit matrix-level invariant-factor diagonalization bridge for the square-rule exponent lattice L_S = im_ℤ(M(S)^T), the Eisenbud–Sturmfels cellular/binomial lattice-ideal primary decomposition (Eisenbud and Sturmfels, Binomial ideals, Duke Math. J. 84 (1996), Corollary 2.2) for I_{L_S} in ℂ[x_e^{+-1}], and the coordinate-variable localization/saturation bridge (distinct from saturating L_S in ℤ^E, whose Laurent ideal over ℂ is prime) remain outside Lean. The 8-board single-2s-cube census and the lower-germ parameter counts are finite exact-arithmetic computations kept in the companion verification archive. The group splitting and both local Laurent certificates are already proved as C56 to C58 (DominoLefschetz/BARRIERS.md, section 1)."
     },
     {
       "id": "E2",
@@ -794,7 +794,7 @@
       "role": "main",
       "is_main": true,
       "outside_lean_class": "external_compute_scale",
-      "outside_lean_barrier": "The 28-board dual-prime full-rank frontier needs exact ranks of middle-rank matrices up to 2,577 × 2,577 (3 × 16, 29,681 tilings) and 595/595 rank pairs on 4 × 10. The q-raising failure needs 6 × 6 symbolic ℤ[q] determinants over 24 corner and 50 random orderings on L(4, 4). Checking these in the pure kernel without native_decide is far beyond kernel reduction capacity (DominoLefschetz/BARRIERS.md, section 2)."
+      "outside_lean_barrier": "The 28-board dual-prime full-rank frontier (middle-rank matrices up to 2,577 × 2,577 on 3 × 16 with 29,681 tilings, and 595/595 rank pairs on 4 × 10) and the q-raising failure checks (6 × 6 symbolic ℤ[q] determinants over 24 corner and 50 random orderings on L(4, 4), plus exact ℚ rank checks) remain currently outside Lean in the companion materials; no pure-kernel Lean checker or benchmark for these computations is pinned in this package (DominoLefschetz/BARRIERS.md, section 2)."
     },
     {
       "id": "E3",
@@ -806,7 +806,7 @@
       "role": "main",
       "is_main": true,
       "outside_lean_class": "external_compute_scale",
-      "outside_lean_barrier": "The 15/15 certified symmetric chain decompositions up to 3 × 16 (29,681 tilings partitioned into 2,577 chains, found by Dinic max-flow) and the finite local barrier censuses (0/6,144 parenthesization rules on U_3, 0/698 Greene–Kleitman extensions on P_{3,6}, 0/4 greedy peelings on W_3) would have to be encoded and checked inside the kernel, which exceeds kernel reduction limits without native_decide; the balanced-chain definition and rank-preserving order isomorphism linking actual one-step MarkovWords extensions to the abstract five-slice model markovFiberSet m p also remain in the companion paper outside Lean (DominoLefschetz/BARRIERS.md, section 3)."
+      "outside_lean_barrier": "The 15/15 certified symmetric chain decompositions up to 3 × 16 (29,681 tilings partitioned into 2,577 chains, found by Dinic max-flow) and the finite local barrier censuses (0/6,144 parenthesization rules on U_3, 0/698 Greene–Kleitman extensions on P_{3,6}, 0/4 greedy peelings on W_3) remain currently outside Lean in the companion materials (no pure-kernel Lean checker or benchmark for these partitions is pinned in this package); the balanced-chain definition and rank-preserving order isomorphism linking actual one-step MarkovWords extensions to the abstract five-slice model markovFiberSet m p also remain in the companion paper outside Lean (DominoLefschetz/BARRIERS.md, section 3)."
     },
     {
       "id": "E4",
@@ -818,7 +818,7 @@
       "role": "main",
       "is_main": true,
       "outside_lean_class": "external_literature_not_in_mathlib",
-      "outside_lean_barrier": "Linking an arbitrary graded sl_2(ℂ)-equivariant quotient T(V_1)/I to the explicit Chevalley module V_1 = [9] ⊕ [3] needs Weyl complete reducibility, highest-weight classification and Clebsch–Gordan isotypic decomposition for finite-dimensional sl_2(ℂ) modules, which Mathlib v4.35.0 lacks. The degree-4 rescue ranks for W_2 = [3] inside the 20,736-dimensional V_1^{⊗4} also exceed kernel reduction limits (DominoLefschetz/BARRIERS.md, section 4)."
+      "outside_lean_barrier": "Linking an arbitrary graded sl_2(ℂ)-equivariant quotient T(V_1)/I to the explicit Chevalley module V_1 = [9] ⊕ [3] needs Weyl complete reducibility, highest-weight classification and Clebsch–Gordan isotypic decomposition for finite-dimensional sl_2(ℂ) modules, which Mathlib v4.35.0 lacks. The degree-4 rescue rank computations for W_2 = [3] inside the 20,736-dimensional V_1^{⊗4} also remain currently outside Lean in the companion materials, with no pure-kernel Lean checker or benchmark pinned in this package (DominoLefschetz/BARRIERS.md, section 4)."
     }
   ],
   "footgun_signoffs": [
@@ -1080,6 +1080,5 @@
       "line": 354,
       "justification": "8 - 2 * (i.1 : ℤ) and 2 - 2 * ((i.1 : ℤ) - 9) are ℤ arithmetic after casting."
     }
-  ],
-  "shipped_source_files": 22
+  ]
 }

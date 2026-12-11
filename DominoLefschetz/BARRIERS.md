@@ -31,7 +31,8 @@ Conjectures A–D, excluded from proved denominators).
   and standard axioms `{propext, Quot.sound, Classical.choice}` only (`Challenge.lean` intentionally holds 59 `sorry` specification placeholders).
 - **Remaining partially or non-Lean main results (`4` of `14`, plus `1` open block):** documented
   below with their narrowed residual `outside_lean_class` (`external_literature_not_in_mathlib`
-  or `external_compute_scale`) and concrete Mathlib / Lean-kernel compute barriers.
+  or `external_compute_scale`) and the specific Mathlib library gaps and external computations
+  currently outside Lean.
 
 ## Genuine Irreducible Barriers
 
@@ -68,15 +69,16 @@ Conjectures A–D, excluded from proved denominators).
     (`domino3x6_localLaurent_gordan_nogo`, for the ratio-only multiplier family `IsLocalLaurentMult`
     comprising identity, inverses of row-monomial ratio factors—`r`-parts only, excluding `f(x)^{-1}`—and
     single ratio variables `r_{a, b}^{±1}` on `I ∪ addable(I)`: proving that the coefficient matrix
-    `Φ` has size `2,447 × 1,153` (`1,153` shifted conservation rows across `2,447` support
-    monomials), exhibiting an everywhere strictly positive integer dual `u > 0` with `Φᵀ u = 0`
-    via zero-Mathlib sharded pure-kernel verification, and establishing over any linearly ordered
+    `Φ` has size `2,447 × 1,153` (one row per support monomial across `2,447` support monomials and
+    one column per shifted conservation polynomial across `1,153` shifted conservation polynomials),
+    exhibiting an everywhere strictly positive integer dual `u > 0` with `Φᵀ u = 0` via
+    zero-Mathlib sharded pure-kernel verification, and establishing over any linearly ordered
     commutative ring that no signed finite linear combination of these `1,153` shifted conservation
-    rows yields a Laurent polynomial with nonnegative coefficients at every support monomial and at
-    least one strictly positive coefficient); and the contrasting `L(4, 4)` 14-term signed linear
-    combination with scalar weights `-1` (`domino4x4_localLaurent_primal_cert`, whose resulting
-    Laurent polynomial has nonnegative coefficients at every support monomial, with exactly 6
-    strictly positive monomial coefficients summing to `8`).
+    polynomials yields a Laurent polynomial with nonnegative coefficients at every support monomial
+    and at least one strictly positive coefficient); and the contrasting `L(4, 4)` 14-term signed
+    linear combination with scalar weights `-1` (`domino4x4_localLaurent_primal_cert`, whose
+    resulting Laurent polynomial has nonnegative coefficients at every support monomial, with
+    exactly 6 strictly positive monomial coefficients summing to `8`).
 - **Narrowed residual barriers (Mathlib + external finite census):**
   1. **External literature / Mathlib barrier (`external_literature_not_in_mathlib`):** The abstract
      complex solution group splitting `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t` with exact `d` and
@@ -90,8 +92,10 @@ Conjectures A–D, excluded from proved denominators).
      exponent lattice `L_S` inside `ℤ^E` (whose Laurent ideal over `ℂ` is prime and does not
      separate the `2^t` components arising from the 2-torsion of `ℤ^E / L_S`) (D. Eisenbud and
      B. Sturmfels, *Binomial ideals*, Duke Math. J. 84 (1996), no. 1, 1–45, Corollary 2.2).
-     Neither rectangular `ℤ`-Smith Normal Form nor binomial ideal primary decomposition is
-     available in Mathlib v4.35.0.
+     Mathlib v4.35.0 provides `Submodule.smithNormalForm` for submodule inclusions over `ℤ`, but
+     the explicit matrix-level invariant-factor diagonalization bridge for the square-rule exponent
+     lattice `L_S`, the Eisenbud–Sturmfels cellular/binomial ideal primary decomposition for
+     `I_{L_S}`, and the coordinate-variable localization/saturation bridge remain outside Lean.
   2. **Separate finite board census (`external_compute_scale`):** The 8-board single-`2s`-cube
      (`s ≤ 3`) exhaustive search across `{3×4, 4×4, 3×6, 3×8, 4×5, 5×4, 4×6, 6×4}` (`2` vs. `0`
      sign contradictions) and the lower-germ `Q_{\le d}` parameter-count comparison are reported as
@@ -113,16 +117,18 @@ Conjectures A–D, excluded from proved denominators).
     unit join-irreducible weighting `weightedU a` over `ℚ`, together with Hard Lefschetz failure
     of `(opUlin 4 4)^2` on `V_4` and `(opUlin 4 4)^6` on `V_2` on the `4 × 4` board
     (`opUlin_coboundary_identity`).
-- **Narrowed residual barriers (kernel-compute):**
+- **Narrowed residual barriers (external computations currently outside Lean):**
   1. The 28-board dual-prime (`10^9+7, 10^9+9` and `10^9+33, 10^9+87`) full-rank frontier
      extends to `3 × 16` (`29,681` tilings, `150,536` cover edges, middle-rank matrices up to
      `2,577 × 2,577`) and `4 × 10 / 10 × 4` (`18,061` tilings, `90,364` cover edges, `595/595`
-     rank-pair checks). Checking exact linear-algebraic rank of `2,577 × 2,577` matrices inside
-     Lean's pure kernel (without `native_decide`) is far beyond kernel reduction capacity.
+     rank-pair checks). These exact linear-algebraic rank checks remain currently outside Lean in
+     the companion materials (no pure-kernel Lean checker or benchmark for these matrix sizes is
+     pinned in this package).
   2. The companion `q`-raising failure verifies `6 × 6` symbolic determinants of `U_4`, `U_5`,
      and `U_4 U_5` in `ℤ[q]` on `L(4, 4)` (`36` tilings total) across all `24` corner orderings
      and `50` random full-`P_{4, 4}` orderings, alongside exact `ℚ` rank checks across `55/55`
-     rank pairs on `L(4, 4)` and the plain-failing pairs on `L(4, 6)`.
+     rank pairs on `L(4, 4)` and the plain-failing pairs on `L(4, 6)`; these checks also remain
+     currently outside Lean in the companion materials.
 
 ### 3. Proposition 13 (`prop_width3_scd_frontier`, `outside_lean_class: external_compute_scale`)
 - **Already in pure-kernel Lean 4 (1 compared theorem `C59`):**
@@ -135,7 +141,7 @@ Conjectures A–D, excluded from proved denominators).
     closed-form partition for `m ≥ 1`, `p ≤ 3`), is rank-unimodal iff `p ≤ 3`, and exhibits the
     exact bimodal rank dip `d_{-(m-1)} = 4`, `d_0 = 3`, `d_{m-1} = 4` whenever `4 ≤ p ≤ m` (in
     particular refuting unimodality and intra-fiber SCDs on `markovFiberSet 4 4`).
-- **Narrowed residual barriers (external model bridge + kernel-compute):**
+- **Narrowed residual barriers (external model bridge + external computations currently outside Lean):**
   1. **External balanced-chain-to-five-slice bridge:** Defining the balanced symmetric chain
      condition `B(m, p)` inside `MarkovWords k` and proving that prefix restriction and symbol
      appending induce a rank-preserving order isomorphism between the actual one-step extension
@@ -144,9 +150,10 @@ Conjectures A–D, excluded from proved denominators).
      certifies the abstract five-slice model rather than actual `MarkovWords` extensions).
   2. The 15/15 exact symmetric chain decompositions (`14` canonical shapes up to transpose) up to
      `3 × 16` (`29,681` tilings, `2,577` chains) and `6 × 6` (`6,728` tilings, `571` chains) are
-     produced by middle-outward simultaneous Dinic max-flow; encoding and checking a
-     `29,681`-element partition into `2,577` chains purely inside the Lean kernel without
-     `native_decide` exceeds kernel reduction limits.
+     produced by middle-outward simultaneous Dinic max-flow; encoding and checking these
+     chain-partition certificates (up to `29,681` elements and `2,577` chains) remain currently
+     outside Lean in the companion materials (no pure-kernel Lean checker or benchmark for these
+     partitions is pinned in this package).
   3. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
      2-bit state-parenthesization rules on `U_3`, and `0/698` subset-intersected / `720` ambient
      Greene–Kleitman linear extensions on `P_{3, 6}`) are reported as external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record.
@@ -179,7 +186,7 @@ Conjectures A–D, excluded from proved denominators).
     characters; the external argument below distinguishes identifying `transferGen11` with
     relation-space generators from the resulting non-realizability obstruction against `h_3`
     for the `R_h` quotient.
-- **Narrowed residual barriers (Mathlib + kernel-compute):**
+- **Narrowed residual barriers (Mathlib + external computations currently outside Lean):**
   1. **External literature / Mathlib barrier (`external_literature_not_in_mathlib`):** In the
      companion paper's external argument, Weyl's complete reducibility theorem, highest-weight
      classification, and Clebsch–Gordan isotypic decomposition for finite-dimensional `sl_2(ℂ)`
@@ -191,10 +198,12 @@ Conjectures A–D, excluded from proved denominators).
      (which requires multiplicity `12`), alongside the hypothetical target-character comparison for
      extended quotients. This Lie-algebra representation infrastructure is not available in
      Mathlib v4.35.0.
-  2. **Kernel-compute barrier (`external_compute_scale`):** The degree-4 rescue multiplicity
-     verification for the minimal degree-2 generator extension `W_2 = [3]` (`I_4 ≥ [21]^2`)
-     evaluates exact `ℚ` ranks on `V_1^{⊗4} / ⟨I_2⟩` at weights `20, 22, …, 34` inside the
-     `12^4 = 20,736`-dimensional ambient tensor space, exceeding pure-kernel reduction limits.
+  2. **External computation currently outside Lean (`external_compute_scale`):** The degree-4 rescue
+     multiplicity verification for the minimal degree-2 generator extension `W_2 = [3]`
+     (`I_4 ≥ [21]^2`) evaluates exact `ℚ` ranks on `V_1^{⊗4} / ⟨I_2⟩` at weights `20, 22, …, 34`
+     inside the `12^4 = 20,736`-dimensional ambient tensor space; this computation remains
+     currently outside Lean in the companion materials (no pure-kernel Lean checker or benchmark
+     for this rank computation is pinned in this package).
 
 ### 5. Conjecture 15 (`conj_open`, `open`)
 - Explicitly unsettled Conjectures A–D: (A) odd-by-even unitary Peck and SCD existence
