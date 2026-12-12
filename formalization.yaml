@@ -84,6 +84,251 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Full text read (arXiv:2112.00518v1). Background theorem establishing rank-unimodality of fence posets, serving as the width-2 domino-strip benchmark invoked in DominoLefschetz/BeyondBaseline.lean (distinct from the companion paper)."
+  - title: "Rings of sets"
+    authors:
+      - "G. Birkhoff"
+    id: "https://doi.org/10.1215/S0012-7094-37-00334-X"
+    type: paper
+    location: "Duke Math. J. 3 (1937), no. 3, 443-454"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical representation theorem for finite distributive lattices cited in the companion paper."
+  - title: "The statistics of dimers on a lattice: I. The number of dimer arrangements on a quadratic lattice"
+    authors:
+      - "P. W. Kasteleyn"
+    id: "https://doi.org/10.1016/0031-8914(61)90063-5"
+    type: paper
+    location: "Physica 27 (1961), no. 12, 1209-1225"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical dimer-counting background cited in the companion paper."
+  - title: "Strong versions of Sperner's theorem"
+    authors:
+      - "C. Greene"
+      - "D. J. Kleitman"
+    id: "https://doi.org/10.1016/0097-3165(76)90079-0"
+    type: paper
+    location: "J. Combin. Theory Ser. A 20 (1976), no. 1, 80-88"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical symmetric chain decomposition and Sperner theory background cited in the companion paper."
+  - title: "Representations of sl(2, C) on posets and the Sperner property"
+    authors:
+      - "R. A. Proctor"
+    id: "https://doi.org/10.1137/0603026"
+    type: paper
+    location: "SIAM J. Algebraic Discrete Methods 3 (1982), no. 2, 275-280"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical sl_2-action framework on graded posets cited in the companion paper."
+  - title: "Quotients of Peck posets"
+    authors:
+      - "R. P. Stanley"
+    id: "https://doi.org/10.1007/BF00396271"
+    type: paper
+    location: "Order 1 (1984), no. 1, 29-34"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Peck poset background cited in the companion paper."
+  - title: "Log-concave and unimodal sequences in algebra, combinatorics, and geometry"
+    authors:
+      - "R. P. Stanley"
+    id: "https://doi.org/10.1111/j.1749-6632.1989.tb16434.x"
+    type: paper
+    location: "Ann. New York Acad. Sci. 576 (1989), 500-535"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Survey of unimodality and Hard Lefschetz methods cited in the companion paper."
+  - title: "Alternating-sign matrices and domino tilings (Part I)"
+    authors:
+      - "N. Elkies"
+      - "G. Kuperberg"
+      - "M. Larsen"
+      - "J. Propp"
+    id: "https://arxiv.org/abs/math/9201305"
+    type: paper
+    location: "J. Algebraic Combin. 1 (1992), no. 2, 111-132 (https://doi.org/10.1023/A:1022420103267, arXiv:math/9201305)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Aztec diamond domino tiling background cited in the companion paper."
+  - title: "Spaces of domino tilings"
+    authors:
+      - "N. C. Saldanha"
+      - "C. Tomei"
+      - "M. A. Casarin Jr."
+      - "D. Romualdo"
+    id: "https://doi.org/10.1007/BF02570703"
+    type: paper
+    location: "Discrete Comput. Geom. 14 (1995), no. 2, 207-233"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Flip connectivity and topology of domino tiling spaces cited in the companion paper."
+  - title: "An overview of domino and lozenge tilings"
+    authors:
+      - "N. C. Saldanha"
+      - "C. Tomei"
+    id: "https://arxiv.org/abs/math/9801111"
+    type: paper
+    location: "Resenhas IME-USP 3 (1998), no. 3, 239-252 (arXiv:math/9801111)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Overview of domino and lozenge tiling flip spaces cited in the companion paper."
+  - title: "Conformal invariance of domino tiling"
+    authors:
+      - "R. Kenyon"
+    id: "https://arxiv.org/abs/math-ph/9910002"
+    type: paper
+    location: "Ann. Probab. 28 (2000), no. 2, 759-795 (https://doi.org/10.1214/aop/1019160260, arXiv:math-ph/9910002)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Height-function background for planar domino tilings cited in the companion paper."
+  - title: "A variational principle for domino tilings"
+    authors:
+      - "H. Cohn"
+      - "R. Kenyon"
+      - "J. Propp"
+    id: "https://arxiv.org/abs/math/0008220"
+    type: paper
+    location: "J. Amer. Math. Soc. 14 (2001), no. 2, 297-346 (arXiv:math/0008220)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Variational principle for domino tiling height functions cited in the companion paper."
+  - title: "Extremal properties of bases for representations of semisimple Lie algebras"
+    authors:
+      - "R. G. Donnelly"
+    id: "https://doi.org/10.1023/A:1025096704917"
+    type: paper
+    location: "J. Algebraic Combin. 17 (2003), no. 3, 255-282"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Supporting-graph Lie algebra representation background cited in the companion paper."
+  - title: "Domino tilings and related models: space of configurations of domains with holes"
+    authors:
+      - "S. Desreux"
+      - "M. Matamala"
+      - "I. Rapaport"
+      - "É. Rémila"
+    id: "https://doi.org/10.1016/S0304-3975(04)00097-0"
+    type: paper
+    location: "Theoret. Comput. Sci. 319 (2004), no. 1-3, 83-101 (arXiv:math/0302344)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Domino flip-lattice structure background cited in the companion paper."
+  - title: "Constructions of representations of rank two semisimple Lie algebras with distributive lattices"
+    authors:
+      - "L. Wyatt Alverson II"
+      - "R. G. Donnelly"
+      - "S. J. Lewis"
+      - "R. Pervine"
+    id: "https://doi.org/10.37236/1135"
+    type: paper
+    location: "Electron. J. Combin. 13 (2006), no. 1, Research Paper 109, 44 pp."
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Distributive-lattice representation constructions cited in the companion paper."
+  - title: "Distributive lattices defined for representations of rank two semisimple Lie algebras"
+    authors:
+      - "L. W. Alverson"
+      - "R. G. Donnelly"
+      - "S. J. Lewis"
+      - "M. McClard"
+    id: "https://doi.org/10.1137/070689887"
+    type: paper
+    location: "SIAM J. Discrete Math. 23 (2009), no. 1, 527-559"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Distributive-lattice Lie representation background cited in the companion paper."
+  - title: "Symmetric chain decomposition of necklace posets"
+    authors:
+      - "V. Dhand"
+    id: "https://doi.org/10.37236/1178"
+    type: paper
+    location: "Electron. J. Combin. 19 (2012), no. 1, #P26, 17 pp."
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Symmetric chain decomposition background cited in the companion paper."
+  - title: "Rank-unimodality of Young's lattice via explicit chain decomposition"
+    authors:
+      - "V. Dhand"
+    id: "https://arxiv.org/abs/1303.2536"
+    type: paper
+    location: "arXiv:1303.2536 (2013)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Chain decomposition and rank-unimodality background cited in the companion paper."
+  - title: "Tropical decomposition of Young's partition lattice"
+    authors:
+      - "V. Dhand"
+    id: "https://arxiv.org/abs/1111.2064"
+    type: paper
+    location: "J. Algebraic Combin. 39 (2014), no. 4, 783-806 (https://doi.org/10.1007/s10801-013-0467-4, arXiv:1111.2064)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Partition-lattice decomposition background cited in the companion paper."
+  - title: "Distances in domino flip graphs"
+    authors:
+      - "H. Parlier"
+      - "S. Zappa"
+    id: "https://arxiv.org/abs/1608.07072"
+    type: paper
+    location: "Amer. Math. Monthly 124 (2017), no. 8, 710-722 (https://doi.org/10.4169/amer.math.monthly.124.8.710, arXiv:1608.07072)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Domino flip-graph distance background cited in the companion paper."
+  - title: "A combinatorial sl_2-action and the Sperner property for the weak order"
+    authors:
+      - "C. Gaetz"
+      - "Y. Gao"
+    id: "https://arxiv.org/abs/1811.05501"
+    type: paper
+    location: "Proc. Amer. Math. Soc. 148 (2020), no. 1, 1-7 (https://doi.org/10.1090/proc/14655, arXiv:1811.05501)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Combinatorial cover-supported sl_2-action background cited in the companion paper."
+  - title: "On a rank-unimodality conjecture of Morier-Genoud and Ovsienko"
+    authors:
+      - "T. McConville"
+      - "B. E. Sagan"
+      - "C. Smyth"
+    id: "https://arxiv.org/abs/2008.13232"
+    type: paper
+    location: "Discrete Math. 344 (2021), no. 8, 112483 (https://doi.org/10.1016/j.disc.2021.112483, arXiv:2008.13232)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Fence-poset rank-unimodality background cited in the companion paper."
+  - title: "On the connectivity of spaces of three-dimensional domino tilings"
+    authors:
+      - "J. Freire"
+      - "C. Klivans"
+      - "P. H. Milet"
+      - "N. C. Saldanha"
+    id: "https://arxiv.org/abs/1702.00798"
+    type: paper
+    location: "Trans. Amer. Math. Soc. 375 (2022), no. 3, 1579-1605 (https://doi.org/10.1090/tran/8532, arXiv:1702.00798)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Higher-dimensional domino flip-space background cited in the companion paper."
+  - title: "Dimer face polynomials in knot theory and cluster algebras"
+    authors:
+      - "K. Mészáros"
+      - "G. Musiker"
+      - "M. Sherman-Bennett"
+      - "A. Vidinas"
+    id: "https://arxiv.org/abs/2408.11156"
+    type: paper
+    location: "arXiv:2408.11156v2 (2024)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Dimer face-polynomial background cited in the companion paper."
+  - title: "Lattice structure for orientations of graphs"
+    authors:
+      - "J. Propp"
+    id: "https://arxiv.org/abs/math/0209005"
+    type: paper
+    location: "Electron. J. Combin. 32 (2025), no. 4, #P4.26 (https://doi.org/10.37236/9474, arXiv:math/0209005)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Distributive lattice structure on graph orientations and domino tilings cited in the companion paper."
 
 related_formalizations:
   - id: "https://github.com/mathdiscoveries/domino-flips/blob/7732bfa2ce5f6be58e4187d43a397105d58209b5/Challenge.lean"
