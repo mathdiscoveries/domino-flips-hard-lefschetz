@@ -13,13 +13,13 @@ import Mathlib.Tactic
 set_option autoImplicit false
 
 /-!
-# Sanity Tests and Non-Vacuity Witnesses for `DominoLefschetz.Statement`
+# Sanity Tests and Hypothesis-Satisfiability Witnesses for `DominoLefschetz.Statement`
 
 Provides:
-1. Affirmative and negative (mutant) tests for every `def`, `abbrev`, and `structure` in
+1. Affirmative and negative (mutant) tests exercising `def`, `abbrev`, and `structure` symbols in
    `Challenge.lean` (`DominoLefschetz.Statement`), naming each tested symbol in the theorem
    conclusion.
-2. Concrete non-vacuity witnesses (`∃ b₁, …, ∃ bₙ, True`) for all 50 binder-bearing compared
+2. Concrete hypothesis-satisfiability witnesses and binder-inhabitation checks (`∃ b₁, …, ∃ bₙ, True`) for all 50 binder-bearing compared
    theorems in `Challenge.lean`.
 
 Named theorems only (no `example`), zero `sorry`, zero `native_decide`, standard axioms only.
@@ -1558,7 +1558,7 @@ theorem isMarkovFiberSCD_neg :
   obtain ⟨C, hC, _⟩ := h.2.2 (0, 0) markovFiberSet_pos
   exact Finset.notMem_empty C hC
 
-/-! ## 3. Non-Vacuity Witnesses for All 50 Binder-Bearing Compared Theorems -/
+/-! ## 3. Hypothesis-Satisfiability Witnesses and Binder-Inhabitation Checks for All 50 Binder-Bearing Compared Theorems -/
 
 theorem dominoLe_isPartialOrder_nonvacuous :
     ∃ (_m _n : ℕ), True :=

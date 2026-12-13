@@ -51,13 +51,15 @@ Conjectures A–D, excluded from proved denominators).
     factorization `Φ_{R_{>0}}` over any linear ordered field (`squareRule_pos_factors_through_phi`),
     vanishing of 2-torsion on full-support cover-supported `sl_2` lifts over any field
     (`coverSl2_edgeProd_factors_through_phi`), and the unconditional elementary complex group
-    decomposition (`squareRule_complex_group_decomp`) proving directly from `G^2 ≤ T` and
-    squaring surjectivity on `T = im(Φ_{ℂˣ})` that
+    decomposition (`squareRule_complex_group_decomp`) combining `G^2 ≤ T` and squaring surjectivity
+    on `T = im(Φ_{ℂˣ})` with rational kernel identification (`ker(M_ℚ) = im(Φ_ℚ)` + rank-nullity)
+    and an `𝔽₂`-linear complement in `ker(M(S) mod 2)` to establish
     `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t` with `d = |P| + |Inc(P)| = |E| - rk_ℚ(M(S))` and
     `t = rk_ℚ(M(S)) - rk_{𝔽₂}(M(S)) = dim_{𝔽₂} ker(M(S) mod 2) - d`.
-  - `Prop. 7(2)` complete proofs: signed nonzero-integer `11 × 11` witness on `L(3, 4)` over `ℚ`
-    with cover edge products in `{-8, -2, 2, 6, 8, 18}` and at least one negative edge product
-    (`signed_cover_sl2_witness_3x4`), exact rank-1/rank-`(N - 1)` count asymmetry
+  - `Prop. 7(2)` complete proofs: existential compared statement on `L(3, 4)` over `ℚ` asserting a
+    signed cover-supported `sl_2` triple with nonzero integer cover edge products in
+    `{-8, -2, 2, 6, 8, 18}` and at least one negative edge product (`signed_cover_sl2_witness_3x4`,
+    discharged in `AlgebraicGlue.lean` by concrete `11 × 11` witness matrices), exact rank-1/rank-`(N - 1)` count asymmetry
     `d_1 = b - a ≠ b - a + 1 = d_{N-1}` for all `2 ≤ a < b` (`even_rect_rank1_asymmetry`), and
     unconditional characteristic-zero field impossibility of square matrices `E, F` solving
     `[E, F] = H`, `[H, E] = 2E`, `[H, F] = -2F` for the lattice's fixed centered rank Cartan
@@ -70,7 +72,7 @@ Conjectures A–D, excluded from proved denominators).
     comprising identity, inverses of row-monomial ratio factors—`r`-parts only, excluding `f(x)^{-1}`—and
     single ratio variables `r_{a, b}^{±1}` on `I ∪ addable(I)`: proving that the coefficient matrix
     `Φ` has size `2,447 × 1,153` (one row per support monomial across `2,447` support monomials and
-    one column per shifted conservation polynomial across `1,153` shifted conservation polynomials),
+    one column per allowed `(ideal, multiplier)` pair across `1,153` indexed pairs),
     exhibiting an everywhere strictly positive integer dual `u > 0` with `Φᵀ u = 0` via
     zero-Mathlib sharded pure-kernel verification, and establishing over any linearly ordered
     commutative ring that no signed finite linear combination of these `1,153` shifted conservation

@@ -33,7 +33,7 @@ axioms only):
    on every allowed local Laurent generator rules out every nonzero nonnegative finite linear
    combination over every linearly ordered commutative ring `R`.
 2. Pure-kernel verification of the `2,447 × 1,153` `L(3, 6)` local Laurent cone (`domino3x6_localLaurent_gordan_nogo_proof`):
-   exact generator cardinality `1,153`, exact support monomial cardinality `2,447`, everywhere
+   exact cardinality `1,153` of allowed `(ideal, multiplier)` pairs indexing the columns, exact support monomial cardinality `2,447`, everywhere
    strictly positive integer Gordan dual `u > 0` with `Φᵀ u = 0`, and ordered-ring obstruction.
 3. Contrasting `L(4, 4)` 14-term all-`(-1)` primal certificate (`domino4x4_localLaurent_primal_cert_proof`):
    14 allowed local Laurent generators whose all-`(-1)` combination is nonnegative on all monomials,
