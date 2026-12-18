@@ -13,7 +13,7 @@ project:
 
 classification:
   arxiv: ["math.CO"]
-  msc2020: ["05A15", "05B45", "06D05", "06A07", "17B10", "68V20"]
+  msc2020: ["05A15", "05B45", "06D05", "06A07", "17B10"]
 
 sources:
   - title: "Cover-Supported sl_2 Obstructions, Width-3 Unimodality, and Transpose-Covariant Dipole Operators on Domino Lattices"
@@ -361,7 +361,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "Solution.lean and the supporting DominoLefschetz proof library prove all 59 compared theorems (510 declarations explicitly listed in DominoLefschetz/Verify.lean, alongside the receipt's separate definition audit) using zero sorry, zero native_decide, and standard axioms only; Challenge.lean intentionally holds 59 sorry specification placeholders configured for Comparator checking against Solution.lean per comparator.json. The package is not yet submitted to the Palomar Registry, and Comparator verification is pending and takes place in the Palomar submission pipeline upon submission (local kernel-bound checks verified all 59 compared theorems). An automated statement-fidelity assessment mapped the 59 formal Lean theorem statements against their informal mathematical statements; the pinned DominoLefschetz/fidelity.json records the claim-mapping ledger, hypothesis-satisfiability witness references, and domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
+  notes: "Solution.lean and the supporting DominoLefschetz proof library prove all 59 compared theorems (510 declarations explicitly listed in DominoLefschetz/Verify.lean, alongside the receipt's separate definition audit) using zero sorry, zero native_decide, and standard axioms only; Challenge.lean intentionally holds 59 sorry specification placeholders configured for Comparator checking against Solution.lean per comparator.json. Comparator verification takes place in the Palomar submission pipeline upon submission (local kernel-bound checks verified all 59 compared theorems). An automated statement-fidelity assessment mapped the 59 formal Lean theorem statements against their informal mathematical statements; the pinned DominoLefschetz/fidelity.json records the claim-mapping ledger, hypothesis-satisfiability witness references, and domain/quantifier signoffs (internal auditor session entries and raw verdicts are omitted from the public export). No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "DominoLefschetz.Statement"

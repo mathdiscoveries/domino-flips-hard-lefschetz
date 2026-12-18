@@ -11,14 +11,6 @@
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "CITATION.cff",
-      "source_sha256": "f34104299fbd5d97c18cc6c1ba68d1026870c5cc314bfa2a53590c198cabb90a",
-      "source_lines": 10,
-      "reader_sha256": "e1b2ddcd77b86999ace1d3abf87a93bb8435d0ada440153dc7dde7a1d1394900",
-      "reader_lines": 11,
-      "summary": "standalone reader metadata export"
-    },
-    {
       "path": "Challenge.lean",
       "source_sha256": "15a7e3c0b59daa01a63e1ad589ab1b8f9b3108bba60a58ad32268c2c65244edc",
       "source_lines": 846,
@@ -3727,9 +3719,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c7b0de80b0a74490ed42fe1c0b8036452ccda450f70ff80f5307538e4307b8a9",
+      "source_sha256": "1039bf7e9c1029298d382b33a038f1a7cf4a2f0117d6d0da64e150bc0f898a2b",
       "source_lines": 488,
-      "reader_sha256": "b11c29e126322f4bbf815dcc4eb75b8f741767c2d386bfb4e78f5f5023509bbf",
+      "reader_sha256": "0f614c5c71f4af2e28157b572aa5a7c89bf786aa953aaedf59cbe6c2efaef5d0",
       "reader_lines": 486,
       "summary": "standalone reader metadata export"
     }
