@@ -1,0 +1,2545 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "sec1_transfer_box_7_boards",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_3x4_len",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_3x4_comm",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_3x4_prods",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_4x3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_4x3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_4x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_4x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_6x3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_6x3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_5x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_5x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_3x8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_3x8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_card_4x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "planar_bij_4x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemmas_a1_a2_18_boards",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "farkas_cover_L_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "farkas_cover_L_4x3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "farkas_cover_L_4x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "farkas_cover_L_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gauge_conj_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gauge_conj_4x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gauge_conj_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gauge_conj_4x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain_hl_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain_hl_4x3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain_hl_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain_hl_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cor3_4x4_kernels",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cor3_4x4_int_vecs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "plain_4x6_failures",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "det36_u10_u8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unrestricted_L_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unrestricted_L_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unrestricted_L_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "4x4_4cube_ext",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "3x4_signed_lift_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "3x4_signed_lift_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "b3_2torsion",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "torsion_ranks_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rank1_asymmetry_4x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rank1_asymmetry_4x8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "laurent_4x4_14gen_sum8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gordan_3x6_dual_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_P3_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_P3_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "width_P3_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_4x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_3x8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_4x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_5x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_le_d_zero_controls",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cube_census_8boards",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "4cube_monomial_cancel",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "u_lin_coboundary",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "u_naive0_4x4_rank5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "u_naive1_4x4_rank5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wdip_3x4_rev_eq_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "u_naive_discrepancies",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rot180_4x4_mismatches",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_raising_corners_24",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_raising_rand_50",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_tc_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_tc_4x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_tc_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_tc_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_tc_4x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_sdx_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_sdx_4x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_sdx_3x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_sdx_4x5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cov_sdx_4x6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_Q_4x4_dip_55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_Q_4x6_dip_fails",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_Q_4x4_tc_55",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_Q_4x6_tc_fails",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "c99_records_cross_check",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dp_6x8_tilings",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wk_uk_iso_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wk_uk_iso_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wk_uk_iso_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "wk_uk_iso_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "3fiber_cuts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "oeis_width3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "q_rec_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diff_b_base",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diffBInv_k14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "half_col_e2_sizes",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mod2_q6_period8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mod2_v4_eq_v12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mod2_k4_k12_vals",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "phi_b44_bimodal",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "phi_bmp_iff_p_le_3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "state_paren_6144",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "greedy_peel_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gk_p36_698",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gk_p34_720",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "tau_invariant_scds_3x4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "dinic_scds_all15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table4_plain_u_all15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_dims",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_r_h_r_c",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_m5_18_cells_const_minor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_single_irrep_exclusions",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_k4_charpoly",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_w2_affirmative_9_15_17",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_exact_deg3_deg4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "negative_mutations_8",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "tab_benchmarks": "$3 \\times 4$ & $11$ & $6$ & $14$ & $3$ & Yes & HL PASS & $(1,1,2,3,2,1,1)$ \\\\\n$4 \\times 3$ & $11$ & $6$ & $14$ & $3$ & Yes & HL PASS & $(1,1,2,3,2,1,1)$ \\\\\n$4 \\times 4$ & $36$ & $10$ & $70$ & $6$ & Yes & FAIL ($2{\\to}8, 4{\\to}6$) & $(1,1,2,5,6,6,6,5,2,1,1)$ \\\\\n$3 \\times 6$ & $41$ & $10$ & $78$ & $7$ & Yes & HL PASS & $(1,2,3,5,6,7,6,5,3,2,1)$ \\\\\n$6 \\times 3$ & $41$ & $10$ & $78$ & $7$ & Yes & HL PASS & $(1,2,3,5,6,7,6,5,3,2,1)$ \\\\\n$4 \\times 5$ & $95$ & $14$ & $226$ & $15$ & Yes & HL PASS & $(1,1,2,5,8,10,13,15,\\dots,1)$ \\\\\n$5 \\times 4$ & $95$ & $14$ & $226$ & $15$ & Yes & HL PASS & $(1,1,2,5,8,10,13,15,\\dots,1)$ \\\\\n$3 \\times 8$ & $153$ & $14$ & $388$ & $21$ & Yes & HL PASS & $(1,3,5,9,13,16,19,21,\\dots,1)$ \\\\\n$4 \\times 6$ & $281$ & $18$ & $828$ & $35$ & No & FAIL ($4$ pairs) & $(1,1,2,5,10,14,\\dots,3,2,1)$ \\\\",
+    "tab_frontier": "$3{\\times}4 / 4{\\times}3$ & odd$\\times$even & $11$ & $6$ & $14$ & $3$ & $[1, 7]$ & $[1, 8] / [1, 7]$ & HL (3 pairs) \\\\\n$4{\\times}4$ & even sq. & $36$ & $10$ & $70$ & $6$ & $[1, 23]$ & $[1, 23]$ & HL (5 pairs) + $\\mathbb{Q}$ \\\\\n$3{\\times}6 / 6{\\times}3$ & odd$\\times$even & $41$ & $10$ & $78$ & $7$ & $[1, 53]$ & $[1, 56] / [1, 53]$ & HL (5 pairs) \\\\\n$4{\\times}5 / 5{\\times}4$ & even$\\times$odd & $95$ & $14$ & $226$ & $15$ & $[1, 50]$ & $[1, 56] / [1, 61]$ & HL (7 pairs) \\\\\n$3{\\times}8 / 8{\\times}3$ & odd$\\times$even & $153$ & $14$ & $388$ & $21$ & $[1, 187]$ & $[1, 192] / [1, 187]$ & HL (7 pairs) \\\\\n$4{\\times}6 / 6{\\times}4$ & even rect & $281$ & $18$ & $828$ & $35$ & $[1, 107]$ & $[1, 133] / [1, 121]$ & All 171 (32 q.) \\\\\n$3{\\times}10 / 10{\\times}3$ & odd$\\times$even & $571$ & $18$ & $1810$ & $65$ & $[1, 457]$ & $[1, 464] / [1, 457]$ & HL (9 pairs) \\\\\n$4{\\times}7 / 7{\\times}4$ & even$\\times$odd & $781$ & $22$ & $2684$ & $91$ & $[1, 232]$ & $[1, 228] / [1, 251]$ & HL (11 pairs) \\\\\n$5{\\times}6 / 6{\\times}5$ & odd$\\times$even & $1183$ & $26$ & $4202$ & $119$ & $[1, 183]$ & $[1, 248] / [1, 235]$ & HL (13 pairs) \\\\\n$3{\\times}12$ & odd$\\times$even & $2131$ & $22$ & $8106$ & $219$ & $[1, 911]$ & $[1, 920]$ & HL (11 pairs) \\\\\n$4{\\times}8 / 8{\\times}4$ & even rect & $2245$ & $26$ & $8915$ & $229$ & $[1, 357]$ & $[1, 427] / [1, 389]$ & All 351 (49 q.) \\\\\n$4{\\times}9 / 9{\\times}4$ & even$\\times$odd & $6336$ & $30$ & $28{,}384$ & $606$ & $[1, 646]$ & $[1, 616] / [1, 673]$ & HL (15 pairs) \\\\\n$6{\\times}6$ & even sq. & $6728$ & $35$ & $29{,}780$ & $571$ & $[1, 337]$ & $[1, 441]$ & HL (18 pairs) \\\\\n$3{\\times}14$ & odd$\\times$even & $7953$ & $26$ & $35{,}294$ & $743$ & $[1, 1597]$ & $[1, 1608]$ & HL (13 pairs) \\\\\n$5{\\times}8$ & odd$\\times$even & $14{,}824$ & $38$ & $70{,}200$ & $1182$ & $[1, 573]$ & $[1, 706]$ & HL (19 pairs) \\\\\n$4{\\times}10 / 10{\\times}4$ & even rect & $18{,}061$ & $34$ & $90{,}364$ & $1588$ & $[1, 873]$ & $[1, 1001] / [1, 921]$ & All 595 (66 q.) \\\\\n$3{\\times}16$ & odd$\\times$even & $29{,}681$ & $30$ & $150{,}536$ & $2577$ & $[1, 2563]$ & $[1, 2576]$ & HL (15 pairs) \\\\",
+    "tab_period8": "$k = 2$ (initial) & $3 \\times 4$ & $(1, 1, 0, 1, 0, 1)$ & $2$ & $2$ \\\\\n$k = 3$ (pre-period) & $3 \\times 6$ & $(1, 0, 1, 1, 0, 1)$ & $1$ & $2$ \\\\\n$k \\equiv 4 \\pmod 8$ & $3 \\times 8$ ($k{=}4$), $3 \\times 24$ ($k{=}12$) & $(1, 1, 1, 1, 1, 0)$ & $5$ & $16,\\; 1302$ \\\\\n$k \\equiv 5 \\pmod 8$ & $3 \\times 10$ ($k{=}5$) & $(1, 0, 0, 1, 1, 1)$ & $1$ & $4$ \\\\\n$k \\equiv 6 \\pmod 8$ & $3 \\times 12$ ($k{=}6$) & $(1, 1, 0, 0, 0, 1)$ & $2$ & $12$ \\\\\n$k \\equiv 7 \\pmod 8$ & $3 \\times 14$ ($k{=}7$) & $(1, 0, 1, 1, 1, 0)$ & $1$ & $6$ \\\\\n$k \\equiv 0 \\pmod 8$ & $3 \\times 16$ ($k{=}8$) & $(1, 1, 1, 1, 0, 1)$ & $4$ & $116$ \\\\\n$k \\equiv 1 \\pmod 8$ & $3 \\times 18$ ($k{=}9$) & $(1, 0, 0, 1, 0, 1)$ & $1$ & $8$ \\\\\n$k \\equiv 2 \\pmod 8$ & $3 \\times 20$ ($k{=}10$) & $(1, 1, 0, 0, 1, 0)$ & $2$ & $38$ \\\\\n$k \\equiv 3 \\pmod 8$ & $3 \\times 22$ ($k{=}11$) & $(1, 0, 1, 1, 0, 0)$ & $1$ & $10$ \\\\",
+    "tab_scds": "$3 \\times 4$ & $11$ & $6$ & $3$ & PASS & $5 \\times 6$ & $1183$ & $26$ & $119$ & PASS \\\\\n$4 \\times 4$ & $36$ & $10$ & $6$ & FAIL & $3 \\times 12$ & $2131$ & $22$ & $219$ & PASS \\\\\n$3 \\times 6$ & $41$ & $10$ & $7$ & PASS & $4 \\times 9$ & $6336$ & $30$ & $606$ & PASS \\\\\n$4 \\times 5$ & $95$ & $14$ & $15$ & PASS & $9 \\times 4$ & $6336$ & $30$ & $606$ & PASS \\\\\n$3 \\times 8$ & $153$ & $14$ & $21$ & PASS & $6 \\times 6$ & $6728$ & $35$ & $571$ & FAIL \\\\\n$3 \\times 10$ & $571$ & $18$ & $65$ & PASS & $3 \\times 14$ & $7953$ & $26$ & $743$ & PASS \\\\\n$4 \\times 7$ & $781$ & $22$ & $91$ & PASS & $5 \\times 8$ & $14{,}824$ & $38$ & $1182$ & PASS \\\\\n\\multicolumn{5}{@{}l}{} & $3 \\times 16$ & $29{,}681$ & $30$ & $2577$ & PASS \\\\"
+  },
+  "values": {
+    "b3_edges": {
+      "auxiliary": true,
+      "key": "b3_edges",
+      "note": "B_3 cover edges",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "comm_min_w2": {
+      "auxiliary": false,
+      "key": "comm_min_w2",
+      "note": "Minimal commutative extension dim W_2",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "cube_contra_4x4": {
+      "auxiliary": false,
+      "key": "cube_contra_4x4",
+      "note": "Single-2s-cube (s<=3) sign contradictions on L(4, 4)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "cube_contra_other7": {
+      "auxiliary": false,
+      "key": "cube_contra_other7",
+      "note": "Single-2s-cube (s<=3) sign contradictions on other 7 boards",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "cut_edges_3x10": {
+      "auxiliary": false,
+      "key": "cut_edges_3x10",
+      "note": "Inter-fiber edges on 3x10 (m=2,3)",
+      "ratio": null,
+      "raw": "120",
+      "tex": "120",
+      "word": "one hundred twenty"
+    },
+    "cut_edges_3x8": {
+      "auxiliary": false,
+      "key": "cut_edges_3x8",
+      "note": "Inter-fiber edges on 3x8 (m=2)",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "d25_4x8": {
+      "auxiliary": true,
+      "key": "d25_4x8",
+      "note": "Penultimate rank d_25 on L(4, 8)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "deg4_mult1": {
+      "auxiliary": true,
+      "key": "deg4_mult1",
+      "note": "c_4 / h_4 multiplicity of [33]",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "deg4_mult13": {
+      "auxiliary": false,
+      "key": "deg4_mult13",
+      "note": "c_4 / h_4 multiplicity of [25]",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "deg4_mult18": {
+      "auxiliary": false,
+      "key": "deg4_mult18",
+      "note": "c_4 / h_4 multiplicity of [23]",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "deg4_mult22": {
+      "auxiliary": false,
+      "key": "deg4_mult22",
+      "note": "Target multiplicity 22 of [21] at degree 4",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "deg4_mult3": {
+      "auxiliary": true,
+      "key": "deg4_mult3",
+      "note": "c_4 / h_4 multiplicity of [31]",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "deg4_mult5": {
+      "auxiliary": true,
+      "key": "deg4_mult5",
+      "note": "c_4 / h_4 multiplicity of [27]",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "deg4_quot21": {
+      "auxiliary": false,
+      "key": "deg4_quot21",
+      "note": "Computed multiplicity 24 of [21] in V_1^4 / <I_2> at degree 4",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "det_3x6_u10": {
+      "auxiliary": false,
+      "key": "det_3x6_u10",
+      "note": "|det(U^10)| on 3x6",
+      "ratio": null,
+      "raw": "698",
+      "tex": "698",
+      "word": "six hundred ninety-eight"
+    },
+    "det_3x6_u8": {
+      "auxiliary": false,
+      "key": "det_3x6_u8",
+      "note": "|det(U^8)| on 3x6",
+      "ratio": null,
+      "raw": "4537",
+      "tex": "4537",
+      "word": "four thousand five hundred thirty-seven"
+    },
+    "dim_c2": {
+      "auxiliary": false,
+      "key": "dim_c2",
+      "note": "dim c_2",
+      "ratio": null,
+      "raw": "107",
+      "tex": "107",
+      "word": "one hundred seven"
+    },
+    "dim_c3": {
+      "auxiliary": false,
+      "key": "dim_c3",
+      "note": "dim c_3",
+      "ratio": null,
+      "raw": "888",
+      "tex": "888",
+      "word": "eight hundred eighty-eight"
+    },
+    "dim_c4": {
+      "auxiliary": false,
+      "key": "dim_c4",
+      "note": "dim c_4",
+      "ratio": null,
+      "raw": "7224",
+      "tex": "7224",
+      "word": "seven thousand two hundred twenty-four"
+    },
+    "dim_free_deg3": {
+      "auxiliary": false,
+      "key": "dim_free_deg3",
+      "note": "Degree-3 dimension of T(V_1 + [3])",
+      "ratio": null,
+      "raw": "1800",
+      "tex": "1800",
+      "word": "one thousand eight hundred"
+    },
+    "dim_h2": {
+      "auxiliary": false,
+      "key": "dim_h2",
+      "note": "dim h_2",
+      "ratio": null,
+      "raw": "108",
+      "tex": "108",
+      "word": "one hundred eight"
+    },
+    "dim_h3": {
+      "auxiliary": false,
+      "key": "dim_h3",
+      "note": "dim h_3",
+      "ratio": null,
+      "raw": "900",
+      "tex": "900",
+      "word": "nine hundred"
+    },
+    "dim_h4": {
+      "auxiliary": false,
+      "key": "dim_h4",
+      "note": "dim h_4",
+      "ratio": null,
+      "raw": "7332",
+      "tex": "7332",
+      "word": "seven thousand three hundred thirty-two"
+    },
+    "dim_i2_quad_c": {
+      "auxiliary": false,
+      "key": "dim_i2_quad_c",
+      "note": "Quadratic consequence dim <I_2>_3 for c_3",
+      "ratio": null,
+      "raw": "877",
+      "tex": "877",
+      "word": "eight hundred seventy-seven"
+    },
+    "dim_i2_quad_c44": {
+      "auxiliary": false,
+      "key": "dim_i2_quad_c44",
+      "note": "Quadratic consequence dim <I_2>_3 for c_3 with [1]_44",
+      "ratio": null,
+      "raw": "859",
+      "tex": "859",
+      "word": "eight hundred fifty-nine"
+    },
+    "dim_i2_quad_h": {
+      "auxiliary": false,
+      "key": "dim_i2_quad_h",
+      "note": "Quadratic consequence dim <I_2>_3 for h_3",
+      "ratio": null,
+      "raw": "853",
+      "tex": "853",
+      "word": "eight hundred fifty-three"
+    },
+    "dim_i3_new_c": {
+      "auxiliary": false,
+      "key": "dim_i3_new_c",
+      "note": "Minimal new cubic generator module dim I_3^new(c_3) for [1]_11",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "dim_i3_new_c44": {
+      "auxiliary": false,
+      "key": "dim_i3_new_c44",
+      "note": "New cubic generator module dim I_3^new(c_3) with [1]_44",
+      "ratio": null,
+      "raw": "53",
+      "tex": "53",
+      "word": "fifty-three"
+    },
+    "dim_i3_new_h": {
+      "auxiliary": false,
+      "key": "dim_i3_new_h",
+      "note": "Minimal new cubic generator module dim I_3^new(h_3)",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    },
+    "dim_i3_total_c": {
+      "auxiliary": false,
+      "key": "dim_i3_total_c",
+      "note": "Full degree-3 ideal dimension dim I_3 for c_3",
+      "ratio": null,
+      "raw": "912",
+      "tex": "912",
+      "word": "nine hundred twelve"
+    },
+    "dim_i3_total_h": {
+      "auxiliary": false,
+      "key": "dim_i3_total_h",
+      "note": "Full degree-3 ideal dimension dim I_3 for h_3",
+      "ratio": null,
+      "raw": "900",
+      "tex": "900",
+      "word": "nine hundred"
+    },
+    "dim_rc": {
+      "auxiliary": false,
+      "key": "dim_rc",
+      "note": "dim R_c",
+      "ratio": null,
+      "raw": "37",
+      "tex": "37",
+      "word": "thirty-seven"
+    },
+    "dim_rh": {
+      "auxiliary": false,
+      "key": "dim_rh",
+      "note": "dim R_h",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "dim_sym2_v1": {
+      "auxiliary": false,
+      "key": "dim_sym2_v1",
+      "note": "dim Sym^2(V_1)",
+      "ratio": null,
+      "raw": "78",
+      "tex": "78",
+      "word": "seventy-eight"
+    },
+    "dim_v1": {
+      "auxiliary": false,
+      "key": "dim_v1",
+      "note": "dim V_1 = dim([9] + [3])",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "dim_v1_sq": {
+      "auxiliary": false,
+      "key": "dim_v1_sq",
+      "note": "dim(V_1^{\\otimes 2})",
+      "ratio": null,
+      "raw": "144",
+      "tex": "144",
+      "word": "one hundred forty-four"
+    },
+    "edges_3x10": {
+      "auxiliary": true,
+      "key": "edges_3x10",
+      "note": "Cover edges |E(L(3, 10))|",
+      "ratio": null,
+      "raw": "1810",
+      "tex": "1810",
+      "word": "one thousand eight hundred ten"
+    },
+    "edges_3x12": {
+      "auxiliary": true,
+      "key": "edges_3x12",
+      "note": "Cover edges |E(L(3, 12))|",
+      "ratio": null,
+      "raw": "8106",
+      "tex": "8106",
+      "word": "eight thousand one hundred six"
+    },
+    "edges_3x14": {
+      "auxiliary": true,
+      "key": "edges_3x14",
+      "note": "Cover edges |E(L(3, 14))|",
+      "ratio": null,
+      "raw": "35294",
+      "tex": "35{,}294",
+      "word": "thirty-five thousand two hundred ninety-four"
+    },
+    "edges_3x16": {
+      "auxiliary": false,
+      "key": "edges_3x16",
+      "note": "Cover edges |E(L(3, 16))|",
+      "ratio": null,
+      "raw": "150536",
+      "tex": "150{,}536",
+      "word": "one hundred fifty thousand five hundred thirty-six"
+    },
+    "edges_3x4": {
+      "auxiliary": true,
+      "key": "edges_3x4",
+      "note": "Cover edges |E(L(3, 4))|",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "edges_3x6": {
+      "auxiliary": true,
+      "key": "edges_3x6",
+      "note": "Cover edges |E(L(3, 6))|",
+      "ratio": null,
+      "raw": "78",
+      "tex": "78",
+      "word": "seventy-eight"
+    },
+    "edges_3x8": {
+      "auxiliary": true,
+      "key": "edges_3x8",
+      "note": "Cover edges |E(L(3, 8))|",
+      "ratio": null,
+      "raw": "388",
+      "tex": "388",
+      "word": "three hundred eighty-eight"
+    },
+    "edges_4x10": {
+      "auxiliary": false,
+      "key": "edges_4x10",
+      "note": "Cover edges |E(L(4, 10))|",
+      "ratio": null,
+      "raw": "90364",
+      "tex": "90{,}364",
+      "word": "ninety thousand three hundred sixty-four"
+    },
+    "edges_4x4": {
+      "auxiliary": true,
+      "key": "edges_4x4",
+      "note": "Cover edges |E(L(4, 4))|",
+      "ratio": null,
+      "raw": "70",
+      "tex": "70",
+      "word": "seventy"
+    },
+    "edges_4x5": {
+      "auxiliary": true,
+      "key": "edges_4x5",
+      "note": "Cover edges |E(L(4, 5))|",
+      "ratio": null,
+      "raw": "226",
+      "tex": "226",
+      "word": "two hundred twenty-six"
+    },
+    "edges_4x6": {
+      "auxiliary": true,
+      "key": "edges_4x6",
+      "note": "Cover edges |E(L(4, 6))|",
+      "ratio": null,
+      "raw": "828",
+      "tex": "828",
+      "word": "eight hundred twenty-eight"
+    },
+    "edges_4x7": {
+      "auxiliary": true,
+      "key": "edges_4x7",
+      "note": "Cover edges |E(L(4, 7))|",
+      "ratio": null,
+      "raw": "2684",
+      "tex": "2684",
+      "word": "two thousand six hundred eighty-four"
+    },
+    "edges_4x8": {
+      "auxiliary": true,
+      "key": "edges_4x8",
+      "note": "Cover edges |E(L(4, 8))|",
+      "ratio": null,
+      "raw": "8915",
+      "tex": "8915",
+      "word": "eight thousand nine hundred fifteen"
+    },
+    "edges_4x9": {
+      "auxiliary": true,
+      "key": "edges_4x9",
+      "note": "Cover edges |E(L(4, 9))|",
+      "ratio": null,
+      "raw": "28384",
+      "tex": "28{,}384",
+      "word": "twenty-eight thousand three hundred eighty-four"
+    },
+    "edges_5x6": {
+      "auxiliary": true,
+      "key": "edges_5x6",
+      "note": "Cover edges |E(L(5, 6))|",
+      "ratio": null,
+      "raw": "4202",
+      "tex": "4202",
+      "word": "four thousand two hundred two"
+    },
+    "edges_5x8": {
+      "auxiliary": true,
+      "key": "edges_5x8",
+      "note": "Cover edges |E(L(5, 8))|",
+      "ratio": null,
+      "raw": "70200",
+      "tex": "70{,}200",
+      "word": "seventy thousand two hundred"
+    },
+    "edges_6x6": {
+      "auxiliary": true,
+      "key": "edges_6x6",
+      "note": "Cover edges |E(L(6, 6))|",
+      "ratio": null,
+      "raw": "29780",
+      "tex": "29{,}780",
+      "word": "twenty-nine thousand seven hundred eighty"
+    },
+    "env_q_4x10": {
+      "auxiliary": false,
+      "key": "env_q_4x10",
+      "note": "Unimodal-envelope query count on 4x10",
+      "ratio": null,
+      "raw": "66",
+      "tex": "66",
+      "word": "sixty-six"
+    },
+    "env_q_4x6": {
+      "auxiliary": false,
+      "key": "env_q_4x6",
+      "note": "Unimodal-envelope query count on 4x6",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "env_q_4x8": {
+      "auxiliary": false,
+      "key": "env_q_4x8",
+      "note": "Unimodal-envelope query count on 4x8",
+      "ratio": null,
+      "raw": "49",
+      "tex": "49",
+      "word": "forty-nine"
+    },
+    "exact_q_4x4_pairs": {
+      "auxiliary": false,
+      "key": "exact_q_4x4_pairs",
+      "note": "Exact Q all-pairs full rank on 4x4",
+      "ratio": "55/55",
+      "raw": "55/55",
+      "tex": "55/55",
+      "word": null
+    },
+    "gk_p34_01_ratio": {
+      "auxiliary": false,
+      "key": "gk_p34_01_ratio",
+      "note": "Permutations of P_{3,4} giving GK SCDs per fixed orientation",
+      "ratio": "2/720",
+      "raw": "2/720",
+      "tex": "2/720",
+      "word": null
+    },
+    "gk_p34_ratio": {
+      "auxiliary": false,
+      "key": "gk_p34_ratio",
+      "note": "Permutations of P_{3,4} giving GK SCDs across either orientation",
+      "ratio": "4/720",
+      "raw": "4/720",
+      "tex": "4/720",
+      "word": null
+    },
+    "gk_p36_ratio": {
+      "auxiliary": false,
+      "key": "gk_p36_ratio",
+      "note": "GK linear extensions of P_{3,6} giving valid SCDs",
+      "ratio": "0/698",
+      "raw": "0/698",
+      "tex": "0/698",
+      "word": null
+    },
+    "gordan_3x6_cols": {
+      "auxiliary": false,
+      "key": "gordan_3x6_cols",
+      "note": "Constraint columns of L(3,6) degree-1 Laurent cone",
+      "ratio": null,
+      "raw": "1153",
+      "tex": "1153",
+      "word": "one thousand one hundred fifty-three"
+    },
+    "gordan_3x6_max": {
+      "auxiliary": false,
+      "key": "gordan_3x6_max",
+      "note": "Maximum positive integer entry of L(3,6) Gordan dual u",
+      "ratio": null,
+      "raw": "209675674",
+      "tex": "209{,}675{,}674",
+      "word": null
+    },
+    "gordan_3x6_min": {
+      "auxiliary": false,
+      "key": "gordan_3x6_min",
+      "note": "Minimum positive integer entry of L(3,6) Gordan dual u",
+      "ratio": null,
+      "raw": "1000001",
+      "tex": "1{,}000{,}001",
+      "word": null
+    },
+    "gordan_3x6_rank": {
+      "auxiliary": false,
+      "key": "gordan_3x6_rank",
+      "note": "Rank of L(3,6) degree-1 Laurent constraint matrix",
+      "ratio": null,
+      "raw": "1150",
+      "tex": "1150",
+      "word": "one thousand one hundred fifty"
+    },
+    "gordan_3x6_rows": {
+      "auxiliary": false,
+      "key": "gordan_3x6_rows",
+      "note": "Ambient dimension of L(3,6) degree-1 Laurent Gordan dual",
+      "ratio": null,
+      "raw": "2447",
+      "tex": "2447",
+      "word": "two thousand four hundred forty-seven"
+    },
+    "gordan_3x6_steps": {
+      "auxiliary": false,
+      "key": "gordan_3x6_steps",
+      "note": "Agmon-Motzkin relaxation steps on L(3,6)",
+      "ratio": null,
+      "raw": "1340",
+      "tex": "1340",
+      "word": "one thousand three hundred forty"
+    },
+    "greedy_peel_w2": {
+      "auxiliary": false,
+      "key": "greedy_peel_w2",
+      "note": "Outer-to-inner greedy L-hook peelings succeeding on W_2",
+      "ratio": "4/4",
+      "raw": "4/4",
+      "tex": "4/4",
+      "word": null
+    },
+    "greedy_peel_w3": {
+      "auxiliary": false,
+      "key": "greedy_peel_w3",
+      "note": "Outer-to-inner greedy L-hook peelings succeeding on W_3",
+      "ratio": "0/4",
+      "raw": "0/4",
+      "tex": "0/4",
+      "word": null
+    },
+    "halfcol_k2_size": {
+      "auxiliary": false,
+      "key": "halfcol_k2_size",
+      "note": "Size |J(P_2^(2))|",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "height_3x10": {
+      "auxiliary": true,
+      "key": "height_3x10",
+      "note": "Height N = |P_{3, 10}|",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "height_3x12": {
+      "auxiliary": true,
+      "key": "height_3x12",
+      "note": "Height N = |P_{3, 12}|",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "height_3x14": {
+      "auxiliary": true,
+      "key": "height_3x14",
+      "note": "Height N = |P_{3, 14}|",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "height_3x16": {
+      "auxiliary": true,
+      "key": "height_3x16",
+      "note": "Height N = |P_{3, 16}|",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "height_3x4": {
+      "auxiliary": true,
+      "key": "height_3x4",
+      "note": "Height N = |P_{3, 4}|",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "height_3x6": {
+      "auxiliary": true,
+      "key": "height_3x6",
+      "note": "Height N = |P_{3, 6}|",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "height_3x8": {
+      "auxiliary": true,
+      "key": "height_3x8",
+      "note": "Height N = |P_{3, 8}|",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "height_4x10": {
+      "auxiliary": true,
+      "key": "height_4x10",
+      "note": "Height N = |P_{4, 10}|",
+      "ratio": null,
+      "raw": "34",
+      "tex": "34",
+      "word": "thirty-four"
+    },
+    "height_4x4": {
+      "auxiliary": true,
+      "key": "height_4x4",
+      "note": "Height N = |P_{4, 4}|",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "height_4x5": {
+      "auxiliary": true,
+      "key": "height_4x5",
+      "note": "Height N = |P_{4, 5}|",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "height_4x6": {
+      "auxiliary": true,
+      "key": "height_4x6",
+      "note": "Height N = |P_{4, 6}|",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "height_4x7": {
+      "auxiliary": true,
+      "key": "height_4x7",
+      "note": "Height N = |P_{4, 7}|",
+      "ratio": null,
+      "raw": "22",
+      "tex": "22",
+      "word": "twenty-two"
+    },
+    "height_4x8": {
+      "auxiliary": true,
+      "key": "height_4x8",
+      "note": "Height N = |P_{4, 8}|",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "height_4x9": {
+      "auxiliary": true,
+      "key": "height_4x9",
+      "note": "Height N = |P_{4, 9}|",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "height_5x6": {
+      "auxiliary": true,
+      "key": "height_5x6",
+      "note": "Height N = |P_{5, 6}|",
+      "ratio": null,
+      "raw": "26",
+      "tex": "26",
+      "word": "twenty-six"
+    },
+    "height_5x8": {
+      "auxiliary": true,
+      "key": "height_5x8",
+      "note": "Height N = |P_{5, 8}|",
+      "ratio": null,
+      "raw": "38",
+      "tex": "38",
+      "word": "thirty-eight"
+    },
+    "height_6x6": {
+      "auxiliary": true,
+      "key": "height_6x6",
+      "note": "Height N = |P_{6, 6}|",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "l_3x4_nz": {
+      "auxiliary": false,
+      "key": "l_3x4_nz",
+      "note": "Nonzero entries of unique degree-(-1) L on 3x4",
+      "ratio": "18/18",
+      "raw": "18/18",
+      "tex": "18/18",
+      "word": null
+    },
+    "l_3x6_max_denom": {
+      "auxiliary": false,
+      "key": "l_3x6_max_denom",
+      "note": "Maximum denominator of unique degree-(-1) L on 3x6",
+      "ratio": null,
+      "raw": "603421",
+      "tex": "603{,}421",
+      "word": "six hundred three thousand four hundred twenty-one"
+    },
+    "l_3x6_negs": {
+      "auxiliary": false,
+      "key": "l_3x6_negs",
+      "note": "Negative entries of unique degree-(-1) L on 3x6",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "l_3x6_nz": {
+      "auxiliary": false,
+      "key": "l_3x6_nz",
+      "note": "Nonzero entries of unique degree-(-1) L on 3x6",
+      "ratio": "190/190",
+      "raw": "190/190",
+      "tex": "190/190",
+      "word": null
+    },
+    "l_4x5_max_denom": {
+      "auxiliary": false,
+      "key": "l_4x5_max_denom",
+      "note": "Maximum denominator of unique degree-(-1) L on 4x5",
+      "ratio": null,
+      "raw": "5366356144325177230490423760",
+      "tex": "5{,}366{,}356{,}144{,}325{,}177{,}230{,}490{,}423{,}760",
+      "word": null
+    },
+    "l_4x5_negs": {
+      "auxiliary": false,
+      "key": "l_4x5_negs",
+      "note": "Negative entries of unique degree-(-1) L on 4x5",
+      "ratio": null,
+      "raw": "274",
+      "tex": "274",
+      "word": "two hundred seventy-four"
+    },
+    "l_4x5_nz": {
+      "auxiliary": false,
+      "key": "l_4x5_nz",
+      "note": "Nonzero entries of unique degree-(-1) L on 4x5",
+      "ratio": "916/916",
+      "raw": "916/916",
+      "tex": "916/916",
+      "word": null
+    },
+    "laurent_14_sum": {
+      "auxiliary": false,
+      "key": "laurent_14_sum",
+      "note": "Exact positive output sum of 14-term 4x4 Laurent certificate",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "maxd_3x10": {
+      "auxiliary": true,
+      "key": "maxd_3x10",
+      "note": "Peak rank level size max d_r on 3x10",
+      "ratio": null,
+      "raw": "65",
+      "tex": "65",
+      "word": "sixty-five"
+    },
+    "maxd_3x12": {
+      "auxiliary": true,
+      "key": "maxd_3x12",
+      "note": "Peak rank level size max d_r on 3x12",
+      "ratio": null,
+      "raw": "219",
+      "tex": "219",
+      "word": "two hundred nineteen"
+    },
+    "maxd_3x14": {
+      "auxiliary": true,
+      "key": "maxd_3x14",
+      "note": "Peak rank level size max d_r on 3x14",
+      "ratio": null,
+      "raw": "743",
+      "tex": "743",
+      "word": "seven hundred forty-three"
+    },
+    "maxd_3x16": {
+      "auxiliary": false,
+      "key": "maxd_3x16",
+      "note": "Peak rank level size max d_r on 3x16",
+      "ratio": null,
+      "raw": "2577",
+      "tex": "2577",
+      "word": "two thousand five hundred seventy-seven"
+    },
+    "maxd_3x4": {
+      "auxiliary": true,
+      "key": "maxd_3x4",
+      "note": "Peak rank level size max d_r on 3x4",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "maxd_3x6": {
+      "auxiliary": true,
+      "key": "maxd_3x6",
+      "note": "Peak rank level size max d_r on 3x6",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "maxd_3x8": {
+      "auxiliary": true,
+      "key": "maxd_3x8",
+      "note": "Peak rank level size max d_r on 3x8",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "maxd_4x10": {
+      "auxiliary": true,
+      "key": "maxd_4x10",
+      "note": "Peak rank level size max d_r on 4x10",
+      "ratio": null,
+      "raw": "1588",
+      "tex": "1588",
+      "word": "one thousand five hundred eighty-eight"
+    },
+    "maxd_4x4": {
+      "auxiliary": true,
+      "key": "maxd_4x4",
+      "note": "Peak rank level size max d_r on 4x4",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "maxd_4x5": {
+      "auxiliary": true,
+      "key": "maxd_4x5",
+      "note": "Peak rank level size max d_r on 4x5",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "maxd_4x6": {
+      "auxiliary": true,
+      "key": "maxd_4x6",
+      "note": "Peak rank level size max d_r on 4x6",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "maxd_4x7": {
+      "auxiliary": true,
+      "key": "maxd_4x7",
+      "note": "Peak rank level size max d_r on 4x7",
+      "ratio": null,
+      "raw": "91",
+      "tex": "91",
+      "word": "ninety-one"
+    },
+    "maxd_4x8": {
+      "auxiliary": true,
+      "key": "maxd_4x8",
+      "note": "Peak rank level size max d_r on 4x8",
+      "ratio": null,
+      "raw": "229",
+      "tex": "229",
+      "word": "two hundred twenty-nine"
+    },
+    "maxd_4x9": {
+      "auxiliary": true,
+      "key": "maxd_4x9",
+      "note": "Peak rank level size max d_r on 4x9",
+      "ratio": null,
+      "raw": "606",
+      "tex": "606",
+      "word": "six hundred six"
+    },
+    "maxd_5x6": {
+      "auxiliary": true,
+      "key": "maxd_5x6",
+      "note": "Peak rank level size max d_r on 5x6",
+      "ratio": null,
+      "raw": "119",
+      "tex": "119",
+      "word": "one hundred nineteen"
+    },
+    "maxd_5x8": {
+      "auxiliary": true,
+      "key": "maxd_5x8",
+      "note": "Peak rank level size max d_r on 5x8",
+      "ratio": null,
+      "raw": "1182",
+      "tex": "1182",
+      "word": "one thousand one hundred eighty-two"
+    },
+    "maxd_6x6": {
+      "auxiliary": true,
+      "key": "maxd_6x6",
+      "note": "Peak rank level size max d_r on 6x6",
+      "ratio": null,
+      "raw": "571",
+      "tex": "571",
+      "word": "five hundred seventy-one"
+    },
+    "maxd_6x8": {
+      "auxiliary": true,
+      "key": "maxd_6x8",
+      "note": "Peak level size on 6x8",
+      "ratio": null,
+      "raw": "11054",
+      "tex": "11{,}054",
+      "word": "eleven thousand fifty-four"
+    },
+    "mult_v3_11": {
+      "auxiliary": false,
+      "key": "mult_v3_11",
+      "note": "Hom([11], V_1^3) dimension",
+      "ratio": null,
+      "raw": "23",
+      "tex": "23",
+      "word": "twenty-three"
+    },
+    "mult_v3_13": {
+      "auxiliary": true,
+      "key": "mult_v3_13",
+      "note": "Hom([13], V_1^3) dimension",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "n_a1_a2_boards": {
+      "auxiliary": false,
+      "key": "n_a1_a2_boards",
+      "note": "Boards checked for Lemma 19/20 opposite covers",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "n_canonical_shapes": {
+      "auxiliary": false,
+      "key": "n_canonical_shapes",
+      "note": "Canonical board shapes in Table 3",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "n_edges_3x4": {
+      "auxiliary": false,
+      "key": "n_edges_3x4",
+      "note": "Cover edges of L(3, 4)",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "n_ideals_3x4": {
+      "auxiliary": false,
+      "key": "n_ideals_3x4",
+      "note": "Domino tilings / ideals of L(3, 4)",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "n_pairs_4x10": {
+      "auxiliary": false,
+      "key": "n_pairs_4x10",
+      "note": "Total rank pairs N(N+1)/2 on 4x10",
+      "ratio": null,
+      "raw": "595",
+      "tex": "595",
+      "word": "five hundred ninety-five"
+    },
+    "n_pairs_4x6": {
+      "auxiliary": false,
+      "key": "n_pairs_4x6",
+      "note": "Total rank pairs N(N+1)/2 on 4x6",
+      "ratio": null,
+      "raw": "171",
+      "tex": "171",
+      "word": "one hundred seventy-one"
+    },
+    "n_pairs_4x8": {
+      "auxiliary": false,
+      "key": "n_pairs_4x8",
+      "note": "Total rank pairs N(N+1)/2 on 4x8",
+      "ratio": null,
+      "raw": "351",
+      "tex": "351",
+      "word": "three hundred fifty-one"
+    },
+    "n_scd_shapes": {
+      "auxiliary": false,
+      "key": "n_scd_shapes",
+      "note": "Canonical shapes up to transpose in Table 4",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "n_scds_certified": {
+      "auxiliary": false,
+      "key": "n_scds_certified",
+      "note": "Exact middle-outward SCDs constructed and verified directly",
+      "ratio": "15/15",
+      "raw": "15/15",
+      "tex": "15/15",
+      "word": null
+    },
+    "n_small_bij_boards": {
+      "auxiliary": true,
+      "key": "n_small_bij_boards",
+      "note": "Small boards checked by full planar enumeration",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "n_total_frontier_boards": {
+      "auxiliary": false,
+      "key": "n_total_frontier_boards",
+      "note": "Total boards including transposes",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "naive0_cyc_1": {
+      "auxiliary": true,
+      "key": "naive0_cyc_1",
+      "note": "U_naive weight adding corner (0,0) on 4x4 corner cycle",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "naive0_cyc_21": {
+      "auxiliary": true,
+      "key": "naive0_cyc_21",
+      "note": "U_naive weight adding (0,2)/(2,0) on 4x4 corner cycle",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "naive0_cyc_33": {
+      "auxiliary": true,
+      "key": "naive0_cyc_33",
+      "note": "U_naive weight adding corner (2,2) on 4x4 corner cycle",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "naive0_cyc_prod": {
+      "auxiliary": true,
+      "key": "naive0_cyc_prod",
+      "note": "0-indexed U_naive corner 8-cycle product",
+      "ratio": null,
+      "raw": "14553",
+      "tex": "14{,}553",
+      "word": "fourteen thousand five hundred fifty-three"
+    },
+    "naive1_cyc_prod": {
+      "auxiliary": true,
+      "key": "naive1_cyc_prod",
+      "note": "1-indexed U_naive corner 8-cycle product",
+      "ratio": null,
+      "raw": "22595625",
+      "tex": "22{,}595{,}625",
+      "word": null
+    },
+    "naive_mis_3x4": {
+      "auxiliary": false,
+      "key": "naive_mis_3x4",
+      "note": "U_naive transpose mismatches on 3x4",
+      "ratio": "10/14",
+      "raw": "10/14",
+      "tex": "10/14",
+      "word": null
+    },
+    "naive_mis_3x6": {
+      "auxiliary": false,
+      "key": "naive_mis_3x6",
+      "note": "U_naive transpose mismatches on 3x6",
+      "ratio": "61/78",
+      "raw": "61/78",
+      "tex": "61/78",
+      "word": null
+    },
+    "naive_mis_4x4": {
+      "auxiliary": false,
+      "key": "naive_mis_4x4",
+      "note": "U_naive transpose mismatches on 4x4",
+      "ratio": "44/70",
+      "raw": "44/70",
+      "tex": "44/70",
+      "word": null
+    },
+    "naive_mis_4x5": {
+      "auxiliary": false,
+      "key": "naive_mis_4x5",
+      "note": "U_naive transpose mismatches on 4x5",
+      "ratio": "153/226",
+      "raw": "153/226",
+      "tex": "153/226",
+      "word": null
+    },
+    "naive_mis_4x6": {
+      "auxiliary": false,
+      "key": "naive_mis_4x6",
+      "note": "U_naive transpose mismatches on 4x6",
+      "ratio": "609/828",
+      "raw": "609/828",
+      "tex": "609/828",
+      "word": null
+    },
+    "neg_mut_caught": {
+      "auxiliary": false,
+      "key": "neg_mut_caught",
+      "note": "Functional negative mutations caught",
+      "ratio": "8/8",
+      "raw": "8/8",
+      "tex": "8/8",
+      "word": null
+    },
+    "prime_349": {
+      "auxiliary": false,
+      "key": "prime_349",
+      "note": "Shared large prime dividing both 3x6 determinants",
+      "ratio": null,
+      "raw": "349",
+      "tex": "349",
+      "word": "three hundred forty-nine"
+    },
+    "q_zero_both": {
+      "auxiliary": false,
+      "key": "q_zero_both",
+      "note": "Corner orderings with det(U_4) = det(U_5) = 0",
+      "ratio": "8/24",
+      "raw": "8/24",
+      "tex": "8/24",
+      "word": null
+    },
+    "q_zero_corners": {
+      "auxiliary": false,
+      "key": "q_zero_corners",
+      "note": "Corner orderings with det(U_5 U_4) = 0",
+      "ratio": "24/24",
+      "raw": "24/24",
+      "tex": "24/24",
+      "word": null
+    },
+    "q_zero_rand50": {
+      "auxiliary": false,
+      "key": "q_zero_rand50",
+      "note": "Random full orderings with det(U_5 U_4) = 0",
+      "ratio": "50/50",
+      "raw": "50/50",
+      "tex": "50/50",
+      "word": null
+    },
+    "q_zero_u4": {
+      "auxiliary": false,
+      "key": "q_zero_u4",
+      "note": "Corner orderings with det(U_4) = 0",
+      "ratio": "16/24",
+      "raw": "16/24",
+      "tex": "16/24",
+      "word": null
+    },
+    "q_zero_u5": {
+      "auxiliary": false,
+      "key": "q_zero_u5",
+      "note": "Corner orderings with det(U_5) = 0",
+      "ratio": "16/24",
+      "raw": "16/24",
+      "tex": "16/24",
+      "word": null
+    },
+    "qd_eqs_3x4": {
+      "auxiliary": true,
+      "key": "qd_eqs_3x4",
+      "note": "N-free Q_<=d equations on 3x4",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "qd_eqs_3x6": {
+      "auxiliary": true,
+      "key": "qd_eqs_3x6",
+      "note": "N-free Q_<=d equations on 3x6",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "qd_eqs_3x8": {
+      "auxiliary": false,
+      "key": "qd_eqs_3x8",
+      "note": "N-free Q_<=d equations on 3x8",
+      "ratio": null,
+      "raw": "92",
+      "tex": "92",
+      "word": "ninety-two"
+    },
+    "qd_eqs_4x4": {
+      "auxiliary": true,
+      "key": "qd_eqs_4x4",
+      "note": "N-free Q_<=d equations on 4x4",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "qd_eqs_4x5": {
+      "auxiliary": false,
+      "key": "qd_eqs_4x5",
+      "note": "N-free Q_<=d equations on 4x5",
+      "ratio": null,
+      "raw": "65",
+      "tex": "65",
+      "word": "sixty-five"
+    },
+    "qd_eqs_4x6": {
+      "auxiliary": false,
+      "key": "qd_eqs_4x6",
+      "note": "N-free Q_<=d equations on 4x6",
+      "ratio": null,
+      "raw": "131",
+      "tex": "131",
+      "word": "one hundred thirty-one"
+    },
+    "qd_eqs_5x6": {
+      "auxiliary": false,
+      "key": "qd_eqs_5x6",
+      "note": "N-free Q_<=d equations on 5x6",
+      "ratio": null,
+      "raw": "636",
+      "tex": "636",
+      "word": "six hundred thirty-six"
+    },
+    "qd_excess_3x4": {
+      "auxiliary": true,
+      "key": "qd_excess_3x4",
+      "note": "N-free Q_<=d equation excess on 3x4",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "qd_excess_3x6": {
+      "auxiliary": true,
+      "key": "qd_excess_3x6",
+      "note": "N-free Q_<=d equation excess on 3x6",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "qd_excess_3x8": {
+      "auxiliary": false,
+      "key": "qd_excess_3x8",
+      "note": "N-free Q_<=d equation excess on 3x8",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "qd_excess_4x4": {
+      "auxiliary": true,
+      "key": "qd_excess_4x4",
+      "note": "N-free Q_<=d equation excess on 4x4",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "qd_excess_4x5": {
+      "auxiliary": false,
+      "key": "qd_excess_4x5",
+      "note": "N-free Q_<=d equation excess on 4x5",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "qd_excess_4x6": {
+      "auxiliary": false,
+      "key": "qd_excess_4x6",
+      "note": "N-free Q_<=d equation excess on 4x6",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "qd_excess_5x6": {
+      "auxiliary": false,
+      "key": "qd_excess_5x6",
+      "note": "N-free Q_<=d equation excess on 5x6",
+      "ratio": null,
+      "raw": "513",
+      "tex": "513",
+      "word": "five hundred thirteen"
+    },
+    "qd_vars_3x4": {
+      "auxiliary": true,
+      "key": "qd_vars_3x4",
+      "note": "N-free Q_<=d active parameters on 3x4",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "qd_vars_3x6": {
+      "auxiliary": true,
+      "key": "qd_vars_3x6",
+      "note": "N-free Q_<=d active parameters on 3x6",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "qd_vars_3x8": {
+      "auxiliary": false,
+      "key": "qd_vars_3x8",
+      "note": "N-free Q_<=d active parameters on 3x8",
+      "ratio": null,
+      "raw": "50",
+      "tex": "50",
+      "word": "fifty"
+    },
+    "qd_vars_4x4": {
+      "auxiliary": true,
+      "key": "qd_vars_4x4",
+      "note": "N-free Q_<=d active parameters on 4x4",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "qd_vars_4x5": {
+      "auxiliary": false,
+      "key": "qd_vars_4x5",
+      "note": "N-free Q_<=d active parameters on 4x5",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "qd_vars_4x6": {
+      "auxiliary": false,
+      "key": "qd_vars_4x6",
+      "note": "N-free Q_<=d active parameters on 4x6",
+      "ratio": null,
+      "raw": "59",
+      "tex": "59",
+      "word": "fifty-nine"
+    },
+    "qd_vars_5x6": {
+      "auxiliary": false,
+      "key": "qd_vars_5x6",
+      "note": "N-free Q_<=d active parameters on 5x6",
+      "ratio": null,
+      "raw": "123",
+      "tex": "123",
+      "word": "one hundred twenty-three"
+    },
+    "rank_4x4_v4_dim": {
+      "auxiliary": false,
+      "key": "rank_4x4_v4_dim",
+      "note": "Dimension of V_4(L(4,4))",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "rank_4x4_v4_rk": {
+      "auxiliary": false,
+      "key": "rank_4x4_v4_rk",
+      "note": "Rank of U_lin^2 and U_naive^2 on V_4(L(4,4))",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "rot_mis_sdx_4x4": {
+      "auxiliary": false,
+      "key": "rot_mis_sdx_4x4",
+      "note": "U_{sd,x} 180-deg mismatches on 4x4",
+      "ratio": "52/70",
+      "raw": "52/70",
+      "tex": "52/70",
+      "word": null
+    },
+    "rot_mis_tc_4x4": {
+      "auxiliary": false,
+      "key": "rot_mis_tc_4x4",
+      "note": "U_tc 180-deg mismatches on 4x4",
+      "ratio": "56/70",
+      "raw": "56/70",
+      "tex": "56/70",
+      "word": null
+    },
+    "state_paren_total": {
+      "auxiliary": false,
+      "key": "state_paren_total",
+      "note": "Total 2-bit state-dependent parenthesis SCD rules tested",
+      "ratio": null,
+      "raw": "6144",
+      "tex": "6144",
+      "word": "six thousand one hundred forty-four"
+    },
+    "state_paren_u2": {
+      "auxiliary": false,
+      "key": "state_paren_u2",
+      "note": "Valid 2-bit state-paren SCD rules on U_2",
+      "ratio": "8/6144",
+      "raw": "8/6144",
+      "tex": "8/6144",
+      "word": null
+    },
+    "state_paren_u3": {
+      "auxiliary": false,
+      "key": "state_paren_u3",
+      "note": "Valid 2-bit state-paren SCD rules on U_3",
+      "ratio": "0/6144",
+      "raw": "0/6144",
+      "tex": "0/6144",
+      "word": null
+    },
+    "t_torsion_3x8": {
+      "auxiliary": false,
+      "key": "t_torsion_3x8",
+      "note": "F_2 torsion rank t on L(3, 8)",
+      "ratio": null,
+      "raw": "82",
+      "tex": "82",
+      "word": "eighty-two"
+    },
+    "t_torsion_4x5": {
+      "auxiliary": false,
+      "key": "t_torsion_4x5",
+      "note": "F_2 torsion rank t on L(4, 5)",
+      "ratio": null,
+      "raw": "43",
+      "tex": "43",
+      "word": "forty-three"
+    },
+    "t_torsion_4x6": {
+      "auxiliary": false,
+      "key": "t_torsion_4x6",
+      "note": "F_2 torsion rank t on L(4, 6)",
+      "ratio": null,
+      "raw": "188",
+      "tex": "188",
+      "word": "one hundred eighty-eight"
+    },
+    "tau_scds_3x4": {
+      "auxiliary": false,
+      "key": "tau_scds_3x4",
+      "note": "Tau-invariant SCDs on L(3, 4)",
+      "ratio": "0/6",
+      "raw": "0/6",
+      "tex": "0/6",
+      "word": null
+    },
+    "tilings_3x10": {
+      "auxiliary": true,
+      "key": "tilings_3x10",
+      "note": "|L(3, 10)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "571",
+      "tex": "571",
+      "word": "five hundred seventy-one"
+    },
+    "tilings_3x12": {
+      "auxiliary": true,
+      "key": "tilings_3x12",
+      "note": "|L(3, 12)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "2131",
+      "tex": "2131",
+      "word": "two thousand one hundred thirty-one"
+    },
+    "tilings_3x14": {
+      "auxiliary": true,
+      "key": "tilings_3x14",
+      "note": "|L(3, 14)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "7953",
+      "tex": "7953",
+      "word": "seven thousand nine hundred fifty-three"
+    },
+    "tilings_3x16": {
+      "auxiliary": false,
+      "key": "tilings_3x16",
+      "note": "|L(3, 16)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "29681",
+      "tex": "29{,}681",
+      "word": "twenty-nine thousand six hundred eighty-one"
+    },
+    "tilings_3x4": {
+      "auxiliary": true,
+      "key": "tilings_3x4",
+      "note": "|L(3, 4)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "tilings_3x6": {
+      "auxiliary": true,
+      "key": "tilings_3x6",
+      "note": "|L(3, 6)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "tilings_3x8": {
+      "auxiliary": true,
+      "key": "tilings_3x8",
+      "note": "|L(3, 8)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "153",
+      "tex": "153",
+      "word": "one hundred fifty-three"
+    },
+    "tilings_4x10": {
+      "auxiliary": false,
+      "key": "tilings_4x10",
+      "note": "|L(4, 10)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "18061",
+      "tex": "18{,}061",
+      "word": "eighteen thousand sixty-one"
+    },
+    "tilings_4x4": {
+      "auxiliary": true,
+      "key": "tilings_4x4",
+      "note": "|L(4, 4)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "tilings_4x5": {
+      "auxiliary": true,
+      "key": "tilings_4x5",
+      "note": "|L(4, 5)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "95",
+      "tex": "95",
+      "word": "ninety-five"
+    },
+    "tilings_4x6": {
+      "auxiliary": true,
+      "key": "tilings_4x6",
+      "note": "|L(4, 6)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "281",
+      "tex": "281",
+      "word": "two hundred eighty-one"
+    },
+    "tilings_4x7": {
+      "auxiliary": true,
+      "key": "tilings_4x7",
+      "note": "|L(4, 7)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "781",
+      "tex": "781",
+      "word": "seven hundred eighty-one"
+    },
+    "tilings_4x8": {
+      "auxiliary": true,
+      "key": "tilings_4x8",
+      "note": "|L(4, 8)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "2245",
+      "tex": "2245",
+      "word": "two thousand two hundred forty-five"
+    },
+    "tilings_4x9": {
+      "auxiliary": true,
+      "key": "tilings_4x9",
+      "note": "|L(4, 9)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "6336",
+      "tex": "6336",
+      "word": "six thousand three hundred thirty-six"
+    },
+    "tilings_5x6": {
+      "auxiliary": true,
+      "key": "tilings_5x6",
+      "note": "|L(5, 6)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "1183",
+      "tex": "1183",
+      "word": "one thousand one hundred eighty-three"
+    },
+    "tilings_5x8": {
+      "auxiliary": true,
+      "key": "tilings_5x8",
+      "note": "|L(5, 8)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "14824",
+      "tex": "14{,}824",
+      "word": "fourteen thousand eight hundred twenty-four"
+    },
+    "tilings_6x6": {
+      "auxiliary": false,
+      "key": "tilings_6x6",
+      "note": "|L(6, 6)| via exact column-slice DP",
+      "ratio": null,
+      "raw": "6728",
+      "tex": "6728",
+      "word": "six thousand seven hundred twenty-eight"
+    },
+    "tilings_6x8": {
+      "auxiliary": false,
+      "key": "tilings_6x8",
+      "note": "|L(6, 8)| via DP",
+      "ratio": null,
+      "raw": "167089",
+      "tex": "167{,}089",
+      "word": "one hundred sixty-seven thousand eighty-nine"
+    },
+    "tr_h_4x6": {
+      "auxiliary": false,
+      "key": "tr_h_4x6",
+      "note": "Cartan trace Tr(H) on L(4, 6)",
+      "ratio": null,
+      "raw": "114",
+      "tex": "114",
+      "word": "one hundred fourteen"
+    },
+    "tr_h_4x8": {
+      "auxiliary": false,
+      "key": "tr_h_4x8",
+      "note": "Cartan trace Tr(H) on L(4, 8)",
+      "ratio": null,
+      "raw": "1192",
+      "tex": "1192",
+      "word": "one thousand one hundred ninety-two"
+    },
+    "v5_3x8": {
+      "auxiliary": false,
+      "key": "v5_3x8",
+      "note": "Even rank size |V_5| on 3x8",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "w2_rescue_15_c": {
+      "auxiliary": false,
+      "key": "w2_rescue_15_c",
+      "note": "Quadratic consequence dim for W_2=[15] rescue on c_3",
+      "ratio": null,
+      "raw": "1033",
+      "tex": "1033",
+      "word": "one thousand thirty-three"
+    },
+    "w2_rescue_15_h": {
+      "auxiliary": false,
+      "key": "w2_rescue_15_h",
+      "note": "Quadratic consequence dim for W_2=[15] rescue on h_3",
+      "ratio": null,
+      "raw": "1009",
+      "tex": "1009",
+      "word": "one thousand nine"
+    },
+    "w2_rescue_17_c": {
+      "auxiliary": false,
+      "key": "w2_rescue_17_c",
+      "note": "Quadratic consequence dim for W_2=[17] rescue on c_3",
+      "ratio": null,
+      "raw": "1070",
+      "tex": "1070",
+      "word": "one thousand seventy"
+    },
+    "w2_rescue_17_h": {
+      "auxiliary": false,
+      "key": "w2_rescue_17_h",
+      "note": "Quadratic consequence dim for W_2=[17] rescue on h_3",
+      "ratio": null,
+      "raw": "1046",
+      "tex": "1046",
+      "word": "one thousand forty-six"
+    },
+    "w2_rescue_9_c": {
+      "auxiliary": false,
+      "key": "w2_rescue_9_c",
+      "note": "Quadratic consequence dim for W_2=[9] rescue on c_3",
+      "ratio": null,
+      "raw": "931",
+      "tex": "931",
+      "word": "nine hundred thirty-one"
+    },
+    "w2_rescue_9_h": {
+      "auxiliary": false,
+      "key": "w2_rescue_9_h",
+      "note": "Quadratic consequence dim for W_2=[9] rescue on h_3",
+      "ratio": null,
+      "raw": "907",
+      "tex": "907",
+      "word": "nine hundred seven"
+    },
+    "witness_mult_2": {
+      "auxiliary": true,
+      "key": "witness_mult_2",
+      "note": "Count of weight-2 edges in 3x4 witness",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "witness_mult_5": {
+      "auxiliary": true,
+      "key": "witness_mult_5",
+      "note": "Count of weight-5 edges in 3x4 witness",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "witness_mult_6": {
+      "auxiliary": true,
+      "key": "witness_mult_6",
+      "note": "Count of weight-6 edges in 3x4 witness",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    }
+  }
+}

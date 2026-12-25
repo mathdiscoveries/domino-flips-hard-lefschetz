@@ -1,0 +1,1165 @@
+{
+  "description": "Dual-prime C99 rank and unimodal-envelope all-pairs certification records produced by inputs/modp_rank.c and inputs/modp_env.c. U_dip and U_tc are certified over primes 1000000007 and 1000000009 across 28 oriented boards up to 3x16 (29,681 tilings) and 4x10/10x4 (18,061 tilings, 595 pairs in 66 envelope queries); U_{sd,x} is independently certified over primes 1000000033 and 1000000087 across 28 oriented boards up to 4x10/10x4 and 5x8/8x5.",
+  "engines": [
+    "inputs/modp_rank.c",
+    "inputs/modp_env.c"
+  ],
+  "plain_u_extended": {
+    "10x4_plain_u_failure": {
+      "edges": 90364,
+      "failing_pair": {
+        "di": 1573,
+        "dj": 1588,
+        "i": 16,
+        "j": 17,
+        "rank": 1572
+      },
+      "height": 34,
+      "primes": [
+        1000000007,
+        1000000009
+      ],
+      "tilings": 18061
+    },
+    "3x14": {
+      "edges": 35294,
+      "height": 26,
+      "max_level_size": 743,
+      "plain_u_hl_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "tilings": 7953
+    },
+    "3x16": {
+      "edges": 150536,
+      "height": 30,
+      "max_level_size": 2577,
+      "plain_u_hl_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "tilings": 29681
+    },
+    "4x9": {
+      "edges": 28384,
+      "height": 30,
+      "max_level_size": 606,
+      "plain_u_hl_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "tilings": 6336
+    },
+    "5x8": {
+      "edges": 70200,
+      "height": 38,
+      "max_level_size": 1182,
+      "plain_u_hl_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "tilings": 14824
+    },
+    "9x4": {
+      "edges": 28384,
+      "height": 30,
+      "max_level_size": 606,
+      "plain_u_hl_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "tilings": 6336
+    }
+  },
+  "primes_udip_utc": [
+    1000000007,
+    1000000009
+  ],
+  "primes_usdx": [
+    1000000033,
+    1000000087
+  ],
+  "udip_utc_board_count": 28,
+  "udip_utc_boards": {
+    "10x3": {
+      "edges": 1810,
+      "height": 18,
+      "max_level_size": 65,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 571,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        457
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        457
+      ]
+    },
+    "10x4": {
+      "certified_all_pairs": 595,
+      "edges": 90364,
+      "envelope_queries": 66,
+      "height": 34,
+      "max_level_size": 1588,
+      "mode": "unimodal_envelope_all_pairs",
+      "rank_symmetric": false,
+      "tilings": 18061,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        921
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        873
+      ]
+    },
+    "3x10": {
+      "edges": 1810,
+      "height": 18,
+      "max_level_size": 65,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 571,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        464
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        457
+      ]
+    },
+    "3x12": {
+      "edges": 8106,
+      "height": 22,
+      "max_level_size": 219,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 2131,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        920
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        911
+      ]
+    },
+    "3x14": {
+      "edges": 35294,
+      "height": 26,
+      "max_level_size": 743,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 7953,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        1608
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        1597
+      ]
+    },
+    "3x16": {
+      "edges": 150536,
+      "height": 30,
+      "max_level_size": 2577,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 29681,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        2576
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        2563
+      ]
+    },
+    "3x4": {
+      "edges": 14,
+      "height": 6,
+      "max_level_size": 3,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 11,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        8
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        7
+      ]
+    },
+    "3x6": {
+      "edges": 78,
+      "height": 10,
+      "max_level_size": 7,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 41,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        56
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        53
+      ]
+    },
+    "3x8": {
+      "edges": 388,
+      "height": 14,
+      "max_level_size": 21,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 153,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        192
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        187
+      ]
+    },
+    "4x10": {
+      "certified_all_pairs": 595,
+      "edges": 90364,
+      "envelope_queries": 66,
+      "height": 34,
+      "max_level_size": 1588,
+      "mode": "unimodal_envelope_all_pairs",
+      "rank_symmetric": false,
+      "tilings": 18061,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        1001
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        873
+      ]
+    },
+    "4x3": {
+      "edges": 14,
+      "height": 6,
+      "max_level_size": 3,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 11,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        7
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        7
+      ]
+    },
+    "4x4": {
+      "edges": 70,
+      "height": 10,
+      "max_level_size": 6,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 36,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        23
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        23
+      ]
+    },
+    "4x5": {
+      "edges": 226,
+      "height": 14,
+      "max_level_size": 15,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 95,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        56
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        50
+      ]
+    },
+    "4x6": {
+      "certified_all_pairs": 171,
+      "edges": 828,
+      "envelope_queries": 32,
+      "height": 18,
+      "max_level_size": 35,
+      "mode": "unimodal_envelope_all_pairs",
+      "rank_symmetric": false,
+      "tilings": 281,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        133
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        107
+      ]
+    },
+    "4x7": {
+      "edges": 2684,
+      "height": 22,
+      "max_level_size": 91,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 781,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        228
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        232
+      ]
+    },
+    "4x8": {
+      "certified_all_pairs": 351,
+      "edges": 8915,
+      "envelope_queries": 49,
+      "height": 26,
+      "max_level_size": 229,
+      "mode": "unimodal_envelope_all_pairs",
+      "rank_symmetric": false,
+      "tilings": 2245,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        427
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        357
+      ]
+    },
+    "4x9": {
+      "edges": 28384,
+      "height": 30,
+      "max_level_size": 606,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 6336,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        616
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        646
+      ]
+    },
+    "5x4": {
+      "edges": 226,
+      "height": 14,
+      "max_level_size": 15,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 95,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        61
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        50
+      ]
+    },
+    "5x6": {
+      "edges": 4202,
+      "height": 26,
+      "max_level_size": 119,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 1183,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        248
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        183
+      ]
+    },
+    "5x8": {
+      "edges": 70200,
+      "height": 38,
+      "max_level_size": 1182,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 14824,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        706
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        573
+      ]
+    },
+    "6x3": {
+      "edges": 78,
+      "height": 10,
+      "max_level_size": 7,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 41,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        53
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        53
+      ]
+    },
+    "6x4": {
+      "certified_all_pairs": 171,
+      "edges": 828,
+      "envelope_queries": 32,
+      "height": 18,
+      "max_level_size": 35,
+      "mode": "unimodal_envelope_all_pairs",
+      "rank_symmetric": false,
+      "tilings": 281,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        121
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        107
+      ]
+    },
+    "6x5": {
+      "edges": 4202,
+      "height": 26,
+      "max_level_size": 119,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 1183,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        235
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        183
+      ]
+    },
+    "6x6": {
+      "edges": 29780,
+      "height": 35,
+      "max_level_size": 571,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 6728,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        441
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        337
+      ]
+    },
+    "7x4": {
+      "edges": 2684,
+      "height": 22,
+      "max_level_size": 91,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 781,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        251
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        232
+      ]
+    },
+    "8x3": {
+      "edges": 388,
+      "height": 14,
+      "max_level_size": 21,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 153,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        187
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        187
+      ]
+    },
+    "8x4": {
+      "certified_all_pairs": 351,
+      "edges": 8915,
+      "envelope_queries": 49,
+      "height": 26,
+      "max_level_size": 229,
+      "mode": "unimodal_envelope_all_pairs",
+      "rank_symmetric": false,
+      "tilings": 2245,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        389
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        357
+      ]
+    },
+    "9x4": {
+      "edges": 28384,
+      "height": 30,
+      "max_level_size": 606,
+      "mode": "hl",
+      "rank_symmetric": true,
+      "tilings": 6336,
+      "udip_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "udip_weight_range": [
+        1,
+        673
+      ],
+      "utc_pass_primes": [
+        1000000007,
+        1000000009
+      ],
+      "utc_weight_range": [
+        1,
+        646
+      ]
+    }
+  },
+  "usdx_board_count": 28,
+  "usdx_boards": {
+    "10x3": {
+      "edges": 1810,
+      "height": 18,
+      "mode": "hl",
+      "tilings": 571,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        68117
+      ]
+    },
+    "10x4": {
+      "edges": 90364,
+      "height": 34,
+      "mode": "envelope_all_pairs",
+      "tilings": 18061,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        297025
+      ]
+    },
+    "3x10": {
+      "edges": 1810,
+      "height": 18,
+      "mode": "hl",
+      "tilings": 571,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        68117
+      ]
+    },
+    "3x12": {
+      "edges": 8106,
+      "height": 22,
+      "mode": "hl",
+      "tilings": 2131,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        256035
+      ]
+    },
+    "3x14": {
+      "edges": 35294,
+      "height": 26,
+      "mode": "hl",
+      "tilings": 7953,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        758640
+      ]
+    },
+    "3x4": {
+      "edges": 14,
+      "height": 6,
+      "mode": "hl",
+      "tilings": 11,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        35
+      ]
+    },
+    "3x6": {
+      "edges": 78,
+      "height": 10,
+      "mode": "hl",
+      "tilings": 41,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        1224
+      ]
+    },
+    "3x8": {
+      "edges": 388,
+      "height": 14,
+      "mode": "hl",
+      "tilings": 153,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        12535
+      ]
+    },
+    "4x10": {
+      "edges": 90364,
+      "height": 34,
+      "mode": "envelope_all_pairs",
+      "tilings": 18061,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        297025
+      ]
+    },
+    "4x3": {
+      "edges": 14,
+      "height": 6,
+      "mode": "hl",
+      "tilings": 11,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        35
+      ]
+    },
+    "4x4": {
+      "edges": 70,
+      "height": 10,
+      "mode": "hl",
+      "tilings": 36,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        289
+      ]
+    },
+    "4x5": {
+      "edges": 226,
+      "height": 14,
+      "mode": "hl",
+      "tilings": 95,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        1599
+      ]
+    },
+    "4x6": {
+      "edges": 828,
+      "height": 18,
+      "mode": "envelope_all_pairs",
+      "tilings": 281,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        6557
+      ]
+    },
+    "4x7": {
+      "edges": 2684,
+      "height": 22,
+      "mode": "hl",
+      "tilings": 781,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        21316
+      ]
+    },
+    "4x8": {
+      "edges": 8915,
+      "height": 26,
+      "mode": "envelope_all_pairs",
+      "tilings": 2245,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        58081
+      ]
+    },
+    "4x9": {
+      "edges": 28384,
+      "height": 30,
+      "mode": "hl",
+      "tilings": 6336,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        138384
+      ]
+    },
+    "5x4": {
+      "edges": 226,
+      "height": 14,
+      "mode": "hl",
+      "tilings": 95,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        1599
+      ]
+    },
+    "5x6": {
+      "edges": 4202,
+      "height": 26,
+      "mode": "hl",
+      "tilings": 1183,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        22801
+      ]
+    },
+    "5x8": {
+      "edges": 70200,
+      "height": 38,
+      "mode": "hl",
+      "tilings": 14824,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        164836
+      ]
+    },
+    "6x3": {
+      "edges": 78,
+      "height": 10,
+      "mode": "hl",
+      "tilings": 41,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        1224
+      ]
+    },
+    "6x4": {
+      "edges": 828,
+      "height": 18,
+      "mode": "envelope_all_pairs",
+      "tilings": 281,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        6557
+      ]
+    },
+    "6x5": {
+      "edges": 4202,
+      "height": 26,
+      "mode": "hl",
+      "tilings": 1183,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        22801
+      ]
+    },
+    "6x6": {
+      "edges": 29780,
+      "height": 35,
+      "mode": "hl",
+      "tilings": 6728,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        70225
+      ]
+    },
+    "7x4": {
+      "edges": 2684,
+      "height": 22,
+      "mode": "hl",
+      "tilings": 781,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        21316
+      ]
+    },
+    "8x3": {
+      "edges": 388,
+      "height": 14,
+      "mode": "hl",
+      "tilings": 153,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        12535
+      ]
+    },
+    "8x4": {
+      "edges": 8915,
+      "height": 26,
+      "mode": "envelope_all_pairs",
+      "tilings": 2245,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        58081
+      ]
+    },
+    "8x5": {
+      "edges": 70200,
+      "height": 38,
+      "mode": "hl",
+      "tilings": 14824,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        164836
+      ]
+    },
+    "9x4": {
+      "edges": 28384,
+      "height": 30,
+      "mode": "hl",
+      "tilings": 6336,
+      "usdx_pass_primes": [
+        1000000033,
+        1000000087
+      ],
+      "usdx_weight_range": [
+        1,
+        138384
+      ]
+    }
+  }
+}

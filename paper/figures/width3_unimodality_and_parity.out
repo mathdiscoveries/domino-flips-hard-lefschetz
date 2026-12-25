@@ -1,0 +1,5 @@
+Figure 3: width3_unimodality_and_parity.png (Draft 3)
+Resolution: 300 DPI (3660 x 2010 px), 3-panel layout
+Panel (a): Centered profiles L(3,4)=11, L(3,6)=41, L(3,8)=153, J(P_2^(2))=26
+Panel (b): Centered differences diffB(k, j) >= 0 for k=3..7; c_(5,2)=7 <= c_(6,4)=24
+Panel (c): Period-8 R_k mod (2, q^6) for k=2..12; r*(k)=[2, 1, 5, 1, 2, 1, 4, 1, 2, 1, 5]
