@@ -1,6 +1,0 @@
-Figure 1: discovery_architecture.png (Draft 4)
-Resolution: 300 DPI (3780 x 2172 px), 3 columns x 4 aligned rows, 0 crossing arrows
-Pure-Kernel Algebraic & Width-3 (Tracks 1-4): 12 main + 4 supporting + 26 partial + 17 structural = 59 compared declarations in DominoLefschetz v4.35.0 (510 verified decls, 304 Sanity)
-Written + Partial Lean (Tracks 2 & 5): Prop 7 (17 Lean sub-theorems) & Thm 14 (3 Lean sub-theorems) proved in Sec. 3; hermetic compute.py (0 floats)
-Empirical Frontiers (Tracks 3 & 4): Prop 9 (5 Lean sub-theorems, 28/28 boards to 3x16) & Prop 13 (1 Lean sub-theorem, 15/15 SCDs), zero-float compute.py
-Open Conjectures A-D: Conj 15 excluded from proved denominators; strict m,n >= 3 / k >= 2 scope fence.
