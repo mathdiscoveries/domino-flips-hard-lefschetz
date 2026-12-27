@@ -329,6 +329,37 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Distributive lattice structure on graph orientations and domino tilings cited in the companion paper."
+  - title: "Symmetric Fibonaccian distributive lattices and representations of the special linear Lie algebras"
+    authors:
+      - "Robert G. Donnelly"
+      - "Molly W. Dunkum"
+      - "Sasha V. Malone"
+      - "Alexandra Nance"
+    id: "arXiv:2012.14991"
+    type: paper
+    location: "https://arxiv.org/abs/2012.14991"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the lattice of order ideals of an up-down poset"
+    authors:
+      - "E. R. Gansner"
+    id: "https://doi.org/10.1016/0012-365X(82)90134-0"
+    type: paper
+    location: "Discrete Math. 39 (1982), no. 2, 113-122"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "First proof of width-2 fence unimodality, cited in the companion paper (full text unread; credited as described by McConville, Sagan and Smyth)."
+  - title: "On the rank polynomial of the lattice of order ideals of fences and crowns"
+    authors:
+      - "E. Munarini"
+      - "N. Zagaglia Salvi"
+    id: "https://doi.org/10.1016/S0012-365X(02)00378-3"
+    type: paper
+    location: "Discrete Math. 259 (2002), no. 1-3, 163-177"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Another proof of width-2 fence unimodality, cited in the companion paper (full text unread; credited as described by McConville, Sagan and Smyth)."
 
 related_formalizations:
   - id: "https://github.com/mathdiscoveries/domino-flips/blob/7732bfa2ce5f6be58e4187d43a397105d58209b5/Challenge.lean"

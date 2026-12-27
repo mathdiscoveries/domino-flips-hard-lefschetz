@@ -54,6 +54,9 @@ All 59 compared theorems in `Challenge.lean` (`comparator.json`) are proved unco
 - **J. Freire, C. Klivans, P. H. Milet, and N. C. Saldanha**, *"On the connectivity of spaces of three-dimensional domino tilings"*, Trans. Amer. Math. Soc. 375 (2022), no. 3, 1579–1605 (`https://doi.org/10.1090/tran/8532`, `arXiv:1702.00798`) — Higher-dimensional domino flip-space background cited in the companion paper.
 - **K. Mészáros, G. Musiker, M. Sherman-Bennett, and A. Vidinas**, *"Dimer face polynomials in knot theory and cluster algebras"* (`arXiv:2408.11156v2`, 2024) — Dimer face-polynomial background cited in the companion paper.
 - **J. Propp**, *"Lattice structure for orientations of graphs"*, Electron. J. Combin. 32 (2025), no. 4, #P4.26 (`https://doi.org/10.37236/9474`, `arXiv:math/0209005`) — Distributive lattice structure on graph orientations and domino tilings cited in the companion paper.
+- Robert G. Donnelly, Molly W. Dunkum, Sasha V. Malone, Alexandra Nance, "Symmetric Fibonaccian distributive lattices and representations of the special linear Lie algebras" ([arXiv:2012.14991](https://arxiv.org/abs/2012.14991)).
+- **E. R. Gansner**, *"On the lattice of order ideals of an up-down poset"*, Discrete Math. 39 (1982), no. 2, 113–122 (`https://doi.org/10.1016/0012-365X(82)90134-0`) — First proof of width-2 fence unimodality, cited in the companion paper (full text unread; credited as described by McConville, Sagan and Smyth).
+- **E. Munarini and N. Zagaglia Salvi**, *"On the rank polynomial of the lattice of order ideals of fences and crowns"*, Discrete Math. 259 (2002), no. 1–3, 163–177 (`https://doi.org/10.1016/S0012-365X(02)00378-3`) — Another proof of width-2 fence unimodality, cited in the companion paper (full text unread; credited as described by McConville, Sagan and Smyth).
 
 ## Provenance and Review Status
 
