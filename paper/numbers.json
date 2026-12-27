@@ -682,7 +682,7 @@
     },
     {
       "detail": "",
-      "name": "thm5_w2_affirmative_9_15_17",
+      "name": "thm5_w2_affirmative_9_11_15_17",
       "ok": true
     },
     {
@@ -1731,10 +1731,19 @@
       "tex": "19",
       "word": "nineteen"
     },
+    "mult_v3_15": {
+      "auxiliary": false,
+      "key": "mult_v3_15",
+      "note": "Copies of [15] in V_1^(x)3",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
     "n_a1_a2_boards": {
       "auxiliary": false,
       "key": "n_a1_a2_boards",
-      "note": "Boards checked for Lemma 19/20 opposite covers",
+      "note": "Boards checked for Lemma 21 (Sec. 3.1) opposite-cover hypotheses on constructed posets",
       "ratio": null,
       "raw": "18",
       "tex": "18",
@@ -2459,6 +2468,24 @@
       "raw": "16",
       "tex": "16",
       "word": "sixteen"
+    },
+    "w2_rescue_11_c": {
+      "auxiliary": false,
+      "key": "w2_rescue_11_c",
+      "note": "Quadratic consequence dim for W_2=[11] on c_3",
+      "ratio": null,
+      "raw": "1091",
+      "tex": "1091",
+      "word": "one thousand ninety-one"
+    },
+    "w2_rescue_11_h": {
+      "auxiliary": false,
+      "key": "w2_rescue_11_h",
+      "note": "Quadratic consequence dim for W_2=[11] on h_3",
+      "ratio": null,
+      "raw": "1079",
+      "tex": "1079",
+      "word": "one thousand seventy-nine"
     },
     "w2_rescue_15_c": {
       "auxiliary": false,

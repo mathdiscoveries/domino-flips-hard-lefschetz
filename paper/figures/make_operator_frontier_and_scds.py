@@ -19,6 +19,7 @@ def make_figure(out_png, out_txt):
     vals = {k: int(v['raw']) for k, v in nums_doc['values'].items() if str(v.get('raw', '')).lstrip('-').isdigit()}
     assert vals['dim_i3_new_h'] == 47 and vals['dim_i3_new_c'] == 35
     assert vals['w2_rescue_9_h'] == 907 and vals['w2_rescue_15_h'] == 1009 and vals['w2_rescue_17_h'] == 1046
+    assert vals['w2_rescue_11_h'] == 1079 and vals['w2_rescue_11_c'] == 1091
     assert vals['w2_rescue_9_c'] == 931 and vals['w2_rescue_15_c'] == 1033 and vals['w2_rescue_17_c'] == 1070
 
     fig, (ax1, ax2) = plt.subplots(
@@ -99,7 +100,7 @@ def make_figure(out_png, out_txt):
         ('[5]\nFAIL', 5, '#A62626'),
         ('[7]\nFAIL', 7, '#A62626'),
         ('[9]\nPASS', 9, '#1B4F72'),
-        ('[11]\nFAIL', 11, '#A62626'),
+        ('[11]\nPASS', 11, '#1B4F72'),
         ('[15]\nPASS', 15, '#1B4F72'),
         ('[17]\nPASS', 17, '#1B4F72'),
     ]
@@ -133,7 +134,7 @@ def make_figure(out_png, out_txt):
     ax2.set_xticklabels([c[0] for c in cands], fontsize=7.4)
     ax2.set_ylabel(r'Generator dimension $\dim W_2$ (linear)', fontsize=8.8)
     ax2.set_ylim(0, 22.4)
-    ax2.set_title(r'(b) Thm 14(2): Degree-$(1,2)$ Single-Irrep Sweep ($V_1=[9]\oplus[3]$)',
+    ax2.set_title(r'(b) Thm 14(2): Single-Irrep $W_2$, Degree-$3$ Deficits ($V_1=[9]\oplus[3]$)',
                   fontsize=8.8, fontweight='bold', color='#163A54', pad=6)
     ax2.grid(True, axis='y', linestyle='--', alpha=0.35, zorder=0)
 

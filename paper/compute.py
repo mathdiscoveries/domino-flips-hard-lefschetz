@@ -948,7 +948,7 @@ def main() -> None:
             assert found, f'Lemma A2 failed on {m}x{n}'
     e.check('lemmas_a1_a2_18_boards', len(boards18) == 18)
     e.emit('n_small_bij_boards', len(small9), note='Small boards checked by full planar enumeration', auxiliary=True)
-    e.emit('n_a1_a2_boards', len(boards18), note='Boards checked for Lemma 19/20 opposite covers')
+    e.emit('n_a1_a2_boards', len(boards18), note='Boards checked for Lemma 21 (Sec. 3.1) opposite-cover hypotheses on constructed posets')
 
     # 4. Track 1: Farkas cover-L no-go, gauge conjugacy, plain U HL, unique unrestricted L
     for key in ((3, 4), (4, 3), (4, 4), (3, 6)):
@@ -2939,7 +2939,7 @@ def main() -> None:
     n_m5_cells = verify_cells_const(5, m5_cells)
     e.check('thm5_m5_18_cells_const_minor', n_m5_cells == 18)
 
-    # Verify Grassmannian/projective constant full-rank exclusions for W_2 = [5], [7], [11]
+    # Constant full-rank cells: W_2 = [5], [7] are excluded at [11]; W_2 = [11] meets the target at [15] exactly
     c5_cells = [
         lambda mv, mc, ia_=ia, ib_=ib: make_specs(
             bv10, [p2_cells(0, mv, mc)[ia_]], [p2_cells(2, mv, mc)[ib_]],
@@ -2966,7 +2966,17 @@ def main() -> None:
         for ig in range(3) for ib in range(3)
     ]
     n_c11_cells = verify_cells_const(4, c11_cells)
-    e.check('thm5_single_irrep_exclusions', n_c5_cells == 9 and n_c7_cells == 18 and n_c11_cells == 9)
+    # Copies left in degree 3 = copies in V_1^{(x)3} - rank of the relations + copies in W_2 V_1 + V_1 W_2
+    mult_v3_11, mult_v3_15 = len(hw_space(3, 10)), len(hw_space(3, 14))
+    left_c5 = left_c7 = mult_v3_11 - 14 + 2
+    left_c11 = mult_v3_15 - 10 + 2
+    e.check(
+        'thm5_single_irrep_exclusions',
+        n_c5_cells == 9 and n_c7_cells == 18 and n_c11_cells == 9
+        and (mult_v3_11, mult_v3_15) == (23, 15)
+        and max(left_c5, left_c7) == 11 < min(h_ser[3][11], c_ser[3][11]) == 12
+        and left_c11 == 7 == h_ser[3][15] == c_ser[3][15],
+    )
 
     # Verify k_4 = D M_e D M_o characteristic polynomial T^4 - [7]T^3 + ([9]+[3]+[1])T^2 - [7]T + 1
     def lp_mul(p1, p2):
@@ -3044,7 +3054,7 @@ def main() -> None:
     )
 
     # Verify explicit W_2 = [3] \subset Lambda^2([9]) working embedding at deg 3 (h_3, c_3 with [1]_11, c_3 with [1]_44),
-    # affirmative single-irrep rescues W_2 in {[9], [15], [17]} (Figure 4b), and deg 4
+    # single irreps W_2 in {[9], [11], [15], [17]} without a degree-3 deficit (Figure 4b), and deg 4
     v1_11 = hw_space(2, 0, lambda t: not is4(t[0]) and not is4(t[1]))[0]
     v1_44 = hw_space(2, 0, lambda t: is4(t[0]) and is4(t[1]))[0]
     i2_w2 = [(v13_hw, 13), (v11_b[0], 11), (v7_b[0], 7), (v5_b[0], 5), (v3_asym, 3)]
@@ -3090,12 +3100,15 @@ def main() -> None:
     assert diff3_w2_c == i3_ch_c and dim_i2_quad_c == 877 and dim_i3_new_c == 35
     assert diff3_w2_c44 == i3_ch_c44 and dim_i2_quad_c44 == 859 and dim_i3_new_c44 == 53
 
-    # Verify affirmative single-irrep rescues W_2 in {[9], [15], [17]} for BOTH h_3 and c_3 (Figure 4b)
+    # Verify W_2 in {[9], [11], [15], [17]} without a degree-3 deficit for BOTH h_3 and c_3 (Figure 4b)
     w2_affirm_h = {}
     w2_affirm_c = {}
-    for w_aff in (9, 15, 17):
-        extra_hw = hw_space(2, w_aff - 1, lambda t: is4(t[0]) and is4(t[1]))[0]
-        hg_aff = [(v13_hw, 13), (v11_b[0], 11), (v7_b[0], 7), (v5_b[0], 5), (extra_hw, w_aff)]
+    for w_aff in (9, 11, 15, 17):
+        if w_aff == 11:
+            hg_aff = [(v13_hw, 13), (v11_b[0], 11), (v11_b[1], 11), (v7_b[1], 7), (v5_b[1], 5)]
+        else:
+            extra_hw = hw_space(2, w_aff - 1, lambda t: is4(t[0]) and is4(t[1]))[0]
+            hg_aff = [(v13_hw, 13), (v11_b[0], 11), (v7_b[0], 7), (v5_b[0], 5), (extra_hw, w_aff)]
         qh_aff, rkh_aff = eval_deg3_quot(hg_aff, w_aff)
         qc_aff, rkc_aff = eval_deg3_quot(hg_aff + [(v1_11, 1)], w_aff)
         assert all(qh_aff[d_a] >= h_ser[3].get(d_a, 0) for d_a in qh_aff)
@@ -3103,9 +3116,9 @@ def main() -> None:
         w2_affirm_h[w_aff] = rkh_aff
         w2_affirm_c[w_aff] = rkc_aff
     e.check(
-        'thm5_w2_affirmative_9_15_17',
-        w2_affirm_h == {9: 907, 15: 1009, 17: 1046}
-        and w2_affirm_c == {9: 931, 15: 1033, 17: 1070}
+        'thm5_w2_affirmative_9_11_15_17',
+        w2_affirm_h == {9: 907, 11: 1079, 15: 1009, 17: 1046}
+        and w2_affirm_c == {9: 931, 11: 1091, 15: 1033, 17: 1070}
         and dim_i2_quad_c44 == 859
         and dim_i3_new_c44 == 53,
     )
@@ -3173,6 +3186,9 @@ def main() -> None:
     e.emit('dim_i2_quad_c44', dim_i2_quad_c44, note='Quadratic consequence dim <I_2>_3 for c_3 with [1]_44')
     e.emit('dim_i3_new_c44', dim_i3_new_c44, note='New cubic generator module dim I_3^new(c_3) with [1]_44')
     e.emit('w2_rescue_9_h', w2_affirm_h[9], note='Quadratic consequence dim for W_2=[9] rescue on h_3')
+    e.emit('mult_v3_15', mult_v3_15, note='Copies of [15] in V_1^(x)3')
+    e.emit('w2_rescue_11_h', w2_affirm_h[11], note='Quadratic consequence dim for W_2=[11] on h_3')
+    e.emit('w2_rescue_11_c', w2_affirm_c[11], note='Quadratic consequence dim for W_2=[11] on c_3')
     e.emit('w2_rescue_15_h', w2_affirm_h[15], note='Quadratic consequence dim for W_2=[15] rescue on h_3')
     e.emit('w2_rescue_17_h', w2_affirm_h[17], note='Quadratic consequence dim for W_2=[17] rescue on h_3')
     e.emit('w2_rescue_9_c', w2_affirm_c[9], note='Quadratic consequence dim for W_2=[9] rescue on c_3')

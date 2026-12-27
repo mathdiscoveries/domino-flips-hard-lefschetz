@@ -119,7 +119,7 @@ def draw_panel_a(ax):
 
 
 def draw_panel_b(ax):
-    """Panel (b): L(4,4) 4-cube obstruction + 2026 4-tier sl_2 separator."""
+    """Panel (b): L(4,4) 4-cube obstruction + our 4-tier sl_2 classification."""
     ax.set_xlim(0.0, 1.0)
     ax.set_ylim(0.0, 1.0)
     ax.axis('off')
@@ -209,8 +209,8 @@ def draw_panel_b(ax):
     ax.add_patch(hier)
     ax.text(
         0.50, 0.208,
-        r'$4$-Tier $\mathfrak{sl}_2$ Hierarchy (Harman et al., Oct 2026): '
-        r'$L(4,4)$ as Exact Separator',
+        r'Our $4$-Tier $\mathfrak{sl}_2$ Classification & '
+        r'$L(4,4)$ Domino Separation',
         fontsize=7.6, fontweight='bold', color='#14532D',
         ha='center', va='top', zorder=3,
     )
@@ -218,12 +218,12 @@ def draw_panel_b(ax):
         r'1. Weak $\mathfrak{sl}_2$ (non-cover $F$): '
         r'$L(4,4)$ YES via $U_{\mathrm{dip}}/U_{\mathrm{tc}}$; '
         r'plain $U$ & all $U_a$ NO' '\n'
-        r'2. Strong $\mathfrak{sl}_2$ ($\pi_e \geq 0$, zeros allowed): '
-        r'$L(4,4)$ YES via $6$-chain SCD (Harman et al., 2026, Prop. 2.2)' '\n'
+        r'2. Nonneg. strong ($\pi_e \geq 0$; strong action & SCD Prop. 2.2, Harman et al. 2026): '
+        r'$L(4,4)$ YES' '\n'
         r'3. Full-support positive ($\pi_e > 0$): '
         r'$L(3,4)$ YES ($\{2,5,6\}$, Prop 6); $L(4,4)$ NO (Thm 5)' '\n'
         r'4. Arbitrary $[E,F]=H$: '
-        r'half-column $J(P_k^{(2)})$ NO ($\mathrm{Tr}(H)=+2$, Thm 11)'
+        r'half-column $J(P_k^{(2)})$ NO ($\mathrm{Tr}(H)=+2$, Thm 11, $2 \neq 0$)'
     )
     ax.text(0.055, 0.168, tiers, fontsize=6.85, color='#1A1A1A',
             linespacing=1.32, ha='left', va='top', zorder=3)
@@ -245,7 +245,7 @@ def make_figure(out_png, out_txt):
         'Figure 2: sl2_hierarchy_and_4cube.png (Draft 3)',
         'Resolution: 300 DPI (3660 x 1740 px), 2-panel side-by-side',
         'Panel (a): L(3,4) Hasse diagram (11 ideals, 14 cover edges, ranks 0..6), Thm 1 killing diamond, Prop 6 {2,5,6} witness',
-        'Panel (b): L(4,4) middle-rank 4-cube K0+2^C (N=10, r=5, 2r-N=0), Thm 5 & Cor 3 obstructions, 4-tier Harman et al. (2026) separator.',
+        'Panel (b): L(4,4) middle-rank 4-cube K0+2^C (N=10, r=5, 2r-N=0), Thm 5 & Cor 3 obstructions, our 4-tier sl_2 classification & L(4,4) separation (using Harman et al. 2026 Def. 1.1 / Prop. 2.2).',
     ]) + '\n'
     out_txt.write_text(receipt, encoding='utf-8')
 

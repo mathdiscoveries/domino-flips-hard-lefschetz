@@ -6,7 +6,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 | --- | --- | --- | --- |
 | `paper/compute.py` | Hermetic exact zero-float verifier for domino-flips-hard-lefschetz (Draft 4). | Sections 1, 2, 3, 4, 7 | 16 s |
 | `paper/figures/make_hero_domino_lefschetz.py` | Page-1 Panoramic Hero Graphic for domino-lefschetz Draft 3 (1:1 print scale, 300 DPI). | not named in the text | 2 s |
-| `paper/figures/make_operator_frontier_and_scds.py` | Figure 4: Certified 28-Board Frontier & Minimal Degree-(1,2) Rescue (Draft 4). | not named in the text | 2 s |
+| `paper/figures/make_operator_frontier_and_scds.py` | Figure 4: Certified 28-Board Frontier & Minimal Degree-(1,2) Rescue (Draft 4). | not named in the text | 1 s |
 | `paper/figures/make_sl2_hierarchy_and_4cube.py` | Figure 2: L(3,4) sl_2 Witness & L(4,4) 4-Cube / Hierarchy Obstruction (Draft 3). | not named in the text | 2 s |
 | `paper/figures/make_width3_unimodality_and_parity.py` | Figure 3: Width-3 Unimodality Wave (DiffBInv), Half-Col Defect & Parity (Draft 3). | not named in the text | 2 s |
 | `paper/inputs/modp_env.c` | It has no description | Sections 1, 4, 7 | not run for this page |
@@ -28,11 +28,11 @@ Go to the folder of a program and start it there with `python3`. The programs wi
 They need Python 3 and matplotlib.
 The programs in C need a C compiler.
 
-These files belong to the edition 2026-12-26-v7 of the paper.
+These files belong to the edition 2026-12-27-v8 of the paper.
 
 ## Checksums
 
 `SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `d589c37b3907d3a29d3d524ef8eb33bbe341debd323e86e2a058f36585751c37`; of this copy: `7e95a0c881934dec953d4c5dec8d3da770a0b9fbbcae07e74236acca17370e75`.
+- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `462de467e0a33308bcc4392ebd62a6c324440cb6506cb8b3b6d56b4ad8a18369`; of this copy: `376d94f062783e885f7cc778169e1209acbe7d2340b3b01322cb5da170621f5f`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.
