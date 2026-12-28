@@ -157,8 +157,9 @@ Conjectures A–D, excluded from proved denominators).
      outside Lean in the companion materials (no pure-kernel Lean checker or benchmark for these
      partitions is pinned in this package).
   3. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
-     2-bit state-parenthesization rules on `U_3`, and `0/698` subset-intersected / `720` ambient
-     Greene–Kleitman linear extensions on `P_{3, 6}`) are reported as external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record.
+     2-bit state-parenthesization rules on `U_3`, `0/698` Greene–Kleitman linear extensions on
+     `P_{3, 6}`, and `2/720` per orientation / `4/720` across either orientation of unrestricted
+     permutations on the 6-element poset `P_{3, 4}`) are reported as external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record.
 
 ### 4. Theorem 14 (`thm_transfer_alg`, `outside_lean_class: external_literature_not_in_mathlib`)
 - **Already in pure-kernel Lean 4 (3 compared theorems `C52`–`C54`):**
@@ -202,8 +203,9 @@ Conjectures A–D, excluded from proved denominators).
      Mathlib v4.35.0.
   2. **External computation currently outside Lean (`external_compute_scale`):** The degree-4 rescue
      multiplicity verification for the minimal degree-2 generator extension `W_2 = [3]`
-     (`I_4 ≥ [21]^2`) evaluates exact `ℚ` ranks on `V_1^{⊗4} / ⟨I_2⟩` at weights `20, 22, …, 34`
-     inside the `12^4 = 20,736`-dimensional ambient tensor space; this computation remains
+     (`I_4 ≥ [21]^2`) evaluates exact `ℚ` ranks on `V_1^{⊗4} / ⟨I_2⟩` at weights `20, 22, …, 32`
+     (corresponding to irreps `[21]` through `[33]`, since the largest weight of `V_1^{⊗4}` is
+     `32`) inside the `12^4 = 20,736`-dimensional ambient tensor space; this computation remains
      currently outside Lean in the companion materials (no pure-kernel Lean checker or benchmark
      for this rank computation is pinned in this package).
 
@@ -230,4 +232,4 @@ exact lower-ideal counts `|J(P_{3, 2k})| = 11, 41, …, 29,681` for `k = 2..8`
 (and height-function grids) as planar domino tiling counts relies externally on W. P. Thurston (1990)
 general planar domino-matching graph-to-height correspondence (outside Lean); separately, the
 companion materials report an external 9-board direct graph check (absent from this standalone
-package and not confirmed from this record).
+package and not independently confirmed from this record).
