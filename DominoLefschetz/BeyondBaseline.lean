@@ -12,7 +12,23 @@ public import DominoLefschetz.TheoremD
 public import DominoLefschetz.MarkovWords
 public import Mathlib.LinearAlgebra.Matrix.Trace
 
-import Mathlib.Tactic
+import Mathlib.Algebra.EuclideanDomain.Int
+import Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset
+import Mathlib.Algebra.Polynomial.Coeff
+import Mathlib.Algebra.Polynomial.Eval.Defs
+import Mathlib.Data.Fintype.Powerset
+import Mathlib.Data.ZMod.Defs
+import Mathlib.RingTheory.LocalRing.Basic
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SimpRw
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.Tauto
 
 /-!
 # Beyond-Baseline Strengthening of `DominoLefschetz` (Draft 2)

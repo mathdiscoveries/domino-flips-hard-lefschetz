@@ -25,14 +25,14 @@ These are the programs of the paper, with the files they read and write. The Lea
 ## How to run
 
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib.
+The Python import scan found matplotlib.
 The programs in C need a C compiler.
 
 These files belong to the edition 2026-12-27-v8 of the paper.
 
 ## Checksums
 
-`SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
+`SHA256SUMS` covers the files in this folder and its subfolders except this `README.md` and `SHA256SUMS` itself. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `462de467e0a33308bcc4392ebd62a6c324440cb6506cb8b3b6d56b4ad8a18369`; of this copy: `376d94f062783e885f7cc778169e1209acbe7d2340b3b01322cb5da170621f5f`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.

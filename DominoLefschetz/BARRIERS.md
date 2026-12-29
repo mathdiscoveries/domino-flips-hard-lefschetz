@@ -13,31 +13,34 @@ with `Def. 20` defining graded operators), and lists **1 open conjecture block**
 Conjectures A–D, excluded from proved denominators).
 
 - **Formalized in pure-kernel Lean 4 + Mathlib (`10` of `14` main results = `12` compared
-  declarations, `3` of `3` supporting lemmas = `4` compared declarations, `26` Lean-proved
+  declarations, `3` of `3` supporting lemmas = `4` compared declarations, `35` Lean-proved
   sub-theorems of Propositions 7, 9, and 13 and Theorem 14, and `17` additional structural theorems
-  across Tracks 1, 3, and 4 = `59` compared theorems verified by the pinned local kernel-bound
+  across Tracks 1, 3, and 4 = `68` compared theorems verified by the pinned local kernel-bound
   receipt `DominoLefschetz/receipt.json`, with `Challenge.lean`, `Solution.lean`, and
   `comparator.json` configured for the pending official Palomar Comparator run;
-  `510` declarations explicitly listed for `#print axioms` in `DominoLefschetz/Verify.lean`; `304` Sanity theorems in `DominoLefschetz/Sanity.lean`):**
+  `769` declarations explicitly listed for `#print axioms` in `DominoLefschetz/Verify.lean`; `366` Sanity theorems in `DominoLefschetz/Sanity.lean`):**
   `Thm. 1`, `Cor. 2`, `Cor. 3`, `Thm. 4`, `Thm. 5`, `Prop. 6`, `Thm. 8`, `Thm. 10`, `Thm. 11`,
   `Thm. 12`, `Lem. 18`, `Lem. 21`, `Lem. 22`, the universally quantified finite-grid Thurston
   height-to-ideal order isomorphism (`Prop. 19`, `thurston_poset_bijection`), and the algebraic
   and certificate cores of `Prop. 7(1)–(3)` (including the elementary complex group splitting
   `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t`, the `2,447 × 1,153` `L(3, 6)` degree-1 local Laurent
-  Gordan dual obstruction, and the contrasting `L(4, 4)` 14-term primal certificate), `Prop. 9(1)`,
+  Gordan dual obstruction, the contrasting `L(4, 4)` 14-term primal certificate, and the exponent
+  `t = |J(P)| - 1 - |P| - |Inc(P)|` with its values on `B_3` and six boards), `Prop. 9(1)`,
   `Prop. 13` (universal `0 ≤ p ≤ m` unimodality and intra-fiber SCD classification for the
-  abstract five-slice graded poset model `markovFiberSet m p`; the balanced-chain definition and
-  order isomorphism with actual `MarkovWords` extensions remain in the companion paper), and `Thm. 14(1)–(2)`. `Solution.lean` and the `DominoLefschetz` library use zero `sorry`, zero `native_decide`,
-  and standard axioms `{propext, Quot.sound, Classical.choice}` only (`Challenge.lean` intentionally holds 59 `sorry` specification placeholders).
+  abstract five-slice graded poset model `markovFiberSet m p`, and for the one-step extensions of
+  every balanced symmetric chain of Markov words, which are order-isomorphic to it), and
+  `Thm. 14(1)–(2)` (no quotient of `T(V_1)` by an invariant ideal has the target characters, and the
+  restrictions on added generators `W_2`). `Solution.lean` and the `DominoLefschetz` library use zero `sorry`, zero `native_decide`,
+  and standard axioms `{propext, Quot.sound, Classical.choice}` only (`Challenge.lean` intentionally holds 68 `sorry` specification placeholders).
 - **Remaining partially or non-Lean main results (`4` of `14`, plus `1` open block):** documented
   below with their narrowed residual `outside_lean_class` (`external_literature_not_in_mathlib`
   or `external_compute_scale`) and the specific Mathlib library gaps and external computations
   currently outside Lean.
 
-## Genuine Irreducible Barriers
+## Residual Parts and Their Barriers
 
 ### 1. Proposition 7 (`prop_2torsion_laurent`, `outside_lean_class: external_literature_not_in_mathlib`)
-- **Already in pure-kernel Lean 4 (17 compared theorems `C16`–`C20`, `C40`–`C48`, `C56`–`C58`):**
+- **Already in pure-kernel Lean 4 (19 compared theorems `C16`–`C20`, `C40`–`C48`, `C56`–`C58`, `C67`–`C68`):**
   - `Prop. 7(1)` algebraic core and elementary complex group splitting: general cover-nonvanishing
     (`π I J ≠ 0` on all cover edges) `(S)`-solution squared 3-cube cross-ratio over any integral
     domain (`squareRule_cube3_squared_cross_ratio`, strengthening `cube3_squared_cross_ratio`),
@@ -56,6 +59,10 @@ Conjectures A–D, excluded from proved denominators).
     and an `𝔽₂`-linear complement in `ker(M(S) mod 2)` to establish
     `G ≃* T × (ℤ/2ℤ)^t ≃* (ℂˣ)^d × (ℤ/2ℤ)^t` with `d = |P| + |Inc(P)| = |E| - rk_ℚ(M(S))` and
     `t = rk_ℚ(M(S)) - rk_{𝔽₂}(M(S)) = dim_{𝔽₂} ker(M(S) mod 2) - d`.
+  - `Prop. 7(1)` torsion exponents: for every finite poset the kernel of `M(S) mod 2` has dimension
+    `|J(P)| - 1`, so `t = |J(P)| - 1 - |P| - |Inc(P)|` (`squareRule_torsion_formula`), and `t` is
+    `1` for `J(P) = B_3` and `0, 9, 8, 43, 82, 188` on `3×4, 4×4, 3×6, 4×5, 3×8, 4×6`
+    (`squareRule_torsion_values`).
   - `Prop. 7(2)` complete proofs: existential compared statement on `L(3, 4)` over `ℚ` asserting a
     signed cover-supported `sl_2` triple with nonzero integer cover edge products in
     `{-8, -2, 2, 6, 8, 18}` and at least one negative edge product (`signed_cover_sl2_witness_3x4`,
@@ -100,8 +107,11 @@ Conjectures A–D, excluded from proved denominators).
      `I_{L_S}`, and the coordinate-variable localization/saturation bridge remain outside Lean.
   2. **Separate finite board census (`external_compute_scale`):** The 8-board single-`2s`-cube
      (`s ≤ 3`) exhaustive search across `{3×4, 4×4, 3×6, 3×8, 4×5, 5×4, 4×6, 6×4}` (`2` vs. `0`
-     sign contradictions) and the lower-germ `Q_{\le d}` parameter-count comparison are reported as
-     external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record. (The `2,447 × 1,153` `L(3, 6)` Gordan
+     sign contradictions) and the lower-germ `Q_{\le d}` parameter-count comparison are finite
+     computations outside Lean, made by the paper's script (linked in the last section). It tests every
+     single `2s`-cube with `s ≤ 3` on these eight boards, and it compares the equation and parameter
+     counts for `(m × n, d)` in `{(3×4, 3), (3×6, 2), (4×4, 3), (4×5, 3), (3×8, 2), (4×6, 3), (5×6, 4)}`
+     and for the controls `(4×4, 2)` and `(4×3, 3)`. No compared Lean theorem states either result. (The `2,447 × 1,153` `L(3, 6)` Gordan
      dual certificate and `L(4, 4)` 14-term primal certificate are retired from this barrier and
      now proved unconditionally in pure-kernel Lean 4 as `C57`–`C58`.)
 
@@ -119,6 +129,9 @@ Conjectures A–D, excluded from proved denominators).
     unit join-irreducible weighting `weightedU a` over `ℚ`, together with Hard Lefschetz failure
     of `(opUlin 4 4)^2` on `V_4` and `(opUlin 4 4)^6` on `V_2` on the `4 × 4` board
     (`opUlin_coboundary_identity`).
+  - In the library, outside the compared theorems: the rank `5` over `ℚ` of `U_lin^2` and
+    `U_naive^2` on the `6`-dimensional `V_4` of `L(4, 4)`, with vectors that span the kernels
+    (`rank_linU`, `rank_naiveU_zero` in `DominoLefschetz/DipoleRank.lean`).
 - **Narrowed residual barriers (external computations currently outside Lean):**
   1. The 28-board dual-prime (`10^9+7, 10^9+9` and `10^9+33, 10^9+87`) full-rank frontier
      extends to `3 × 16` (`29,681` tilings, `150,536` cover edges, middle-rank matrices up to
@@ -126,14 +139,16 @@ Conjectures A–D, excluded from proved denominators).
      rank-pair checks). These exact linear-algebraic rank checks remain currently outside Lean in
      the companion materials (no pure-kernel Lean checker or benchmark for these matrix sizes is
      pinned in this package).
-  2. The companion `q`-raising failure verifies `6 × 6` symbolic determinants of `U_4`, `U_5`,
+  2. The numbers of covers on which `U_naive` fails covariance on
+     each tested board are finite computations of the companion paper outside Lean.
+  3. The companion `q`-raising failure verifies `6 × 6` symbolic determinants of `U_4`, `U_5`,
      and `U_4 U_5` in `ℤ[q]` on `L(4, 4)` (`36` tilings total) across all `24` corner orderings
      and `50` random full-`P_{4, 4}` orderings, alongside exact `ℚ` rank checks across `55/55`
      rank pairs on `L(4, 4)` and the plain-failing pairs on `L(4, 6)`; these checks also remain
      currently outside Lean in the companion materials.
 
 ### 3. Proposition 13 (`prop_width3_scd_frontier`, `outside_lean_class: external_compute_scale`)
-- **Already in pure-kernel Lean 4 (1 compared theorem `C59`):**
+- **Already in pure-kernel Lean 4 (3 compared theorems `C59`–`C61`):**
   - Universal `0 ≤ p ≤ m` classification of the abstract five-slice graded poset model
     `markovFiberSet m p ⊂ [-m, m] × [-2, 2]` (`markovFiber_scd_unimodal_iff`):
     for ALL natural numbers `0 ≤ p ≤ m` (including the endpoint cases `p = 0` and `m = p = 0`),
@@ -143,26 +158,28 @@ Conjectures A–D, excluded from proved denominators).
     closed-form partition for `m ≥ 1`, `p ≤ 3`), is rank-unimodal iff `p ≤ 3`, and exhibits the
     exact bimodal rank dip `d_{-(m-1)} = 4`, `d_0 = 3`, `d_{m-1} = 4` whenever `4 ≤ p ≤ m` (in
     particular refuting unimodality and intra-fiber SCDs on `markovFiberSet 4 4`).
-- **Narrowed residual barriers (external model bridge + external computations currently outside Lean):**
-  1. **External balanced-chain-to-five-slice bridge:** Defining the balanced symmetric chain
-     condition `B(m, p)` inside `MarkovWords k` and proving that prefix restriction and symbol
-     appending induce a rank-preserving order isomorphism between the actual one-step extension
-     fiber `π⁻¹(B(m, p)) ⊆ MarkovWords (k + 1)` and the abstract five-slice model
-     `markovFiberSet m p` are proved in the companion paper outside Lean (so `C59` directly
-     certifies the abstract five-slice model rather than actual `MarkovWords` extensions).
-  2. The 15/15 exact symmetric chain decompositions (`14` canonical shapes up to transpose) up to
+  - One-step extensions of a balanced symmetric chain `B(m, p)` of Markov words of any positive
+    length: the letter `-2` can be appended exactly on the `p` lowest ranks and `2` exactly on the
+    `p` highest, and the extension fiber is order-isomorphic to `markovFiberSet m p` with matching
+    centered ranks (`balancedChain_extension_orderIso`). So the fiber itself has symmetric level
+    sizes, an SCD iff `p ≤ 3`, unimodal level sizes iff `p ≤ 3`, and the `4, 3, 4` dip for `p ≥ 4`
+    (`balancedChain_extension_classification`).
+- **Residual parts (external computations currently outside Lean):**
+  1. The 15/15 exact symmetric chain decompositions (`14` canonical shapes up to transpose) up to
      `3 × 16` (`29,681` tilings, `2,577` chains) and `6 × 6` (`6,728` tilings, `571` chains) are
      produced by middle-outward simultaneous Dinic max-flow; encoding and checking these
      chain-partition certificates (up to `29,681` elements and `2,577` chains) remain currently
      outside Lean in the companion materials (no pure-kernel Lean checker or benchmark for these
      partitions is pinned in this package).
-  3. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
+  2. The finite local inductive barrier censuses (`0/4` greedy peelings on `W_3`, `0/6,144`
      2-bit state-parenthesization rules on `U_3`, `0/698` Greene–Kleitman linear extensions on
      `P_{3, 6}`, and `2/720` per orientation / `4/720` across either orientation of unrestricted
-     permutations on the 6-element poset `P_{3, 4}`) are reported as external computations in the companion materials (`https://mathdiscoveries.org/results/domino-flips-hard-lefschetz`), whose scripts are absent from this standalone package and cannot be independently confirmed from this record.
+     permutations on the 6-element poset `P_{3, 4}`) are finite
+     computations outside Lean, made by the paper's script (linked in the last section). Each covers
+     only the poset named with it, whereas `C59`–`C61` are proved in Lean for all `0 ≤ p ≤ m`.
 
-### 4. Theorem 14 (`thm_transfer_alg`, `outside_lean_class: external_literature_not_in_mathlib`)
-- **Already in pure-kernel Lean 4 (3 compared theorems `C52`–`C54`):**
+### 4. Theorem 14 (`thm_transfer_alg`, `outside_lean_class: external_compute_scale`)
+- **Already in pure-kernel Lean 4 (8 compared theorems `C52`–`C54`, `C62`–`C66`):**
   - Exact integer Chevalley `sl_2` matrix identities `(sl2E1, sl2F1, sl2H1)` on `Fin 12`, and proof
     over every commutative ring `K` and parameter tuple that all twelve explicit coordinate tensors
     `transferGen11` satisfy `applyE3 = 0` with support contained in total `v1Weight` `10`
@@ -171,11 +188,7 @@ Conjectures A–D, excluded from proved denominators).
     (`transfer_M5_generators_linearIndependent`): over every characteristic-zero commutative
     integral domain `K`, at every tuple with nonzero coordinate blocks `(a0, a1, a2) ≠ 0`,
     `(b0, b1, b2) ≠ 0`, and `(c0, c1) ≠ 0`, the twelve explicit coordinate tensors `transferGen11`
-    are linearly independent in `Fin 12 × Fin 12 × Fin 12 → K`. In the companion paper's external
-    representation-theoretic argument (outside Lean, see Barrier 1 below), these twelve tensors are
-    identified with highest-weight `[11]` generators of `R_h(a, b, c) ⊗ V_1 + V_1 ⊗ R_h(a, b, c)`,
-    yielding `mult_{[11]}(V_1^{⊗3} / ⟨R_h⟩) ≤ 23 - 12 = 11 < 12` at every point of
-    `ℙ² × ℙ² × ℙ¹`.
+    are linearly independent in `Fin 12 × Fin 12 × Fin 12 → K`.
   - Exact finite `sl2CharMul 36` arithmetic for the degree 0–4 hypothetical target character tables
     `c_0..c_4` and `h_0..h_4` generated by `transferQ1` and `transferQ2`: `sl2CharDim 36` dimensions
     `(1, 12, 107, 888, 7224)` for `c_0..c_4` and `(1, 12, 108, 900, 7332)` for `h_0..h_4`,
@@ -185,29 +198,36 @@ Conjectures A–D, excluded from proved denominators).
     `c_3 = h_3 = (8, 12)`, `sl2CharDim 36 transferSym2V1 = 78` and exact positive excess
     `[15] + [11] + [9] + [7] + 2[3]` of total dimension `48`, and degree-4 entries
     `(1, 3, 3, 5, 13, 18, 22)` at `d = 33, 31, 29, 27, 25, 23, 21`
-    (`transfer_character_dimensions_and_deficits`). These tables represent hypothetical target
-    characters; the external argument below distinguishes identifying `transferGen11` with
-    relation-space generators from the resulting non-realizability obstruction against `h_3`
-    for the `R_h` quotient.
-- **Narrowed residual barriers (Mathlib + external computations currently outside Lean):**
-  1. **External literature / Mathlib barrier (`external_literature_not_in_mathlib`):** In the
-     companion paper's external argument, Weyl's complete reducibility theorem, highest-weight
-     classification, and Clebsch–Gordan isotypic decomposition for finite-dimensional `sl_2(ℂ)`
-     representations are used first to identify the twelve explicit coordinate tensors
-     `transferGen11` with highest-weight `[11]` generators of the degree-3 relation subspace
-     `R_h ⊗ V_1 + V_1 ⊗ R_h` inside `V_1^{⊗3}`, and then to deduce the resulting non-realizability
-     obstruction comparing the `R_h` quadratic quotient `V_1^{⊗3} / ⟨R_h⟩` (whose degree-3 `[11]`
-     multiplicity is at most `23 - 12 = 11`) against the hypothetical target character table `h_3`
-     (which requires multiplicity `12`), alongside the hypothetical target-character comparison for
-     extended quotients. This Lie-algebra representation infrastructure is not available in
-     Mathlib v4.35.0.
-  2. **External computation currently outside Lean (`external_compute_scale`):** The degree-4 rescue
-     multiplicity verification for the minimal degree-2 generator extension `W_2 = [3]`
-     (`I_4 ≥ [21]^2`) evaluates exact `ℚ` ranks on `V_1^{⊗4} / ⟨I_2⟩` at weights `20, 22, …, 32`
-     (corresponding to irreps `[21]` through `[33]`, since the largest weight of `V_1^{⊗4}` is
-     `32`) inside the `12^4 = 20,736`-dimensional ambient tensor space; this computation remains
-     currently outside Lean in the companion materials (no pure-kernel Lean checker or benchmark
-     for this rank computation is pinned in this package).
+    (`transfer_character_dimensions_and_deficits`).
+  - **No quotient by an invariant ideal has the target characters** (`transfer_no_invariant_ideal`): for every
+    two-sided ideal `I` of the free algebra `T(V_1)` over `ℂ` that is closed under the derivations
+    extending `E` and `F`, the quotient does not have the characters `c_1, c_2, c_3` in degrees
+    `1, 2, 3`, nor `h_1, h_2, h_3`. `I` need not be homogeneous, and its relations in degree `≥ 3`
+    are arbitrary. The proof assumes such characters. The one of degree `2` gives highest-weight
+    vectors of weights `12, 10, 6, 4` in `I`. Both placements of them in degree `3` give at least `12`
+    independent highest-weight vectors of weight `10` in `I`, where the character of degree `3` allows
+    only `11`. It uses a
+    direct argument (raising maps onto every weight space of positive weight) in place of complete reducibility.
+  - **Restrictions on added generators `W_2` in degree `2`**, for a finite-dimensional
+    `sl_2(ℂ)`-module `W_2` given in a basis of weight vectors: the same conclusion for `T(V_1 ⊕ W_2)`
+    when all weights of `W_2` are `≤ 1` (`transfer_low_weight_extension_no_go`), when `dim W_2 ≤ 3`
+    and no basis vector has weight `2` (`transfer_small_extension_no_go`), and, with `W_2` minimal,
+    when all weights are `≤ 6` and weights `2` and `4` are equally frequent, as for `[5]` and `[7]`
+    (`transfer_five_seven_extension_no_go`); and `dim W_2 ≥ 48` if the quotient is commutative with
+    degree-`2` character `c_2` or `h_2` (`transfer_commutative_extension_bound`).
+- **Residual parts (external computations currently outside Lean):**
+  1. The degree-`3` ranks of the explicit relation spaces for which no deficit remains, for
+     `W_2 = [3], [9], [11], [15], [17]`. For `W_2 = [3]` the paper computes that the ideal generated
+     by its quadratic relations has dimension `853` (for `h_3`), and `877` or `859` (for `c_3`, by the
+     choice of the relation `[1]`), in a free space of dimension `1,800`, and that `47`, and `35` or
+     `53`, further cubic relations complete it. So Lean proves that the extensions listed above fail,
+     and not that `W_2 = [3]` succeeds through degree `3`. No pure-kernel Lean checker or benchmark
+     for these ranks is pinned in this package.
+  2. The degree-`4` multiplicities for `W_2 = [3]` (`I_4 ≥ [21]^2`), from exact `ℚ` ranks on
+     `V_1^{⊗4} / ⟨I_2⟩` at weights `20, 22, …, 32` (corresponding to irreps `[21]` through `[33]`,
+     since the largest weight of `V_1^{⊗4}` is `32`) inside the `12^4 = 20,736`-dimensional ambient
+     tensor space. No pure-kernel Lean checker or benchmark for this rank computation is pinned in
+     this package either.
 
 ### 5. Conjecture 15 (`conj_open`, `open`)
 - Explicitly unsettled Conjectures A–D: (A) odd-by-even unitary Peck and SCD existence
@@ -230,6 +250,13 @@ correspondence of Hasse covers `I ⋖ J` with single `+4` interior plaquette hei
 exact lower-ideal counts `|J(P_{3, 2k})| = 11, 41, …, 29,681` for `k = 2..8`
 (`domino3_card_values_to_3x16`), matching OEIS A001835. Interpreting these lower-ideal counts
 (and height-function grids) as planar domino tiling counts relies externally on W. P. Thurston (1990)
-general planar domino-matching graph-to-height correspondence (outside Lean); separately, the
-companion materials report an external 9-board direct graph check (absent from this standalone
-package and not independently confirmed from this record).
+general planar domino-matching graph-to-height correspondence (outside Lean). Separately, the
+paper's script enumerates all domino tilings of the nine boards
+`3×4, 4×3, 4×4, 3×6, 6×3, 4×5, 5×4, 3×8, 4×6` and checks that their height functions correspond
+one-to-one to the order ideals of `P_{m, n}`. That is a finite computation outside Lean, whereas
+`thurston_poset_bijection` is proved for all `m, n ≥ 3` with `Even (m * n)`.
+
+## The Paper's Script
+
+The script is in the `paper` folder of the public package:
+`https://github.com/mathdiscoveries/domino-flips-hard-lefschetz/blob/main/paper/compute.py`.

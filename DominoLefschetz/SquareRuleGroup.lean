@@ -9,7 +9,16 @@ module
 public import DominoLefschetz.AlgebraicGlue
 public import DominoLefschetz.Statements
 
-import Mathlib.Tactic
+import Mathlib.Analysis.Complex.Polynomial.Basic
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Set
+import Mathlib.Tactic.SplitIfs
 
 set_option autoImplicit false
 

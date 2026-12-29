@@ -9,7 +9,14 @@ module
 public import DominoLefschetz.BeyondBaseline
 public import DominoLefschetz.Statements
 
-import Mathlib.Tactic
+import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import Mathlib.Algebra.EuclideanDomain.Int
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Set
+import Mathlib.Tactic.SimpRw
+import Mathlib.Tactic.SplitIfs
 
 set_option autoImplicit false
 

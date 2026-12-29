@@ -6,16 +6,24 @@ Generated and checked by AI systems.
 -/
 module
 
-public import Mathlib
+public import Mathlib.Algebra.Field.ZMod
+public import Mathlib.Algebra.Polynomial.Basic
+public import Mathlib.Basic.Complex.Basic
+public import Mathlib.Data.Int.Interval
+public import Mathlib.Data.Matrix.Mul
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.LinearAlgebra.Matrix.ToLin
+public import Mathlib.LinearAlgebra.Matrix.Trace
 
 set_option autoImplicit false
 
 /-!
 # Statement-Layer Definitions for `DominoLefschetz`
 
-Verbatim pure term-mode definitions matching `Challenge.lean`, so that
-`DominoLefschetz.MainTheorems` proves every compared theorem under the exact
-same name, type, and transitive kernel definitions.
+Verbatim pure term-mode definitions matching `Challenge.lean`, except those of its section 6d,
+which are in `DominoLefschetz.ExtendedStatements`. `DominoLefschetz.MainTheorems` proves 59 of the
+68 compared theorems and `DominoLefschetz.ExtendedTheorems` the other nine, under the exact same
+names, types, and transitive kernel definitions.
 
 Generated and checked by AI systems.
 -/
@@ -613,8 +621,8 @@ def tensorCG_VR {K : Type} [CommRing K] (terms : List (ℕ × ℕ × ℤ))
 
 /-- Twelve explicit coordinate tensors `transferGen11` in `Fin 12 × Fin 12 × Fin 12 → K`
 (`0..5` via `tensorCG_RV` and `6..11` via `tensorCG_VR` from `relHW13`, `relHW11`, `relHW7`,
-`relHW5`; identifying this family with a quadratic relation subspace tensored with `V_1` on
-either side in a graded algebra quotient is external in the companion paper). -/
+`relHW5`; the proof of `transfer_no_invariant_ideal` finds such a family in the degree-3 part of
+every invariant ideal of `T(V_1)` whose quotient has the target characters in degrees 1 and 2). -/
 def transferGen11 {K : Type} [CommRing K]
     (a0 a1 a2 b0 b1 b2 c0 c1 : K) (g : Fin 12) :
     Fin 12 × Fin 12 × Fin 12 → K :=
@@ -862,10 +870,9 @@ def localLaurentRowEval {P : Type} [Fintype P] [DecidableEq P]
 
 /-- Membership predicate for the abstract five-slice graded poset model `markovFiberSet m p`
 (`0 ≤ p ≤ m`): integer pairs `(r, y) ∈ [-m, m] × [-2, 2]` with `y ≥ -1 - 1_{r < -m + p}` and
-`y ≤ 1 + 1_{r > m - p}`. In the companion paper this five-slice model represents the one-step
-extension fiber `Φ(B(m, p))` of a balanced symmetric chain; the balanced-chain definition and
-rank-preserving order isomorphism from actual `MarkovWords` extensions to this five-slice model
-are proved in the companion paper outside Lean. -/
+`y ≤ 1 + 1_{r > m - p}`. The one-step extension fiber `Φ(B(m, p))` of a balanced
+symmetric chain of Markov words is order-isomorphic to this model, with equal centered ranks
+(`balancedChain_extension_orderIso`). -/
 def IsMarkovFiberElem (m p : ℕ) (x : ℤ × ℤ) : Prop :=
   -(m : ℤ) ≤ x.1 ∧ x.1 ≤ (m : ℤ) ∧
   (if x.1 < -(m : ℤ) + (p : ℤ) then (-2 : ℤ) else -1) ≤ x.2 ∧

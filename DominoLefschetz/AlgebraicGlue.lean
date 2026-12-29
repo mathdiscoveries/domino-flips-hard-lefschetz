@@ -9,7 +9,17 @@ module
 public import DominoLefschetz.BeyondBaseline
 public import DominoLefschetz.Statements
 
-import Mathlib.Tactic
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Data.Int.Star
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Set
+import Mathlib.Tactic.SimpRw
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.Tauto
 
 set_option autoImplicit false
 
@@ -28,32 +38,34 @@ proof components across Tracks 2, 3, and 5:
      ruling out any square matrices `E, F` solving `[E, F] = H`, `[H, E] = 2E`, `[H, F] = -2F`
      for the lattice's fixed centered rank Cartan `H = cartanH` on `L(2a, 2b)` (`2 ≤ a < b`).
 2. **Proposition 7(1) (`squareRule_cube3_squared`, `b3_squareRule_sharpness_ideal`,
-   `squareRuleParam_sound_inj`, `squareRule_sq_factors`, `squareRule_pos_factors`,
+   `idealPhi_sound_and_inj`, `squareRule_sq_factors`, `squareRule_pos_factors`,
    `coverSl2_edgeProd_factors`):**
    - General cover-nonvanishing (`π I J ≠ 0` on every cover edge) `(S)`-solution squared 3-cube
      cross-ratio over any integral domain (without assuming an `sl_2` matrix lift), and `B_3`
      sharpness and non-liftability over any domain with `-1 ≠ 1`.
    - Soundness of `Φ = squareRuleParam` under reciprocity (`r x y * r y x = 1` on incomparable
-     pairs), preservation of cover nonvanishing when in addition `f ≠ 0`, and recovery of `f`
-     everywhere and `r` on all incomparable pairs for nonvanishing `(f₁, r₁)`; universal
+     pairs) over any integral domain, preservation of cover nonvanishing when in addition
+     `f x ≠ 0` for every `x`, and recovery of `f` everywhere and `r` on all incomparable pairs from
+     equal cover weights, if `f₁` is nonzero everywhere and `r₁` on all incomparable pairs; universal
      exponent-2 factorization `π^2 ∈ im(Φ)` for cover-nonvanishing solutions `π` of `(S)` on every
      finite poset over any field; positive isomorphism `Φ_{R_{>0}}`; and universal vanishing of
      2-torsion on full-support cover-supported `sl_2` lifts.
-3. **Proposition 9(1) (`dipole_transpose_swap_ideal`, `opUlin_coboundary_collapse`,
-   `opUsdx_opUsdp_covariant_and_udip_refutation`):**
-   - All-`(m, n)` dipole moment transformation exchanging `D ↔ D̄` under board transpose `τ`.
-   - Exact coboundary collapse `1 + D + D̄ = 1 + x_i (X_tot - x_i) + x_j (Y_tot - x_j) ≥ 1`
-     of `U_lin` to a unit join-irreducible weighting, inheriting `L(4, 4)` Hard Lefschetz
-     failure at `r = 4` and `r = 2`.
-   - Exact all-`(m, n)` transpose covariance of `U_{sd,×}` and `U_{sd,+}` contrasted with an
-     explicit `3 × 4` refutation of `U_dip` transpose covariance.
+3. **Proposition 9(1) (`idealDipole_transpose_swap`, `idealDipole_lin_coboundary`,
+   `idealUdip_not_transpose_covariant_3x4`):**
+   - Dipole moment transformation exchanging `D ↔ D̄` under board transpose `τ`, for all
+     `m, n ≥ 3` with `Even (m * n)`.
+   - The value `1 + D + D̄ = 1 + x_i (X_tot - x_i) + x_j (Y_tot - x_j)` on a cover `I ⋖ I ∪ {x}` of
+     every board. `opUlin_coboundary_identity` in `MainTheorems` uses it to show that `U_lin` is a
+     unit join-irreducible weighting over `ℚ` and inherits the `L(4, 4)` Hard Lefschetz failure at
+     `r = 4` and `r = 2`.
+   - An explicit `3 × 4` refutation of `U_dip` transpose covariance. The transpose covariance of
+     `U_{sd,×}` and `U_{sd,+}` is `opUsdx_opUsdp_transpose_covariant` in `MainTheorems`.
 4. **Theorem 14(1)–(2) (`transfer_sl2_chevalley`, `transfer_gen11_hw_and_weight`,
    `transfer_M5_linearIndependent`, `transfer_character_summary`):**
    - Exact integer Chevalley `sl_2` matrices `(sl2E1, sl2F1, sl2H1)` on `Fin 12`, and proof of
      `applyE3 = 0` and pure total `v1Weight` `10` for all twelve explicit coordinate tensors
-     `transferGen11` (the identification of `transferGen11` with generators of a quadratic
-     relation subspace in a graded algebra quotient is external in the companion paper; see
-     `DominoLefschetz/BARRIERS.md`).
+     `transferGen11` (`TransferIdeal.core` obtains such a family in an ideal from the assumed
+     target characters of the quotient).
    - Chart-free linear independence of the twelve explicit coordinate tensors `transferGen11` in
      `Fin 12 × Fin 12 × Fin 12 → K` at every parameter tuple with nonzero coordinate blocks
      `(a0, a1, a2) ≠ 0`, `(b0, b1, b2) ≠ 0`, and `(c0, c1) ≠ 0` over every characteristic-zero
@@ -61,11 +73,8 @@ proof components across Tracks 2, 3, and 5:
    - Exact finite `sl2CharMul 36` recurrence and arithmetic for the degree 0–4 hypothetical target
      character tables `c0..c4` and `h0..h4`: dimensions `(1, 12, 107, 888, 7224)` and
      `(1, 12, 108, 900, 7332)`, positive excess `48` over `transferSym2V1`, degree-3 `d = 13, 11`
-     entries, and degree-4 entries `(1, 3, 3, 5, 13, 18, 22)` (in the companion paper's external
-     argument, twelve independent highest-weight `[11]` tensors give a lower bound `≥ 12` in the
-     relation space `R_h ⊗ V_1 + V_1 ⊗ R_h`, yielding the degree-3 quotient upper bound
-     `mult_{[11]}(V_1^{⊗3} / ⟨R_h⟩) ≤ 23 - 12 = 11 < 12 = h3(11)` and hence the non-realizability
-     obstruction for the `R_h` quotient).
+     entries, and degree-4 entries `(1, 3, 3, 5, 13, 18, 22)` (the
+     consequence for invariant ideals is proved in `DominoLefschetz.TransferIdeal`).
 
 Pure-kernel Lean 4 + Mathlib only (zero `sorry`, zero `native_decide`, standard axioms only).
 Generated and checked by AI systems.
@@ -1740,6 +1749,35 @@ theorem coverSl2_edgeProd_factors {R : Type*} [Field R]
       coverSl2_cube3_cross_ratio_domain htriple hnz K₀ hC hxC hyC hzC hxy hxz hyz) hnz
   exact ⟨_, _, hf, hr, hfac⟩
 
+/-- The sign pattern on `B_3` needs `-1 ≠ 1` only for its cross-ratio and for the missing lift: it is
+nonzero on covers and satisfies the square rule over every commutative integral domain. -/
+theorem b3_signWeight_squareRule (R : Type*) [CommRing R] [IsDomain R] :
+    let π : OrderIdeal Statement.B3Elem → OrderIdeal Statement.B3Elem → R :=
+      fun _ J => if J.carrier = Finset.univ then -1 else 1
+    (∀ I J : OrderIdeal Statement.B3Elem, Covers I J → π I J ≠ 0) ∧ IdealSquareRule π := by
+  intro π
+  refine ⟨fun I J _ => ?_, ?_⟩
+  · dsimp only [π]
+    split_ifs
+    · exact neg_ne_zero.mpr one_ne_zero
+    · exact one_ne_zero
+  · intro K x y hx hy hxy
+    dsimp only [π]
+    have hnx : (K.ins x hx).carrier ≠ Finset.univ := by
+      intro heq
+      have hyu : y ∈ (K.ins x hx).carrier := heq ▸ mem_univ y
+      rcases mem_insert.mp hyu with rfl | hyK
+      · exact hxy rfl
+      · exact hy.1 hyK
+    have hny : (K.ins y hy).carrier ≠ Finset.univ := by
+      intro heq
+      have hxu : x ∈ (K.ins y hy).carrier := heq ▸ mem_univ x
+      rcases mem_insert.mp hxu with rfl | hxK
+      · exact hxy rfl
+      · exact hx.1 hxK
+    simp only [hnx, hny, ↓reduceIte, mul_one]
+    split_ifs <;> ring
+
 /-- `B_3` sharpness and non-liftability over any integral domain `R` with `-1 ≠ 1`. -/
 theorem b3_squareRule_sharpness_ideal {R : Type*} [CommRing R] [IsDomain R] (h2 : (-1 : R) ≠ 1) :
     let π : OrderIdeal Statement.B3Elem → OrderIdeal Statement.B3Elem → R :=
@@ -1763,27 +1801,7 @@ theorem b3_squareRule_sharpness_ideal {R : Type*} [CommRing R] [IsDomain R] (h2 
     apply h2
     rw [h0, neg_zero]
   have hm1ne : (-1 : R) ≠ 0 := neg_ne_zero.mpr h1ne
-  have hπ_nz : ∀ I J : OrderIdeal Statement.B3Elem, Covers I J → π I J ≠ 0 := by
-    intro I J _
-    dsimp only [π]
-    split_ifs <;> assumption
-  have hπ_sq : IdealSquareRule π := by
-    intro K x y hx hy hxy
-    dsimp only [π]
-    have hnx : (K.ins x hx).carrier ≠ Finset.univ := by
-      intro heq
-      have hyu : y ∈ (K.ins x hx).carrier := heq ▸ mem_univ y
-      rcases mem_insert.mp hyu with rfl | hyK
-      · exact hxy rfl
-      · exact hy.1 hyK
-    have hny : (K.ins y hy).carrier ≠ Finset.univ := by
-      intro heq
-      have hxu : x ∈ (K.ins y hy).carrier := heq ▸ mem_univ x
-      rcases mem_insert.mp hxu with rfl | hxK
-      · exact hxy rfl
-      · exact hx.1 hxK
-    simp only [hnx, hny, ↓reduceIte, mul_one]
-    split_ifs <;> ring
+  obtain ⟨hπ_nz, hπ_sq⟩ := b3_signWeight_squareRule R
   let C : Finset Statement.B3Elem := Finset.univ
   have hC : ∀ w ∈ C, (⊥ : OrderIdeal Statement.B3Elem).addable w := fun w _ =>
     ⟨notMem_bot w, fun z hz => absurd hz (by rintro ⟨rfl, hne⟩; exact hne rfl)⟩
@@ -2696,8 +2714,9 @@ private theorem tensorCG_VR_weight {K : Type} [CommRing K] {u : Fin 12 × Fin 12
       exact ih hrest hp
 
 /-- Over every commutative ring `K` and every parameter tuple, all twelve explicit coordinate
-tensors `transferGen11` satisfy `applyE3 = 0` and pure total `v1Weight` `10` (passage to a
-quadratic relation subspace of a graded algebra quotient is external). -/
+tensors `transferGen11` satisfy `applyE3 = 0` and pure total `v1Weight` `10` (by
+`TransferIdeal.gen11_mem` they lie, for `K = ℂ`, in every invariant ideal that contains the four
+quadratic tensors from which they are formed). -/
 theorem transfer_gen11_hw_and_weight {K : Type} [CommRing K]
     (a0 a1 a2 b0 b1 b2 c0 c1 : K) (g : Fin 12) (p : Fin 12 × Fin 12 × Fin 12) :
     Statement.applyE3 (Statement.transferGen11 a0 a1 a2 b0 b1 b2 c0 c1 g) p = 0 ∧
@@ -3128,8 +3147,8 @@ private theorem eval_rowMatches {K : Type} [CommRing K]
 Over every characteristic-zero commutative integral domain `K` (in particular `ℂ` and `ℚ`), at
 every parameter tuple with nonzero coordinate blocks `(a0, a1, a2) ≠ 0`, `(b0, b1, b2) ≠ 0`, and
 `(c0, c1) ≠ 0`, the twelve explicit coordinate tensors `transferGen11` are linearly independent in
-`Fin 12 × Fin 12 × Fin 12 → K` (passage to a quadratic relation subspace of a graded algebra
-quotient is external in the companion paper; see `DominoLefschetz/BARRIERS.md`). -/
+`Fin 12 × Fin 12 × Fin 12 → K` (by `TransferIdeal.gen11_mem` they lie, for `K = ℂ`, in every
+invariant ideal that contains the four quadratic tensors from which they are formed). -/
 theorem transfer_M5_linearIndependent {K : Type} [CommRing K] [IsDomain K] [CharZero K]
     (a0 a1 a2 b0 b1 b2 c0 c1 : K)
     (ha : a0 ≠ 0 ∨ a1 ≠ 0 ∨ a2 ≠ 0)
@@ -3593,11 +3612,8 @@ private theorem char_deg3_ok :
     Statement.sl2CharDim 36 (fun d => if d = 13 ∨ d = 11 ∨ d = 7 ∨ d = 5 ∨ d = 1 then 1 else 0) = 37 := by
   decide
 
-/-- Degree 0–4 hypothetical target character-table arithmetic for Theorem 14(1)–(2) (in the
-companion paper's external argument, twelve independent highest-weight `[11]` tensors give a lower
-bound `≥ 12` in the relation space `R_h ⊗ V_1 + V_1 ⊗ R_h`, yielding the degree-3 quotient upper
-bound `mult_{[11]}(V_1^{⊗3} / ⟨R_h⟩) ≤ 23 - 12 = 11 < 12 = h3(11)` and hence the non-realizability
-obstruction for the `R_h` quotient). -/
+/-- Degree 0–4 hypothetical target character-table arithmetic for Theorem 14(1)–(2) (the
+consequence for invariant ideals is proved in `DominoLefschetz.TransferIdeal`). -/
 theorem transfer_character_summary :
     ∃ c0 c1 c2 c3 c4 h0 h1 h2 h3 h4 : ℕ → ℤ,
       (∀ d < 36, c0 d = if d = 1 then 1 else 0) ∧

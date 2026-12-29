@@ -18,7 +18,10 @@ public import DominoLefschetz.SquareRuleGroup
 public import DominoLefschetz.LocalLaurent
 public import DominoLefschetz.FiberSCD
 
-import Mathlib.Tactic
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.Tauto
 
 set_option autoImplicit false
 
@@ -26,8 +29,8 @@ set_option autoImplicit false
 # Main Theorems in the Statement Layer (`DominoLefschetz.Statement`)
 
 Bridges the pure term-mode statement definitions of `DominoLefschetz.Statements`
-(`Challenge.lean`) to the audited `DominoLefschetz` proof library and proves all 59
-compared theorems under the exact same names and types as `Challenge.lean`.
+(`Challenge.lean`) to the audited `DominoLefschetz` proof library and proves the 59
+compared theorems of its sections 1–6c under the exact same names and types as `Challenge.lean`.
 
 Generated and checked by AI systems.
 -/
@@ -1056,7 +1059,7 @@ theorem dipoleDBar_eq {m n : ℕ} (I J : Statement.LowerIdeal (Statement.dominoL
 
 end DominoLefschetz.Bridge
 
-/-! ## 6. Proofs of All 59 Compared Theorems in `DominoLefschetz.Statement` -/
+/-! ## 6. Proofs of 59 Compared Theorems in `DominoLefschetz.Statement` -/
 
 namespace DominoLefschetz.Statement
 

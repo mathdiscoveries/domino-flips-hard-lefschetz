@@ -15,7 +15,13 @@ public import DominoLefschetz.GordanCertShard2
 public import DominoLefschetz.GordanCertShard3
 public import DominoLefschetz.GordanCertBridge
 
-import Mathlib.Tactic
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.Tauto
 
 set_option autoImplicit false
 

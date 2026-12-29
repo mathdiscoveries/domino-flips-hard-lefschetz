@@ -10,7 +10,10 @@ public import DominoLefschetz.Defs
 public import Mathlib.Data.Matrix.Diagonal
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
-import Mathlib.Tactic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NoncommRing
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
 
 /-!
 # Lemma B (1-Coboundary Gauge Equivalence) and Theorem A (All-`m, n ≥ 3` Cover-Supported `L` No-Go)

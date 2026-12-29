@@ -9,7 +9,15 @@ module
 public import DominoLefschetz.Defs
 public import DominoLefschetz.TheoremA
 
-import Mathlib.Tactic
+import Mathlib.Algebra.Order.Ring.Rat
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.Tauto
 
 /-!
 # Lemma D1 (Universal 4-Cube Identity), Theorem D (`4 × 4` Strictly Positive `sl_2` No-Go),

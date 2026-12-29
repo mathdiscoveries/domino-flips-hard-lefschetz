@@ -60,7 +60,16 @@
     "DominoLefschetz.Statement.squareRule_complex_group_decomp",
     "DominoLefschetz.Statement.domino3x6_localLaurent_gordan_nogo",
     "DominoLefschetz.Statement.domino4x4_localLaurent_primal_cert",
-    "DominoLefschetz.Statement.markovFiber_scd_unimodal_iff"
+    "DominoLefschetz.Statement.markovFiber_scd_unimodal_iff",
+    "DominoLefschetz.Statement.balancedChain_extension_orderIso",
+    "DominoLefschetz.Statement.balancedChain_extension_classification",
+    "DominoLefschetz.Statement.transfer_no_invariant_ideal",
+    "DominoLefschetz.Statement.transfer_low_weight_extension_no_go",
+    "DominoLefschetz.Statement.transfer_small_extension_no_go",
+    "DominoLefschetz.Statement.transfer_five_seven_extension_no_go",
+    "DominoLefschetz.Statement.transfer_commutative_extension_bound",
+    "DominoLefschetz.Statement.squareRule_torsion_formula",
+    "DominoLefschetz.Statement.squareRule_torsion_values"
   ],
   "definition_names": [],
   "permitted_axioms": [

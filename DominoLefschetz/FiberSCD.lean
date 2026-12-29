@@ -8,7 +8,12 @@ module
 
 public import DominoLefschetz.Statements
 
-import Mathlib.Tactic
+import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
+import Mathlib.Data.Int.Interval
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
 
 set_option autoImplicit false
 
@@ -19,10 +24,8 @@ Proves Proposition 13's universal intra-fiber symmetric chain decomposition and 
 classification for ALL natural numbers `0 ≤ p ≤ m` (including the endpoint cases `p = 0` and
 `m = p = 0`) on the abstract five-slice graded poset model `markovFiberSet m p ⊂ [-m, m] × [-2, 2]`
 unconditionally in pure-kernel Lean 4 + Mathlib (zero `sorry`, zero `native_decide`, standard
-axioms only). In the companion paper this five-slice model represents the one-step extension fiber
-`Φ(B(m, p))` of a balanced symmetric chain; defining the balanced-chain condition inside
-`MarkovWords k` and proving the rank-preserving order isomorphism between actual `MarkovWords`
-extensions and `markovFiberSet m p` are proved in the companion paper outside Lean:
+axioms only). The one-step extension fiber `Φ(B(m, p))` of a balanced symmetric chain of Markov
+words is identified with this model in `DominoLefschetz.ExtensionFiber`. This module proves:
 
 1. Exact 5-term rank-level identity `markovFiberLevelCard_eq_five` and unconditional rank symmetry
    `d_{-s} = d_s` (`markovFiberLevelCard_neg`).
@@ -760,9 +763,9 @@ theorem markovFiber_exists_scd_of_le_three {m p : ℕ} (hpm : p ≤ m) (hp3 : p 
 /-- **Proposition 13 (Universal `0 ≤ p ≤ m` Abstract Five-Slice Fiber Model `markovFiberSet m p` Classification):**
 for all natural numbers `0 ≤ p ≤ m`, the abstract five-slice graded poset model `markovFiberSet m p`
 has symmetric ranks, admits an intra-fiber SCD iff `p ≤ 3`, is rank-unimodal iff `p ≤ 3`, and
-exhibits the exact bimodal dip `d_{±(m-1)} = 4 > 3 = d_0` whenever `4 ≤ p ≤ m`. (The companion
-paper's balanced-chain definition and rank-preserving order isomorphism identifying actual one-step
-`MarkovWords` extensions with `markovFiberSet m p` remain outside Lean.) -/
+exhibits the exact bimodal dip `d_{±(m-1)} = 4 > 3 = d_0` whenever `4 ≤ p ≤ m`.
+(`DominoLefschetz.ExtensionFiber` carries this over to the one-step extensions of a balanced chain
+of Markov words.) -/
 theorem markovFiber_scd_unimodal_iff_proof {m p : ℕ} (hpm : p ≤ m) :
     (∀ s : ℤ, markovFiberLevelCard m p (-s) = markovFiberLevelCard m p s) ∧
     ((∃ S : Finset (Finset (ℤ × ℤ)), IsMarkovFiberSCD m p S) ↔ p ≤ 3) ∧

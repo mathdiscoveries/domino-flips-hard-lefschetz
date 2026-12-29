@@ -6,6 +6,9 @@ Generated and checked by AI systems.
 -/
 module
 
+public import Mathlib.Algebra.Field.Rat
+public import Mathlib.Algebra.Order.Field.Basic
+public import Mathlib.Algebra.Order.Ring.Rat
 public import Mathlib.Data.Finset.Card
 public import Mathlib.Data.Finset.Lattice.Fold
 public import Mathlib.Data.Finset.Powerset
@@ -13,13 +16,12 @@ public import Mathlib.Data.Fintype.Basic
 public import Mathlib.Data.Fintype.Card
 public import Mathlib.Data.Matrix.Basic
 public import Mathlib.Data.Matrix.Mul
-public import Mathlib.Algebra.Field.Rat
-public import Mathlib.Algebra.Order.Ring.Rat
-public import Mathlib.Algebra.Order.Field.Basic
 public import Mathlib.Order.Cover
 public import Mathlib.Order.Hom.Basic
 
-import Mathlib.Tactic
+import Mathlib.Order.Preorder.Finite
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SplitIfs
 
 /-!
 # Foundations of Birkhoff Distributive Lattices and Cover-Supported `sl_2` Operators

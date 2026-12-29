@@ -11,8 +11,8 @@ public import DominoLefschetz
 /-!
 # Palomar Solution: Rectangular Domino Flip Lattices (Width `≥ 3`)
 
-Re-exports all 59 proved theorems of `DominoLefschetz` (`DominoLefschetz.MainTheorems`)
-matching `Challenge.lean` (`comparator.json`). Pure-kernel Lean 4 + Mathlib, zero `sorry`,
+Re-exports all 68 proved theorems of `DominoLefschetz` (`DominoLefschetz.MainTheorems` and
+`DominoLefschetz.ExtendedTheorems`) matching `Challenge.lean` (`comparator.json`). Pure-kernel Lean 4 + Mathlib, zero `sorry`,
 zero `native_decide`, standard axioms only (`propext`, `Quot.sound`, `Classical.choice`).
 
 Generated and checked by AI systems.

@@ -8,7 +8,17 @@ module
 
 public import DominoLefschetz
 
-import Mathlib.Tactic
+import Mathlib.Algebra.BigOperators.Fin
+import Mathlib.Data.Int.Interval
+import Mathlib.LinearAlgebra.Dimension.Localization
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.SimpRw
+import Mathlib.Tactic.SplitIfs
+import Mathlib.Tactic.Tauto
 
 set_option autoImplicit false
 
@@ -19,7 +29,7 @@ Provides:
 1. Affirmative and negative (mutant) tests exercising `def`, `abbrev`, and `structure` symbols in
    `Challenge.lean` (`DominoLefschetz.Statement`), naming each tested symbol in the theorem
    conclusion.
-2. Concrete hypothesis-satisfiability witnesses and binder-inhabitation checks (`∃ b₁, …, ∃ bₙ, True`) for all 50 binder-bearing compared
+2. Concrete hypothesis-satisfiability witnesses and binder-inhabitation checks (`∃ b₁, …, ∃ bₙ, True`) for all 58 binder-bearing compared
    theorems in `Challenge.lean`.
 
 Named theorems only (no `example`), zero `sorry`, zero `native_decide`, standard axioms only.
@@ -386,7 +396,7 @@ theorem exists_min_domino34 : ∃ u : DominoElem 3 4, IsPosetMin (dominoLe 3 4) 
   intro z hz
   exact hz.not_ge (hu' (Finset.mem_univ z) hz.le)
 
-/-! ## 2. Definition Tests (Specification Definitions; Pinned Receipt Records 125 Affirmative and 116 Negative Tests across Challenge.lean's 121 Public Definitions/Abbreviations/Structures plus 15 Instances) -/
+/-! ## 2. Definition Tests (Specification Definitions; Pinned Receipt Records 154 Affirmative and 141 Negative Tests across Challenge.lean's 146 Public Definitions/Abbreviations/Structures plus 15 Instances) -/
 
 theorem strictRel_pos : StrictRel (· ≤ · : ℕ → ℕ → Prop) 0 1 :=
   ⟨Nat.zero_le 1, by omega⟩
@@ -1558,7 +1568,290 @@ theorem isMarkovFiberSCD_neg :
   obtain ⟨C, hC, _⟩ := h.2.2 (0, 0) markovFiberSet_pos
   exact Finset.notMem_empty C hC
 
-/-! ## 3. Hypothesis-Satisfiability Witnesses and Binder-Inhabitation Checks for All 50 Binder-Bearing Compared Theorems -/
+/-! ### 2d. Section 6d Sanity Tests (Balanced Chains, Torsion Exponents, Invariant Ideals) -/
+
+theorem validMarkov1 (t : Fin 5) (h1 : 1 ≤ t.1) (h2 : t.1 ≤ 3) :
+    IsValidMarkovWord (fun _ : Fin 1 => t) := by
+  revert t
+  unfold IsValidMarkovWord markovLetter
+  decide
+
+def markovOne1 : MarkovWord 1 := ⟨fun _ => 3, validMarkov1 3 (by decide) (by decide)⟩
+
+/-- All three words of length one. -/
+def chain1 : Finset (MarkovWord 1) :=
+  {⟨fun _ => 1, validMarkov1 1 (by decide) (by decide)⟩,
+    ⟨fun _ => 2, validMarkov1 2 (by decide) (by decide)⟩, markovOne1}
+
+theorem markovCentered_pos : markovCentered markovOne2 = 2 := by
+  simp [markovCentered, markovOne2, markovLetter]
+
+theorem markovCentered_neg : markovCentered markovOne2 ≠ markovCentered markovZero2 := by
+  simp [markovCentered, markovOne2, markovZero2, markovLetter]
+
+theorem markovInit_pos : markovInit markovOne2 = markovOne1 := rfl
+
+theorem markovInit_neg : markovInit markovZero2 ≠ markovOne1 := fun h =>
+  absurd (congrFun (congrArg Subtype.val h) 0) (by decide)
+
+theorem markovLast_pos : markovLast markovOne2 = 1 := by
+  simp [markovLast, markovOne2, markovLetter]
+
+theorem markovLast_neg : markovLast markovZero2 ≠ 1 := by
+  simp [markovLast, markovZero2, markovLetter]
+
+theorem isBalancedChain_pos : IsBalancedChain 1 1 chain1 := by
+  refine ⟨le_rfl, ?_, ?_, ?_, ?_⟩
+  · simp [chain1, markovOne1, markovLe, markovLetter]
+  · simp [chain1, markovOne1, markovCentered, markovLetter]
+  · intro r h1 h2
+    have : r = -1 ∨ r = 0 ∨ r = 1 := by push_cast at h1 h2; omega
+    rcases this with rfl | rfl | rfl <;> simp [chain1, markovOne1, markovCentered, markovLetter]
+  · simp [chain1, markovOne1, markovCentered, markovLetter, markovLast]
+
+theorem isBalancedChain_neg : ¬ IsBalancedChain 1 0 chain1 := fun h => by
+  have h2 := (h.2.2.2.2 markovOne1 (by simp [chain1])).2.1
+  simp [markovOne1, markovCentered, markovLetter, markovLast] at h2
+
+theorem inExtensionFiber_pos : InExtensionFiber chain1 markovOne2 := by
+  change markovInit markovOne2 ∈ chain1
+  rw [markovInit_pos]
+  simp [chain1]
+
+theorem inExtensionFiber_neg : ¬ InExtensionFiber (∅ : Finset (MarkovWord 1)) markovOne2 :=
+  Finset.notMem_empty _
+
+theorem extensionLevelCard_pos : extensionLevelCard chain1 0 = 3 := by
+  rw [ExtensionFiber.levelCard_eq isBalancedChain_pos]
+  decide +kernel
+
+theorem extensionLevelCard_neg : extensionLevelCard chain1 2 ≠ extensionLevelCard chain1 0 := by
+  rw [ExtensionFiber.levelCard_eq isBalancedChain_pos,
+    ExtensionFiber.levelCard_eq isBalancedChain_pos]
+  decide +kernel
+
+theorem isExtensionUnimodal_pos : IsExtensionUnimodal chain1 :=
+  (balancedChain_extension_classification isBalancedChain_pos).2.2.1.2 (by norm_num)
+
+instance instDecidableIsValidMarkovWord {k : ℕ} (w : Fin k → Fin 5) :
+    Decidable (IsValidMarkovWord w) := by
+  unfold IsValidMarkovWord
+  infer_instance
+
+/-- The two extreme words of length two. -/
+def farPair : Finset (MarkovWord 2) :=
+  Finset.univ.filter fun w => markovCentered w = -3 ∨ markovCentered w = 3
+
+theorem isExtensionUnimodal_neg : ¬ IsExtensionUnimodal farPair := by
+  rintro ⟨s, h1, h2⟩
+  have e (s : ℤ) : extensionLevelCard farPair s = (Finset.univ.filter fun v : MarkovWord 3 =>
+      markovInit v ∈ farPair ∧ markovCentered v = s).card := by
+    unfold extensionLevelCard InExtensionFiber
+    rw [Nat.card_eq_fintype_card, Fintype.card_subtype]
+  have a : extensionLevelCard farPair (-3) = 1 := by rw [e]; decide +kernel
+  have b : extensionLevelCard farPair 0 = 0 := by rw [e]; decide +kernel
+  have c : extensionLevelCard farPair 3 = 1 := by rw [e]; decide +kernel
+  rcases le_total 0 s with h | h
+  · have := h1 (-3) 0 (by norm_num) h; omega
+  · have := h2 0 3 h (by norm_num); omega
+
+theorem isExtensionSymChain_pos : ∃ C, IsExtensionSymChain chain1 C := by
+  obtain ⟨S, hS⟩ :=
+    (balancedChain_extension_classification isBalancedChain_pos).2.1.2 (by norm_num)
+  obtain ⟨C, hC, -⟩ := hS.2.2 markovOne2 inExtensionFiber_pos
+  exact ⟨C, hS.1 C hC⟩
+
+theorem isExtensionSymChain_neg : ¬ IsExtensionSymChain chain1 ∅ := fun h =>
+  Finset.not_nonempty_empty h.1
+
+theorem isExtensionSCD_pos : ∃ S, IsExtensionSCD chain1 S :=
+  (balancedChain_extension_classification isBalancedChain_pos).2.1.2 (by norm_num)
+
+theorem isExtensionSCD_neg : ¬ IsExtensionSCD chain1 ∅ := fun h => by
+  obtain ⟨C, hC, -⟩ := h.2.2 markovOne2 inExtensionFiber_pos
+  exact Finset.notMem_empty C hC
+
+theorem hasSquareRuleRanks_pos : HasSquareRuleRanks B3Elem 6 5 6 1 :=
+  squareRule_torsion_values.1
+
+theorem hasSquareRuleRanks_neg : ¬ HasSquareRuleRanks B3Elem 6 6 6 0 := fun h => by
+  have h1 := h.2.1.symm.trans hasSquareRuleRanks_pos.2.1
+  omega
+
+theorem dominoOrder_pos (h) (x y : DominoElem 3 4) :
+    (dominoOrder 3 4 h).le x y ↔ dominoLe 3 4 x y := Iff.rfl
+
+theorem dominoOrder_neg (h) (x : DominoElem 3 4) : ¬ (dominoOrder 3 4 h).lt x x :=
+  fun hx => hx.2 hx.1
+
+theorem hasDominoRanks_pos : HasDominoRanks 3 4 4 4 10 0 :=
+  squareRule_torsion_values.2.1
+
+theorem hasDominoRanks_neg : ¬ HasDominoRanks 3 4 4 3 10 1 := by
+  rintro ⟨h, h1⟩
+  obtain ⟨h', h2⟩ := hasDominoRanks_pos
+  have h3 := h1.2.1.symm.trans h2.2.1
+  omega
+
+theorem letterDegree_pos : letterDegree (.inl 0 : Fin 12 ⊕ Fin 5) = 1 := rfl
+
+theorem letterDegree_neg : letterDegree (.inr 0 : Fin 12 ⊕ Fin 5) ≠ 1 := by decide
+
+/-- Weights `4, 2, 0, -2, -4` of `[5]`. -/
+def wt5 (i : Fin 5) : ℤ := 4 - 2 * (i.1 : ℤ)
+
+/-- Raising matrix of `[5]`. -/
+def E5 : Matrix (Fin 5) (Fin 5) ℂ :=
+  !![0, 4, 0, 0, 0; 0, 0, 3, 0, 0; 0, 0, 0, 2, 0; 0, 0, 0, 0, 1; 0, 0, 0, 0, 0]
+
+/-- Lowering matrix of `[5]`. -/
+def F5 : Matrix (Fin 5) (Fin 5) ℂ :=
+  !![0, 0, 0, 0, 0; 1, 0, 0, 0, 0; 0, 2, 0, 0, 0; 0, 0, 3, 0, 0; 0, 0, 0, 4, 0]
+
+theorem letterWeight_pos : letterWeight wt5 (.inr 1) = 2 := by decide
+
+theorem letterWeight_neg : letterWeight wt5 (.inl 0) ≠ letterWeight wt5 (.inr 0) := by decide
+
+theorem isSl2WeightModule_pos : IsSl2WeightModule E5 F5 wt5 := by
+  refine ⟨?_, ?_, ?_⟩
+  · ext i j
+    fin_cases i <;> fin_cases j <;>
+      simp [E5, F5, wt5] <;> norm_num
+  · intro i j
+    fin_cases i <;> fin_cases j <;> simp [E5, wt5]
+  · intro i j
+    fin_cases i <;> fin_cases j <;> simp [F5, wt5]
+
+theorem isSl2WeightModule_neg :
+    ¬ IsSl2WeightModule (0 : Matrix (Fin 1) (Fin 1) ℂ) 0 (fun _ => 1) := fun h => by
+  have h1 := congrFun (congrFun h.1 0) 0
+  simp at h1
+
+/-- The trivial module `[1]`. -/
+theorem trivialModule : IsSl2WeightModule (0 : Matrix (Fin 1) (Fin 1) ℂ) 0 (fun _ => 0) :=
+  ⟨by ext i j; simp [Matrix.diagonal_apply], fun _ _ h => absurd rfl h, fun _ _ h => absurd rfl h⟩
+
+theorem letterMatrix_pos : letterMatrix sl2E1 E5 (.inr 0) (.inr 1) = 4 := by
+  simp [letterMatrix, E5]
+
+theorem letterMatrix_neg :
+    letterMatrix sl2E1 E5 (.inr 0) (.inr 1) ≠ letterMatrix sl2E1 E5 (.inl 0) (.inr 1) := by
+  rw [letterMatrix_pos]
+  simp [letterMatrix]
+
+theorem freeDerivation_pos : freeDerivation (1 : Matrix (Fin 1) (Fin 1) ℂ) (FreeAlgebra.ι ℂ 0) =
+    FreeAlgebra.ι ℂ 0 := by
+  rw [← TransferIdeal.derL_apply, TransferIdeal.derL_ι]
+  simp
+
+theorem freeDerivation_neg :
+    freeDerivation (1 : Matrix (Fin 1) (Fin 1) ℂ) (FreeAlgebra.ι ℂ 0) ≠ 0 := by
+  rw [freeDerivation_pos]
+  exact FreeAlgebra.ι_ne_zero _
+
+theorem top_invariant {ι : Type} [Fintype ι] (E F : Matrix ι ι ℂ) :
+    IsSl2InvariantIdeal E F (⊤ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ ι))) :=
+  ⟨fun _ _ _ => ⟨trivial, trivial⟩, fun _ _ => ⟨trivial, trivial⟩⟩
+
+theorem bot_invariant {ι : Type} [Fintype ι] (E F : Matrix ι ι ℂ) :
+    IsSl2InvariantIdeal E F (⊥ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ ι))) := by
+  refine ⟨fun a x hx => ?_, fun x hx => ?_⟩ <;> rw [Submodule.mem_bot] at hx <;> subst hx
+  · simp
+  · rw [← TransferIdeal.derL_apply, ← TransferIdeal.derL_apply]
+    simp
+
+theorem isSl2InvariantIdeal_pos :
+    IsSl2InvariantIdeal E5 F5 (⊥ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))) :=
+  bot_invariant E5 F5
+
+theorem isSl2InvariantIdeal_neg :
+    ¬ IsSl2InvariantIdeal E5 F5 (Submodule.span ℂ {(1 : FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))}) :=
+  fun h => by
+    have h1 := (h.1 (FreeAlgebra.ι ℂ (.inl 0)) 1 (Submodule.mem_span_singleton_self _)).1
+    rw [mul_one, Submodule.mem_span_singleton] at h1
+    obtain ⟨c, hc⟩ := h1
+    rw [← Algebra.algebraMap_eq_smul_one] at hc
+    exact FreeAlgebra.ι_ne_algebraMap _ c hc.symm
+
+theorem tensorWeightPiece_pos :
+    (FreeAlgebra.ι ℂ (.inl 0) : FreeAlgebra ℂ (Fin 12 ⊕ Fin 5)) ∈ tensorWeightPiece wt5 1 8 :=
+  Submodule.subset_span ⟨[.inl 0], by decide, by decide, by simp⟩
+
+theorem tensorWeightPiece_neg :
+    (1 : FreeAlgebra ℂ (Fin 12 ⊕ Fin 5)) ∉ tensorWeightPiece wt5 1 8 := fun h => by
+  let φ : FreeAlgebra ℂ (Fin 12 ⊕ Fin 5) →ₐ[ℂ] ℂ := FreeAlgebra.lift ℂ fun _ => 0
+  have hle : tensorWeightPiece wt5 1 8 ≤ LinearMap.ker φ.toLinearMap := by
+    refine Submodule.span_le.2 ?_
+    rintro _ ⟨w, hw, -, rfl⟩
+    rcases w with _ | ⟨a, w⟩
+    · simp at hw
+    · simp [φ]
+  have h1 : φ 1 = 0 := hle h
+  rw [map_one] at h1
+  exact one_ne_zero h1
+
+theorem isMinimalExtension_pos :
+    IsMinimalExtension (⊥ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))) := by
+  intro w q hq h
+  rw [Submodule.mem_span_range_iff_exists_fun] at hq
+  obtain ⟨u, rfl⟩ := hq
+  have h1 : TransferIdeal.lin (Fin 5) (u, w) = TransferIdeal.lin (Fin 5) 0 := by
+    rw [map_zero, TransferIdeal.lin_apply, TransferIdeal.t2_apply]
+    rw [Submodule.mem_bot, Fintype.sum_prod_type] at h
+    exact h
+  exact congrArg Prod.snd (TransferIdeal.lin_injective h1)
+
+theorem isMinimalExtension_neg :
+    ¬ IsMinimalExtension (⊤ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))) := fun h => by
+  have h1 := congrFun (h (fun _ => 1) 0 (Submodule.zero_mem _) trivial) 0
+  exact one_ne_zero h1
+
+theorem quotientWeightDim_pos (n : ℕ) (μ : ℤ) :
+    quotientWeightDim wt5 (⊤ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))) n μ = 0 := by
+  unfold quotientWeightDim
+  rw [show (⊤ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))).mkQ = 0 from
+    LinearMap.ext fun x => (Submodule.Quotient.mk_eq_zero _).2 trivial, Submodule.map_zero]
+  exact finrank_bot ℂ _
+
+theorem quotientWeightDim_neg :
+    quotientWeightDim wt5 (⊥ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))) 2 4 ≠ 0 := by
+  have := TransferIdeal.finite_piece wt5 2 TransferIdeal.m2 TransferIdeal.m2_range 4
+  unfold quotientWeightDim
+  intro h
+  have h2 : (FreeAlgebra.ι ℂ (.inr 0) : FreeAlgebra ℂ (Fin 12 ⊕ Fin 5)) ∈
+      tensorWeightPiece wt5 2 4 := Submodule.subset_span ⟨[.inr 0], by decide, by decide, by simp⟩
+  have h3 := Submodule.mem_map_of_mem (f := (⊥ : Submodule ℂ _).mkQ) h2
+  rw [Submodule.finrank_eq_zero.1 h, Submodule.mem_bot, Submodule.mkQ_apply,
+    Submodule.Quotient.mk_eq_zero, Submodule.mem_bot] at h3
+  exact FreeAlgebra.ι_ne_zero _ h3
+
+theorem characterWeightDim_pos : characterWeightDim transferV1 0 = 2 := by decide +kernel
+
+theorem characterWeightDim_neg : characterWeightDim transferV1 8 ≠ characterWeightDim transferV1 0 := by
+  decide +kernel
+
+theorem targetSeriesC_pos : targetSeriesC 3 11 = 12 ∧ sl2CharDim 36 (targetSeriesC 3) = 888 := by
+  decide +kernel
+
+theorem targetSeriesC_neg : targetSeriesC 2 13 ≠ 1 := by decide +kernel
+
+theorem targetSeriesH_pos : targetSeriesH 3 11 = 12 ∧ sl2CharDim 36 (targetSeriesH 3) = 900 := by
+  decide +kernel
+
+theorem targetSeriesH_neg : targetSeriesH 2 1 ≠ targetSeriesC 2 1 := by decide +kernel
+
+theorem matchesThroughThree_pos :
+    MatchesThroughThree wt5 (⊤ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))) (fun _ _ => 0) := by
+  intro n _ _ μ
+  rw [quotientWeightDim_pos]
+  simp [characterWeightDim]
+
+theorem matchesThroughThree_neg : ¬ MatchesThroughThree wt5
+    (⊥ : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Fin 5))) targetSeriesC :=
+  (transfer_five_seven_extension_no_go isSl2WeightModule_pos (by decide) (by decide) _
+    isSl2InvariantIdeal_pos isMinimalExtension_pos).1
+
+/-! ## 3. Hypothesis-Satisfiability Witnesses and Binder-Inhabitation Checks for All 58 Binder-Bearing Compared Theorems -/
 
 theorem dominoLe_isPartialOrder_nonvacuous :
     ∃ (_m _n : ℕ), True :=
@@ -1955,5 +2248,55 @@ theorem squareRule_complex_group_decomp_nonvacuous :
 theorem markovFiber_scd_unimodal_iff_nonvacuous :
     ∃ (m p : ℕ) (_hpm : p ≤ m), True :=
   ⟨4, 4, le_rfl, trivial⟩
+
+theorem balancedChain_extension_orderIso_nonvacuous :
+    ∃ (n m p : ℕ) (B : Finset (MarkovWord (n + 1))) (_hB : IsBalancedChain m p B), True :=
+  ⟨0, 1, 1, chain1, isBalancedChain_pos, trivial⟩
+
+theorem balancedChain_extension_classification_nonvacuous :
+    ∃ (n m p : ℕ) (B : Finset (MarkovWord (n + 1))) (_hB : IsBalancedChain m p B), True :=
+  ⟨0, 1, 1, chain1, isBalancedChain_pos, trivial⟩
+
+theorem transfer_no_invariant_ideal_nonvacuous :
+    ∃ (I : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ Empty)))
+      (_hI : IsSl2InvariantIdeal (0 : Matrix Empty Empty ℂ) 0 I), True :=
+  ⟨⊥, bot_invariant 0 0, trivial⟩
+
+theorem transfer_low_weight_extension_no_go_nonvacuous :
+    ∃ (ι : Type) (_iF : Fintype ι) (_iD : DecidableEq ι) (E F : Matrix ι ι ℂ) (wt : ι → ℤ)
+      (_hW : IsSl2WeightModule E F wt) (_hlow : ∀ x, wt x ≤ 1)
+      (I : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ ι))) (_hI : IsSl2InvariantIdeal E F I), True :=
+  ⟨Fin 1, inferInstance, inferInstance, 0, 0, fun _ => 0, trivialModule, fun _ => zero_le_one,
+    ⊥, bot_invariant 0 0, trivial⟩
+
+theorem transfer_small_extension_no_go_nonvacuous :
+    ∃ (ι : Type) (_iF : Fintype ι) (_iD : DecidableEq ι) (E F : Matrix ι ι ℂ) (wt : ι → ℤ)
+      (_hW : IsSl2WeightModule E F wt) (_hcard : Fintype.card ι ≤ 3) (_h2 : ∀ x, wt x ≠ 2)
+      (I : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ ι))) (_hI : IsSl2InvariantIdeal E F I), True :=
+  ⟨Fin 1, inferInstance, inferInstance, 0, 0, fun _ => 0, trivialModule, by decide,
+    fun _ => by norm_num, ⊥, bot_invariant 0 0, trivial⟩
+
+theorem transfer_five_seven_extension_no_go_nonvacuous :
+    ∃ (ι : Type) (_iF : Fintype ι) (_iD : DecidableEq ι) (E F : Matrix ι ι ℂ) (wt : ι → ℤ)
+      (_hW : IsSl2WeightModule E F wt) (_h6 : ∀ x, wt x ≤ 6)
+      (_h24 : (Finset.univ.filter fun x => wt x = 2).card =
+        (Finset.univ.filter fun x => wt x = 4).card)
+      (I : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ ι))) (_hI : IsSl2InvariantIdeal E F I)
+      (_hmin : IsMinimalExtension I), True :=
+  ⟨Fin 5, inferInstance, inferInstance, E5, F5, wt5, isSl2WeightModule_pos, by decide, by decide,
+    ⊥, isSl2InvariantIdeal_pos, isMinimalExtension_pos, trivial⟩
+
+theorem transfer_commutative_extension_bound_nonvacuous :
+    ∃ (ι : Type) (_iF : Fintype ι) (_iD : DecidableEq ι) (E F : Matrix ι ι ℂ) (wt : ι → ℤ)
+      (_hW : IsSl2WeightModule E F wt) (_hcard : Fintype.card ι < 48)
+      (I : Submodule ℂ (FreeAlgebra ℂ (Fin 12 ⊕ ι))) (_hI : IsSl2InvariantIdeal E F I)
+      (_hcomm : ∀ a b : FreeAlgebra ℂ (Fin 12 ⊕ ι), a * b - b * a ∈ I), True :=
+  ⟨Fin 5, inferInstance, inferInstance, E5, F5, wt5, isSl2WeightModule_pos, by decide,
+    ⊤, top_invariant E5 F5, fun _ _ => trivial, trivial⟩
+
+theorem squareRule_torsion_formula_nonvacuous :
+    ∃ (P : Type) (_iPO : PartialOrder P) (_iF : Fintype P) (_iD : DecidableEq P)
+      (_iDR : DecidableRel (· ≤ · : P → P → Prop)), True :=
+  ⟨B3Elem, inferInstance, inferInstance, inferInstance, inferInstance, trivial⟩
 
 end DominoLefschetz.Statement.Sanity
