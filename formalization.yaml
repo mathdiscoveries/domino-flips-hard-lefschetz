@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Rectangular Domino Flip Lattices (Width >= 3): Cover-Supported sl_2 Obstructions, Dipole Operators, and Width-3 Unimodality"
+  name: "Domino Flip Lattices (Width >= 3): sl_2 Obstructions & SCDs"
   description: >-
     On rectangular domino flip lattices L(m, n) = J(P_{m, n}) (m, n >= 3, mn even), this Lean 4 formalization proves 10 of 14 main results (12 of 68 compared theorems), 3 supporting lemmas, 35 sub-theorems of Propositions 7, 9, 13 and Theorem 14, and 17 structural theorems. Over Q, it excludes Hasse lowering partners for U, down-cover partners for unit U_a, and plaquette Hard Lefschetz on L(4, 4); proves the 2s-cube identity (ruling out positive cover-supported sl_2 triples on L(4, 4)) and existence of positive and signed L(3, 4) triples; establishes fixed-Cartan char-0 sl_2 impossibility on L(2a, 2b) (2 <= a < b), exponent-2 factorization, complex splitting G = T x (Z/2Z)^t with exponent t, and L(3, 6)/L(4, 4) Laurent certificates; proves dipole transpose covariance and width-3 unimodality; rules out tau-paired SCD on L(3, 2k) (k >= 2) and half-column sl_2 (2 != 0) or SCD; proves that one-step extensions of balanced Markov-word chains have an SCD, and are unimodal, iff p <= 3, and that no invariant-ideal quotient of T(V_1) has the target characters in degrees 1-3. https://mathdiscoveries.org/results/domino-flips-hard-lefschetz
   authors:
@@ -16,7 +16,7 @@ classification:
   msc2020: ["05A15", "05B45", "06D05", "06A07", "17B10"]
 
 sources:
-  - title: "Cover-Supported sl_2 Obstructions, Width-3 Unimodality, and Transpose-Covariant Dipole Operators on Domino Lattices"
+  - title: "Domino Flip Lattices (Width >= 3): sl_2 Obstructions & SCDs"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25024239"
