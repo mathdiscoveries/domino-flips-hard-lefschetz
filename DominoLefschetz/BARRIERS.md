@@ -142,7 +142,7 @@ Conjectures A–D, excluded from proved denominators).
   2. The numbers of covers on which `U_naive` fails covariance on
      each tested board are finite computations of the companion paper outside Lean.
   3. The companion `q`-raising failure verifies `6 × 6` symbolic determinants of `U_4`, `U_5`,
-     and `U_4 U_5` in `ℤ[q]` on `L(4, 4)` (`36` tilings total) across all `24` corner orderings
+     and `U_5 U_4` in `ℤ[q]` on `L(4, 4)` (`36` tilings total) across all `24` corner orderings
      and `50` random full-`P_{4, 4}` orderings, alongside exact `ℚ` rank checks across `55/55`
      rank pairs on `L(4, 4)` and the plain-failing pairs on `L(4, 6)`; these checks also remain
      currently outside Lean in the companion materials.

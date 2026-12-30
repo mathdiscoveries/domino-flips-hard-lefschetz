@@ -12,10 +12,10 @@
     },
     {
       "path": "DominoLefschetz/receipt.json",
-      "source_sha256": "0e343938f7da7380c50432678f75ce68fafa5aa72084f36bc44f86ed68bd1c70",
-      "source_lines": 15802,
-      "reader_sha256": "2434f817a8c0732398e80de10aeb7cf198a52d20a78cd3319e48681857d664bd",
-      "reader_lines": 13859,
+      "source_sha256": "67fea27a3568df108a3a7ce8540a2a870d7485baeaada44f7f68c7f771658ca1",
+      "source_lines": 15805,
+      "reader_sha256": "88beacfb8584e9adc0d99ce2d004f85c1bcdb33676c8457aa3a9bf36af6fc4ee",
+      "reader_lines": 13860,
       "summary": "standalone reader metadata export"
     },
     {
