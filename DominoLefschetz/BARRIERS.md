@@ -4,8 +4,8 @@ Generated and checked by AI systems. No human mathematician has yet refereed the
 
 ## Coverage Summary
 
-The companion paper (*Cover-Supported sl_2 Obstructions, Width-3 Unimodality, and
-Transpose-Covariant Dipole Operators on Domino Lattices*) proves **14 main results**
+The companion paper (*Domino Flip Lattices (Width >= 3): sl_2 Obstructions & SCDs*)
+proves **14 main results**
 (`Thm. 1`, `Cor. 2`, `Cor. 3`, `Thm. 4`, `Thm. 5`, `Prop. 6`, `Prop. 7`, `Thm. 8`, `Prop. 9`,
 `Thm. 10`, `Thm. 11`, `Thm. 12`, `Prop. 13`, `Thm. 14`) plus **3 supporting lemmas**
 (`Lem. 18`, `Lem. 21`, `Lem. 22`) and `Prop. 19` (explicit interior-height ideal bijection;
@@ -63,7 +63,7 @@ Conjectures A–D, excluded from proved denominators).
     `|J(P)| - 1`, so `t = |J(P)| - 1 - |P| - |Inc(P)|` (`squareRule_torsion_formula`), and `t` is
     `1` for `J(P) = B_3` and `0, 9, 8, 43, 82, 188` on `3×4, 4×4, 3×6, 4×5, 3×8, 4×6`
     (`squareRule_torsion_values`).
-  - `Prop. 7(2)` complete proofs: existential compared statement on `L(3, 4)` over `ℚ` asserting a
+  - `Prop. 7(2)`: existential compared statement on `L(3, 4)` over `ℚ` asserting a
     signed cover-supported `sl_2` triple with nonzero integer cover edge products in
     `{-8, -2, 2, 6, 8, 18}` and at least one negative edge product (`signed_cover_sl2_witness_3x4`,
     discharged in `AlgebraicGlue.lean` by concrete `11 × 11` witness matrices), exact rank-1/rank-`(N - 1)` count asymmetry
@@ -111,7 +111,10 @@ Conjectures A–D, excluded from proved denominators).
      computations outside Lean, made by the paper's script (linked in the last section). It tests every
      single `2s`-cube with `s ≤ 3` on these eight boards, and it compares the equation and parameter
      counts for `(m × n, d)` in `{(3×4, 3), (3×6, 2), (4×4, 3), (4×5, 3), (3×8, 2), (4×6, 3), (5×6, 4)}`
-     and for the controls `(4×4, 2)` and `(4×3, 3)`. No compared Lean theorem states either result. (The `2,447 × 1,153` `L(3, 6)` Gordan
+     and for the controls `(4×4, 2)` and `(4×3, 3)`. No compared Lean theorem states either result.
+     The script also checks a second signed triple on `L(3, 4)`, with edge products in
+     `{-8, -6, 4, 6, 12, 16}`. The compared theorem `signed_cover_sl2_witness_3x4` asserts only that
+     one with edge products in `{-8, -2, 2, 6, 8, 18}` exists. (The `2,447 × 1,153` `L(3, 6)` Gordan
      dual certificate and `L(4, 4)` 14-term primal certificate are retired from this barrier and
      now proved unconditionally in pure-kernel Lean 4 as `C57`–`C58`.)
 
@@ -133,19 +136,36 @@ Conjectures A–D, excluded from proved denominators).
     `U_naive^2` on the `6`-dimensional `V_4` of `L(4, 4)`, with vectors that span the kernels
     (`rank_linU`, `rank_naiveU_zero` in `DominoLefschetz/DipoleRank.lean`).
 - **Narrowed residual barriers (external computations currently outside Lean):**
-  1. The 28-board dual-prime (`10^9+7, 10^9+9` and `10^9+33, 10^9+87`) full-rank frontier
-     extends to `3 × 16` (`29,681` tilings, `150,536` cover edges, middle-rank matrices up to
-     `2,577 × 2,577`) and `4 × 10 / 10 × 4` (`18,061` tilings, `90,364` cover edges, `595/595`
-     rank-pair checks). These exact linear-algebraic rank checks remain currently outside Lean in
-     the companion materials (no pure-kernel Lean checker or benchmark for these matrix sizes is
+  1. The full-rank frontier modulo primes consists of two lists of 28 oriented boards, which share
+     27 boards. `U_dip` and `U_tc` were tested modulo `10^9+7` and `10^9+9`, and their list also
+     contains `3 × 16`. `U_{sd,×}` was tested modulo `10^9+33` and `10^9+87`, and its list contains
+     `8 × 5` instead. On the boards with symmetric ranks the tests are of the Hard Lefschetz maps
+     `V_r → V_{N-r}`. On `3 × 16` (`29,681` tilings, `150,536` cover edges) the peak level `V_15`
+     has `2,577` elements. Its own Hard Lefschetz map is the identity, and the largest nontrivial
+     one, `V_14 → V_16`, is `2,518 × 2,518`. On `4 × 6`, `4 × 8`, `4 × 10` and their transposes the
+     records are for all pairs of levels. The largest of these boards is `4 × 10 / 10 × 4`
+     (`18,061` tilings, `90,364` cover edges). There, for `U_dip` and for `U_tc`, modulo each of
+     `10^9+7` and `10^9+9`, `66` direct rank queries in each of these two orientations certify all `595` rank pairs by the unimodal-envelope argument: the
+     level sizes rise to a peak and then fall, and full rank on the queried pairs gives full rank on
+     the other pairs by composing and factoring injective and surjective maps.
+     These results are archived summaries of runs of two C programs, kept in
+     `inputs/c99_rank_records.json` beside the paper's script. The script does not run the C programs.
+     For one orientation of each of the 17 shapes in the list of `U_dip` and `U_tc` it recomputes the
+     numbers of tilings and cover edges, `N`, the peak level size and the largest weights, and
+     compares them with the records. For `U_{sd,×}` it checks only the number of boards, that `8 × 5`
+     is among them and `3 × 16` is not, and the recorded primes. So, apart from the ranks over `ℚ` in
+     item 3, the ranks of these three operators rest on the archived summaries. They remain
+     currently outside Lean (no pure-kernel Lean checker or benchmark for these matrix sizes is
      pinned in this package).
   2. The numbers of covers on which `U_naive` fails covariance on
      each tested board are finite computations of the companion paper outside Lean.
   3. The companion `q`-raising failure verifies `6 × 6` symbolic determinants of `U_4`, `U_5`,
      and `U_5 U_4` in `ℤ[q]` on `L(4, 4)` (`36` tilings total) across all `24` corner orderings
-     and `50` random full-`P_{4, 4}` orderings, alongside exact `ℚ` rank checks across `55/55`
-     rank pairs on `L(4, 4)` and the plain-failing pairs on `L(4, 6)`; these checks also remain
-     currently outside Lean in the companion materials.
+     and `50` random full-`P_{4, 4}` orderings. Separately, for `U_dip` and `U_tc`, the paper's
+     script computes exact ranks over `ℚ`: on all `55` pairs of levels of `L(4, 4)`, and on `L(4, 6)`
+     only on the four pairs `(4, 14)`, `(8, 9)`, `(8, 10)`, `(9, 10)` at which the plain `U` fails.
+     Full rank on all `171` pairs of levels of `L(4, 6)` is a result modulo primes from the records
+     of item 1. These checks also remain currently outside Lean in the companion materials.
 
 ### 3. Proposition 13 (`prop_width3_scd_frontier`, `outside_lean_class: external_compute_scale`)
 - **Already in pure-kernel Lean 4 (3 compared theorems `C59`–`C61`):**

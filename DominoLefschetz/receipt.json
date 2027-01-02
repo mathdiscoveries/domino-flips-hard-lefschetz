@@ -593,31 +593,31 @@
         "claim_id": "prop_2torsion_laurent",
         "fidelity": "unformalized",
         "outside_lean_class": "external_literature_not_in_mathlib",
-        "outside_lean_barrier": "No formal bridge from the exponent lattice to the cited Eisenbud–Sturmfels primary decomposition or to rectangular integer Smith factors is supplied. Separately, the eight-board cube search and the lower-germ parameter counts require exhaustive finite computations beyond the two checked Laurent instances."
+        "outside_lean_barrier": "No formalization of Eisenbud-Sturmfels binomial lattice-ideal primary decomposition or rectangular integer Smith normal form invariant factors exists in Mathlib or this package, and the eight-board single-2s-cube census and lower-germ counts require exhaustive finite computations beyond the two checked local Laurent instances."
       },
       {
         "claim_id": "prop_dipole_frontier",
         "fidelity": "unformalized",
         "outside_lean_class": "external_compute_scale",
-        "outside_lean_barrier": "The staged proofs supply no exhaustive cover tallies, polynomial determinant checks for the 24 and 50 orderings, or modular rank certificates for the 28-board sweep with blocks up to 2,577 by 2,577."
+        "outside_lean_barrier": "The staged formalization contains no exhaustive per-board non-covariance cover tallies, symbolic Z[q] 6 x 6 determinant checks across 24 corner and 50 random orderings on L(4, 4), exact Q-rank certificates for all 55 level pairs on L(4, 4) and 4 pairs on L(4, 6), or modular full-rank certificates for the 28-board sweeps up to 2,518 x 2,518 blocks."
       },
       {
         "claim_id": "prop_width3_scd_frontier",
         "fidelity": "unformalized",
         "outside_lean_class": "external_compute_scale",
-        "outside_lean_barrier": "The rule and ordering enumerations, including 6,144 parenthesizations and 698 linear extensions, and the flow partitions through the 29,681-ideal lattice require separate exhaustive checks and partition certificates absent from the formalization."
+        "outside_lean_barrier": "The exhaustive local chain-rule searches (6,144 parenthesizations on U_3, 698 linear extensions on P_{3, 6}, 4 greedy peelings on W_3, and 720 orderings of P_{3, 4}) and the 15 explicit max-flow SCD certificates up to the 29,681-ideal lattice L(3, 16) are absent from the formalization."
       },
       {
         "claim_id": "thm_transfer_alg",
         "fidelity": "unformalized",
         "outside_lean_class": "external_compute_scale",
-        "outside_lean_barrier": "There are no checked relation matrices with exact rational ranks for the listed successful extensions, including the 1,800-dimensional cubic calculation, or a degree-four rank certificate in the 20,736-dimensional tensor space yielding the two copies of [21]."
+        "outside_lean_barrier": "No Lean rank certificates exist for the explicit rational relation matrices showing zero degree-3 deficit for W_2 in {[3], [9], [11], [15], [17]} (including the 1,800-dimensional degree-3 free space) or for the degree-4 quotient ranks yielding two copies of [21] inside the 20,736-dimensional tensor space."
       },
       {
         "claim_id": "conj_open",
         "fidelity": "unformalized",
         "outside_lean_class": "registered_open_problem",
-        "outside_lean_barrier": "The source explicitly leaves A–D unsettled. No Lean statement with a proof resolving these conjectures is supplied, and the finite instances and restricted obstructions do not settle them."
+        "outside_lean_barrier": "Conjectures A-D are explicitly stated as open problems in the source document, and no Lean theorem or proof resolving them is present."
       }
     ]
   },
