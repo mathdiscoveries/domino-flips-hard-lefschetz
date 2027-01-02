@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 3: Width-3 Unimodality Wave (DiffBInv), Half-Col Defect & Parity (Draft 3)."""
+"""Figure 3: Width-3 Unimodality Wave (DiffBInv), Half-Col Defect & Parity (Draft 8)."""
 
 # Standard Library
 import argparse

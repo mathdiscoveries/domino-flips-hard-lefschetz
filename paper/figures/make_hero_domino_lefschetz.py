@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Page-1 Panoramic Hero Graphic for domino-lefschetz Draft 3 (1:1 print scale, 300 DPI)."""
+"""Page-1 Panoramic Hero Graphic for domino-lefschetz Draft 8 (1:1 print scale, 300 DPI)."""
 
 # Standard Library
 import argparse

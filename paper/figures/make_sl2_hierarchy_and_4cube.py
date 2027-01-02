@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Figure 2: L(3,4) sl_2 Witness & L(4,4) 4-Cube / Hierarchy Obstruction (Draft 3)."""
+"""Figure 2: L(3,4) sl_2 Witness & L(4,4) 4-Cube / Hierarchy Obstruction (Draft 8)."""
 
 # Standard Library
 import argparse
