@@ -9,8 +9,8 @@ These are the programs of the paper, with the files they read and write. The Lea
 | `paper/figures/make_operator_frontier_and_scds.py` | Figure 4: Certified 28-Board Frontier & Minimal Degree-(1,2) Rescue (Draft 4). | not named in the text | 2 s |
 | `paper/figures/make_sl2_hierarchy_and_4cube.py` | Figure 2: L(3,4) sl_2 Witness & L(4,4) 4-Cube / Hierarchy Obstruction (Draft 8). | not named in the text | 2 s |
 | `paper/figures/make_width3_unimodality_and_parity.py` | Figure 3: Width-3 Unimodality Wave (DiffBInv), Half-Col Defect & Parity (Draft 8). | not named in the text | 2 s |
-| `paper/inputs/modp_env.c` | It has no description | Sections 1, 4, 7 | not run for this page |
-| `paper/inputs/modp_rank.c` | It has no description | Sections 1, 4, 7 | not run for this page |
+| `paper/inputs/modp_env.c` | It has no description | Sections 1, 7 | not run for this page |
+| `paper/inputs/modp_rank.c` | It has no description | Sections 1, 7 | not run for this page |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for standalone `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -40,9 +40,9 @@ The timed runs used Python 3.11.2.
 The Python import scan found matplotlib.
 The programs in C need a C compiler.
 
-These files belong to the edition 2027-01-01-v7 of the paper.
+These files belong to the edition 2027-01-01-v8 of the paper.
 <!-- One edition, two numbers: readers count the editions that were published, the folder below is numbered by draft. -->
-<!-- edition folder 2027-01-01-v10 -->
+<!-- edition folder 2027-01-01-v11 -->
 
 ## Checksums
 
