@@ -113,8 +113,8 @@ def make_figure(out_png, out_txt):
                  fontsize=8.0, fontweight='bold', color=col, ha='center', va='bottom', zorder=4)
 
     ax2.annotate(
-        r'Unique minimal rescue:' '\n'
-        r'$W_2 = [3] \subset \Lambda^2([9])$' '\n'
+        r'Unique minimal rescue: $W_2 = [3]$' '\n'
+        r'For the presentation of Sec. 3.5:' '\n'
         rf'$\dim I_3^{{\mathrm{{new}}}}(h_3)={vals["dim_i3_new_h"]},\; (c_3)={vals["dim_i3_new_c"]}$' '\n'
         r'$I_4^{\mathrm{new}} \supseteq [21]^{\oplus 2}$',
         xy=(0.12, 4.4), xytext=(0.35, 13.0),
@@ -147,7 +147,7 @@ def make_figure(out_png, out_txt):
         'Figure 4: operator_frontier_and_scds.png (Draft 4)',
         'Resolution: 300 DPI (3660 x 1545 px), 2-panel side-by-side',
         'Panel (a): 27 shared oriented boards + 3x16 (U_dip, U_tc only) + 8x5 (U_{sd,x} only); 15/15 exact SCDs.',
-        'Panel (b): Zero-anchored linear bar chart of single-irrep W_2 candidates isolating W_2=[3] (dim I_3^new(h_3)=47, (c_3)=35, I_4^new >= [21]^2).',
+        'Panel (b): Zero-anchored linear bar chart of single-irrep W_2 candidates isolating W_2=[3] (for the presentation of Sec. 3.5: dim I_3^new(h_3)=47, (c_3)=35, I_4^new >= [21]^2).',
     ]) + '\n'
     out_txt.write_text(receipt, encoding='utf-8')
 
