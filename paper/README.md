@@ -4,9 +4,9 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic exact zero-float verifier for domino-flips-hard-lefschetz (Draft 4). | Sections 1, 2, 3, 4, 7 | 16 s |
+| `paper/compute.py` | Hermetic exact zero-float verifier for domino-flips-hard-lefschetz (Draft 4). | Sections 1, 2, 3, 4, 7 | 17 s |
 | `paper/figures/make_hero_domino_lefschetz.py` | Page-1 Panoramic Hero Graphic for domino-lefschetz Draft 8 (1:1 print scale, 300 DPI). | not named in the text | 2 s |
-| `paper/figures/make_operator_frontier_and_scds.py` | Figure 4: Certified 28-Board Frontier & Minimal Degree-(1,2) Rescue (Draft 4). | not named in the text | 1 s |
+| `paper/figures/make_operator_frontier_and_scds.py` | Figure 4: Certified 28-Board Frontier & Minimal Degree-(1,2) Rescue (Draft 4). | not named in the text | 2 s |
 | `paper/figures/make_sl2_hierarchy_and_4cube.py` | Figure 2: L(3,4) sl_2 Witness & L(4,4) 4-Cube / Hierarchy Obstruction (Draft 8). | not named in the text | 2 s |
 | `paper/figures/make_width3_unimodality_and_parity.py` | Figure 3: Width-3 Unimodality Wave (DiffBInv), Half-Col Defect & Parity (Draft 8). | not named in the text | 2 s |
 | `paper/inputs/modp_env.c` | It has no description | Sections 1, 4, 7 | not run for this page |
@@ -40,16 +40,13 @@ The timed runs used Python 3.11.2.
 The Python import scan found matplotlib.
 The programs in C need a C compiler.
 
-These files belong to the edition 2026-12-30-v6 of the paper.
+These files belong to the edition 2027-01-01-v7 of the paper.
 <!-- One edition, two numbers: readers count the editions that were published, the folder below is numbered by draft. -->
-<!-- edition folder 2026-12-30-v9 -->
+<!-- edition folder 2027-01-01-v10 -->
 
 ## Checksums
 
 `SHA256SUMS` covers the files that were laid into this folder and its subfolders for the paper, except this `README.md` and `SHA256SUMS` itself. A file here that it does not list comes with the Lean package. Check them here with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `figures/make_hero_domino_lefschetz.py`: only comments differ. SHA-256 of the original: `06e977763978a829d0eff9d832472672ca43b934199a93500a4449662e5224c0`; of this copy: `fa220aee7121f0bb9e4e864ac942dedf4ea4c8afb48a49807b818316434acb04`.
-- `figures/make_sl2_hierarchy_and_4cube.py`: only comments differ. SHA-256 of the original: `8f4bc046bac8126617c803f71f010042da69caf243131eecfc1f5beb8d502972`; of this copy: `8fa5305c1360358ebb6cfc44697392b0050c6f79b53fabba0eb809110c736cc1`.
-- `figures/make_width3_unimodality_and_parity.py`: only comments differ. SHA-256 of the original: `36805cef33df8d87adbd63ed9bde20e2a11292aa518e7e699351ddb5976880fb`; of this copy: `c7a28fa0846fe328b3e3da5b080a7b039b15476fc2f9b2666de7232fcd54849c`.
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `462de467e0a33308bcc4392ebd62a6c324440cb6506cb8b3b6d56b4ad8a18369`; of this copy: `376d94f062783e885f7cc778169e1209acbe7d2340b3b01322cb5da170621f5f`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and where no path is given the output goes beside the script. SHA-256 of the original: `5578a23615177f555320f150c94aa2c9e13c7e4a982bcbbb709a754b1b91abf1`; of this copy: `5ed4857b29129e76e61fdac0cadfffec920caf0bb12b533b98408cf656c1ee2f`.
